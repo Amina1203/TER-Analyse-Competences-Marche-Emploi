@@ -63,11 +63,15 @@ DUREE_FENETRE = pd.DateOffset(years=1)
 # Stages : l'API les classe souvent en CDI ou CDD, on les repère par le titre.
 MOTIF_STAGE = r"\bstage\b|stagiaire"
 
-# Codes ROME du cœur du périmètre Data/IA (liste à valider par l'équipe) :
-# data engineer, data analyst, data scientist, ingénieur IA, spécialiste IA
-# embarquée, Chief Data Officer. Une offre hors de cette liste est signalée
-# dans metier_a_verifier, mais n'est pas retirée.
+# Codes ROME du cœur du périmètre Data/IA : data engineer, data analyst,
+# data scientist, ingénieur IA, spécialiste IA embarquée, Chief Data Officer.
+# Une offre hors de cette liste n'est gardée que si son titre contient un terme
+# Data/IA (beaucoup de vraies offres Data/IA sont classées sous un autre code).
 CODES_ROME_PERIMETRE = ["M1811", "M1419", "M1405", "M1889", "M1873", "M1423"]
+MOTIF_DATA_IA = (r"data|donn[ée]es|\bia\b|\bai\b|intelligence artificielle"
+                 r"|machine learning|\bml\b|\bllm|business intelligence|\bbi\b|analytics")
+# « Data center » contient « data » mais n'est pas un métier de la donnée.
+MOTIF_HORS_DATA = r"data ?cent"
 
 
 def convertir_json(chemin):
@@ -182,6 +186,17 @@ def ajouter_geographie(df):
     return df
 
 
+def retirer_etranger(df, retirees):
+    """6 bis. Le TER se limite à la France : une offre sans département, dont le
+    lieu n'est ni une région française ni un code (« 988 - Nouméa »), est à
+    l'étranger (ex. « Luxembourg ») et est retirée."""
+    regions = pd.read_csv(DOSSIER_INSEE / "v_region_2026.csv", dtype=str)["LIBELLE"]
+    lieu = df["lieu_libelle"].fillna("")
+    etranger = (df["departement"].isna() & ~lieu.isin(regions)
+                & ~lieu.str.match(r"^(\d{2,3}|2[AB]) - "))
+    return retirer(df, etranger, "offre à l'étranger", retirees)
+
+
 def retirer_doublons_exacts(df, retirees):
     """7. Même job_id : on garde la version la plus récente.
     Date utilisée : date_actualisation, ou date_creation si elle manque,
@@ -201,10 +216,13 @@ def signaler_doublons_probables(df):
     return df
 
 
-def signaler_metiers_a_verifier(df):
-    """9. Code ROME hors du cœur du périmètre : on signale, on ne supprime pas."""
-    df["metier_a_verifier"] = ~df["code_rome"].isin(CODES_ROME_PERIMETRE)
-    return df
+def retirer_metiers_hors_perimetre(df, retirees):
+    """6 ter. Code ROME hors du cœur du périmètre et titre sans terme Data/IA
+    (ou titre de type « data center ») : l'offre est hors sujet et retirée."""
+    hors_rome = ~df["code_rome"].isin(CODES_ROME_PERIMETRE)
+    titre_data_ia = (df["titre"].str.contains(MOTIF_DATA_IA, case=False, regex=True)
+                     & ~df["titre"].str.contains(MOTIF_HORS_DATA, case=False, regex=True))
+    return retirer(df, hors_rome & ~titre_data_ia, "métier hors périmètre", retirees)
 
 
 def main():
@@ -218,9 +236,10 @@ def main():
     df = appliquer_perimetre(df, retirees)
     df, debut, reference = appliquer_fenetre(df, retirees)
     df = ajouter_geographie(df)
+    df = retirer_etranger(df, retirees)
+    df = retirer_metiers_hors_perimetre(df, retirees)
     df = retirer_doublons_exacts(df, retirees)
     df = signaler_doublons_probables(df)
-    df = signaler_metiers_a_verifier(df)
 
     retirees = pd.concat(retirees)
     df.to_csv(FICHIER_SORTIE, index=False, date_format="%Y-%m-%d %H:%M:%S")
@@ -234,7 +253,6 @@ def main():
         print(f"  - {l['job_id']} : {l['motif']}")
     print(f"Offres finales   : {len(df)}")
     print(f"Doublons suspects: {df['doublon_suspect'].sum()}")
-    print(f"Métiers à vérifier: {df['metier_a_verifier'].sum()}")
     print("\nValeurs manquantes par colonne :")
     print(df.isna().sum()[lambda s: s > 0].to_string())
     print(f"\nFichiers écrits : {FICHIER_SORTIE.name}, {FICHIER_RETIREES.name}")

@@ -34,10 +34,9 @@
 
 ## 3. Colonnes ajoutées par le nettoyage
 
-| colonne           | type    | obligatoire | règle                                                                          | source API |
-|-------------------|---------|-------------|--------------------------------------------------------------------------------|------------|
-| doublon_suspect   | booléen | oui         | vrai si même titre + entreprise + description qu'une autre offre               | —          |
-| metier_a_verifier | booléen | oui         | vrai si le code ROME est hors du cœur du périmètre Data/IA (offre non retirée) | —          |
+| colonne         | type    | obligatoire | règle                                                            | source API |
+|-----------------|---------|-------------|------------------------------------------------------------------|------------|
+| doublon_suspect | booléen | oui         | vrai si même titre + entreprise + description qu'une autre offre | —          |
 
 
 ## 4. Règles générales
@@ -48,7 +47,8 @@
 - **Doublons probables** : même titre + entreprise + description → on signale (`doublon_suspect`), on ne supprime pas.
 - **Contrat hors périmètre** : ni CDI, ni CDD, ni alternance → offre retirée.
 - **Stages** : un titre contenant « stage » ou « stagiaire » → offre retirée. L'API classe souvent les stages en CDI ou CDD : le type de contrat ne suffit pas à les repérer.
-- **Métier à vérifier** : la recherche par mots-clés de la collecte ramène des offres hors sujet. Un code ROME hors de la liste M1811, M1419, M1405, M1889, M1873, M1423 (à valider par l'équipe) → on signale (`metier_a_verifier`), on ne supprime pas.
+- **Offres à l'étranger** : le TER se limite à la France. Une offre sans département dont le lieu n'est ni une région française ni un code de département (ex. « Luxembourg ») → offre retirée.
+- **Métier hors périmètre** : la recherche par mots-clés de la collecte ramène des offres hors sujet. Une offre est retirée si son code ROME est hors de la liste M1811, M1419, M1405, M1889, M1873, M1423 **et** si son titre ne contient aucun terme Data/IA (data, données, IA, machine learning, BI…) ou parle de « data center ». Le code ROME seul ne suffit pas : beaucoup de vraies offres Data/IA sont classées sous un autre code (ex. « Développeur web »).
 - **Fenêtre d'un an** : on garde les offres dont `date_creation` est comprise entre la date de référence moins un an et la date de référence. **Date de référence** : la `date_collecte` la plus récente du fichier (modifiable dans le script).
 - **Texte original** : la description brute n'est jamais modifiée.
 
@@ -73,4 +73,6 @@ Aucune offre n'est retirée en silence : chaque offre retirée est écrite dans 
 | contrat hors périmètre                  | contrat hors périmètre     |
 | stage hors périmètre                    | stages                     |
 | hors fenêtre d'un an                    | fenêtre d'un an            |
+| offre à l'étranger                      | offres à l'étranger        |
+| métier hors périmètre                   | métier hors périmètre      |
 | doublon exact (version plus ancienne)   | doublons exacts            |

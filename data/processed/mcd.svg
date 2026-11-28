@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 870" width="1260" height="870" font-family="Helvetica, Arial, sans-serif" font-size="14"><rect width="1260" height="870" fill="#ffffff"/>
 <line x1="640" y1="168" x2="640" y2="245" stroke="#333" stroke-width="1.4"/>
 <line x1="640" y1="168" x2="640" y2="99" stroke="#333" stroke-width="1.4"/>
-<line x1="640" y1="668" x2="640" y2="571" stroke="#333" stroke-width="1.4"/>
+<line x1="640" y1="668" x2="640" y2="549" stroke="#333" stroke-width="1.4"/>
 <line x1="640" y1="668" x2="640" y2="745" stroke="#333" stroke-width="1.4"/>
 <line x1="375" y1="195" x2="500" y2="295" stroke="#333" stroke-width="1.4"/>
 <line x1="375" y1="195" x2="250" y2="167" stroke="#333" stroke-width="1.4"/>
@@ -15,7 +15,7 @@
 <line x1="1120" y1="425" x2="1120" y2="480" stroke="#333" stroke-width="1.4"/>
 <line x1="1120" y1="650" x2="1120" y2="564" stroke="#333" stroke-width="1.4"/>
 <line x1="1120" y1="650" x2="1120" y2="735" stroke="#333" stroke-width="1.4"/>
-<rect x="500" y="245" width="280" height="326" fill="#f2f6fc" stroke="#222" stroke-width="1.5"/><rect x="500" y="245" width="280" height="30" fill="#dce7f7" stroke="#222" stroke-width="1.5"/><text x="640.0" y="265" text-anchor="middle" font-weight="bold">OFFRE</text>
+<rect x="500" y="245" width="280" height="304" fill="#f2f6fc" stroke="#222" stroke-width="1.5"/><rect x="500" y="245" width="280" height="30" fill="#dce7f7" stroke="#222" stroke-width="1.5"/><text x="640.0" y="265" text-anchor="middle" font-weight="bold">OFFRE</text>
 <text x="512" y="295" text-decoration="underline" font-weight="bold">job_id</text>
 <text x="512" y="317">titre</text>
 <text x="512" y="339">description</text>
@@ -28,7 +28,6 @@
 <text x="512" y="493">entreprise</text>
 <text x="512" y="515">lieu_libelle</text>
 <text x="512" y="537">doublon_suspect</text>
-<text x="512" y="559">metier_a_verifier</text>
 <rect x="525" y="15" width="230" height="84" fill="#f2f6fc" stroke="#222" stroke-width="1.5"/><rect x="525" y="15" width="230" height="30" fill="#dce7f7" stroke="#222" stroke-width="1.5"/><text x="640.0" y="35" text-anchor="middle" font-weight="bold">METIER_ROME</text>
 <text x="537" y="65" text-decoration="underline" font-weight="bold">code_rome</text>
 <text x="537" y="87">intitule_rome</text>
@@ -72,7 +71,7 @@
 <text x="1120" y="655" text-anchor="middle" font-weight="bold" font-size="13">APPARTENIR_REG</text>
 <text x="670" y="230" text-anchor="middle" font-weight="bold" fill="#111" stroke="#fff" stroke-width="4" paint-order="stroke">(0,1)</text>
 <text x="670" y="124" text-anchor="middle" font-weight="bold" fill="#111" stroke="#fff" stroke-width="4" paint-order="stroke">(1,n)</text>
-<text x="670" y="596" text-anchor="middle" font-weight="bold" fill="#111" stroke="#fff" stroke-width="4" paint-order="stroke">(1,1)</text>
+<text x="670" y="585" text-anchor="middle" font-weight="bold" fill="#111" stroke="#fff" stroke-width="4" paint-order="stroke">(1,1)</text>
 <text x="670" y="730" text-anchor="middle" font-weight="bold" fill="#111" stroke="#fff" stroke-width="4" paint-order="stroke">(1,n)</text>
 <text x="467" y="257" text-anchor="middle" font-weight="bold" fill="#111" stroke="#fff" stroke-width="4" paint-order="stroke">(0,n)</text>
 <text x="291" y="164" text-anchor="middle" font-weight="bold" fill="#111" stroke="#fff" stroke-width="4" paint-order="stroke">(1,n)</text>

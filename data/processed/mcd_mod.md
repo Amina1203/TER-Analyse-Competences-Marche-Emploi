@@ -1,6 +1,6 @@
 # MCD / MOD — base d'offres France Travail
 
-Ce modèle décrit la base relationnelle construite à partir de `offres_propres.csv` (597 offres de la collecte du 31/10/2026). Les colonnes sont définies dans `dictionnaire_donnees.md`.
+Ce modèle décrit la base relationnelle construite à partir de `offres_propres.csv` (577 offres de la collecte du 31/10/2026). Les colonnes sont définies dans `dictionnaire_donnees.md`.
 
 Le CSV est une table à plat : une ligne par offre, avec les formations et les compétences en texte JSON. Dans la base, ces valeurs multiples et les référentiels (métiers, géographie) deviennent des tables séparées.
 
@@ -11,7 +11,7 @@ Le CSV est une table à plat : une ligne par offre, avec les formations et les c
 
 | entité      | identifiant                 | attributs                                                                                                                                                          |
 |-------------|-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| OFFRE       | <ins>job_id</ins>           | titre, description, date_creation, date_actualisation, type_contrat, alternance, experience, salaire, entreprise, lieu_libelle, doublon_suspect, metier_a_verifier |
+| OFFRE       | <ins>job_id</ins>           | titre, description, date_creation, date_actualisation, type_contrat, alternance, experience, salaire, entreprise, lieu_libelle, doublon_suspect                   |
 | METIER_ROME | <ins>code_rome</ins>        | intitule_rome                                                                                                                                                      |
 | COMMUNE     | <ins>code_commune</ins>     | libelle                                                                                                                                                            |
 | DEPARTEMENT | <ins>code_departement</ins> | libelle                                                                                                                                                            |
@@ -39,9 +39,9 @@ Le CSV est une table à plat : une ligne par offre, avec les formations et les c
 
 ### Choix de modélisation
 
-- **Entreprise** reste un attribut de OFFRE : l'API ne donne qu'un nom, absent de 200 offres, sans identifiant fiable.
-- **Département relié directement à l'offre** : 42 offres ont un département sans commune connue (ex. « 75 - Paris »). Passer uniquement par la commune ferait perdre cette information.
-- **Région** : elle se retrouve par le département et n'est pas stockée dans OFFRE. Les 18 offres indiquant seulement une région ou un pays étranger gardent cette information dans `lieu_libelle`.
+- **Entreprise** reste un attribut de OFFRE : l'API ne donne qu'un nom, absent de 188 offres, sans identifiant fiable.
+- **Département relié directement à l'offre** : 41 offres ont un département sans commune connue (ex. « 75 - Paris »). Passer uniquement par la commune ferait perdre cette information.
+- **Région** : elle se retrouve par le département et n'est pas stockée dans OFFRE. Les 9 offres indiquant seulement une région gardent cette information dans `lieu_libelle`.
 - **Compétence** : 88 mentions de compétences n'ont pas de code dans l'API, donc l'identifiant est créé par la base et le libellé est unique.
 - **Une seule version par offre** : la base garde la version la plus récente, conformément au nettoyage. Suivre une offre sur plusieurs collectes demanderait une association plusieurs-à-plusieurs entre OFFRE et COLLECTE.
 - **Hors du modèle pour l'instant** : les offres retirées, tracées dans `offres_retirees.csv`, et l'alignement avec ESCO (phase 4).
@@ -56,7 +56,7 @@ Clé primaire <ins>soulignée</ins>, clé étrangère précédée de `#`. Une cl
 - COMMUNE (<ins>code_commune</ins>, libelle, #code_departement)
 - METIER_ROME (<ins>code_rome</ins>, intitule_rome)
 - COLLECTE (<ins>id_collecte</ins>, date_collecte, source)
-- OFFRE (<ins>job_id</ins>, titre, description, date_creation, date_actualisation, type_contrat, alternance, experience, salaire, entreprise, lieu_libelle, doublon_suspect, metier_a_verifier, #code_rome, #code_commune, #code_departement, #id_collecte)
+- OFFRE (<ins>job_id</ins>, titre, description, date_creation, date_actualisation, type_contrat, alternance, experience, salaire, entreprise, lieu_libelle, doublon_suspect, #code_rome, #code_commune, #code_departement, #id_collecte)
 - COMPETENCE (<ins>id_competence</ins>, code_competence, libelle)
 - OFFRE_COMPETENCE (<ins>#job_id</ins>, <ins>#id_competence</ins>)
 - FORMATION (<ins>id_formation</ins>, code_formation, domaine, niveau)
@@ -112,7 +112,6 @@ CREATE TABLE offre (
     entreprise         TEXT,
     lieu_libelle       TEXT,
     doublon_suspect    BOOLEAN NOT NULL,
-    metier_a_verifier  BOOLEAN NOT NULL,
     code_rome          TEXT REFERENCES metier_rome(code_rome),
     code_commune       TEXT REFERENCES commune(code_commune),
     code_departement   TEXT REFERENCES departement(code_departement),

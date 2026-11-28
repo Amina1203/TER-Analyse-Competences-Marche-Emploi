@@ -1,0 +1,744 @@
+job_id,date_creation,titre,description,code_rome,intitule_rome,entreprise,commune,lieu_libelle,type_contrat,experience,formation,competences,date_actualisation,alternance,salaire,date_collecte,source,motif,departement,region
+8017755,2026-10-16 14:41:14,STAGE - Data Analyst & Développeur applications Power Platform F/H,"En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise EDF recherche actuellement des profils :  Cette année, faites partie des stagiaires à rejoindre le groupe EDF !   Votre profil ??A la rentrée de septembre , vous finalisez un BAC +5 (Master, écolde d'ingénieur ou formation spécialisée en Data Analytics et Transformation Digitale.La durée de stage envisagée pour ce poste est 6 mois. Compétences et qualités recherchéesMaîtrise des outils de traitement et d'analyse de données (Excel, Power BI, SQL).Connaissances en développement d'applications Microsoft Power Platform (Power Apps, Power Automate).Capacité à analyser des données complexes et à proposer des solutions innovantes.Autonomie, rigueur et esprit de synthèse.Bon relationnel et aptitude à travailler en équipe.Ce poste est fait pour vous !Vos missions ? Au sein de l'équipe PMO de Penly, et sous la responsabilité de Manager de site, vous participerez tout au long de votre contrat à la digitalisation des processus du pilotage de projets et à la valorisation des données de performance via des solutions Power Platform et des outils décisionnels. Dans ce cadre, vos principales missions seront :? Développer et maintenir des applications métiers sous Power Apps pour faciliter les activités et de contrôle de projet.? Concevoir et automatiser des workflows numériques à l'aide de Power Automate afin d'améliorer l'efficacité des processus.? Collecter, structurer et analyser les données provenant des différents sources projets pour produire des indicateurs pertinents.? Créer et améliorer des tableaux de bords interactifs sous Power BI destinées aux équipes opérationnelles et au management.? Participer à l'identification des besoins utilisateurs, proposer des solutions innovantes et accompagner le déploiement des outils développés. Vous serez accompagné par votre tuteur qui pourra faire évoluer vos missions en fonction de vos attentes, vos envies et vos idées en adéquation avec les enjeux de l'équipe.Ce qu'EDF peut vous offrir ?AvantagesVous profitez des activités sociales de l'entrepriseUne prise en charge de vos dépenses d'hébergements peut vous être proposée sous conditions Le Groupe EDF a pour ambition d'ouvrir ses portes à toutes les compétences et à toutes les énergies, sans exclusion.Le poste proposé est donc ouvert à toutes et à tous.Rejoindre EDF c'est intégrer   (source : enquête Happy Trainees )Un environnement qui offre la possibilité de se développerPrès de 90% de nos stagiaires déclarent avoir des opportunités d'apprendre et de développer leurs compétences(source : enquête Happy Trainees )Une opportunité vers une embauche  En , 56% des recrutements de jeunes diplômés étaient issus de l'alternance et du stageUn Groupe international, qui innove pour développer des énergies neutres en CO2Avec 230 métiers différents il y en a forcément un pour vous !  ",M1821,Analyste d'application informatique,,28308,28 - Prudemanche,CDI,débutant,[],[],2026-10-16 14:41:14,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+8017407,2026-10-16 14:41:03,STAGE - Bac+4/5 - Data Analyst F/H,"En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise EDF recherche actuellement des profils :  Cette année, faites partie des stagiaires à rejoindre le groupe EDF !Votre profil ??A la rentrée , vous préparez un Master ou Diplôme d'ingénieur spécialisé en Data Analytics/ Data Science/ Information ou Génie Industriel ou équivalentLa durée de stage envisagée pour ce poste est 4 à 6 mois, à Lyon.  Compétences et qualités recherchéesLa maîtrise de SQL ou autre langage de base de données est un plus.À l'aise avec Excel et les outils BI (Power BI idéalement).Appétence pour la manipulation, l'analyse et la visualisation de données.Rigueur, esprit d'analyse, proactif et capacité à interagir avec des interlocuteurs métiers variés Ce poste est fait pour vous !Vos missions ? Au sein de la DCE, (Direction Construction et Essais), service OPC-Planning, équipe méthode et outils, vous participerez tout au long de votre contrat à la mise en place d'un outil d'Ordonnancement Pilotage et Coordination (OPC) incluant la méthodes Advanced Work Package (AWP) pour les chantiers EPR2. Dans ce cadre, vos principales missions seront :? Définir et calculer des indicateurs de maturité et de qualité des données AWP.? Contrôler la qualité, la cohérence, la complétude et la continuité des données entre les systèmes.? Extraire et consolider des données issues des différents outils du programme (planning, ingénierie, construction, AWP).? Identifier les ruptures de chaîne de données, anomalies et incohérences impactant les processus métier.? Développer des tableaux de bord et reporting BI pour le suivi des KPI de qualité de données.? Réaliser des analyses et formuler des recommandations d'amélioration auprès des équipes métier et digitales. Vous serez accompagné(e) par votre tuteur qui pourra faire évoluer vos missions en fonction de vos attentes, vos envies et vos idées en adéquation avec les enjeux de l'équipe.Ce qu'EDF peut vous offrir? AvantagesVous profitez des activités sociales de l'entrepriseVous bénéficiez d'un remboursement minimum de 50% de votre titre de transport ?Une prise en charge de vos dépenses d'hébergements peut vous être proposée sous conditionsLe Groupe EDF a pour ambition d'ouvrir ses portes à toutes les compétences et à toutes les énergies, sans exclusion. Le poste proposé est donc ouvert à toutes et à tous.Rejoindre EDF c'est intégrer  Un environnement qui offre la possibilité de se développerPrès de 90% de nos stagiaires déclarent avoir des opportunités d'apprendre et de développer leurs compétences (source : enquête Happy Trainees )Une opportunité vers une embaucheEn , 56% des recrutements de jeunes diplômés étaient issus de l'alternance et du stageUn Groupe international, qui innove pour développer des énergies neutres en CO2Avec 230 métiers différents il y en a forcément un pour vous !",M1419,Data analyst,,01033,01 - Valserhône,CDI,débutant,[],[],2026-10-16 14:41:03,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+8017163,2026-10-16 14:40:47,STAGE DATA ANALYST MARKETING F/H,"En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.
+L'entreprise EDF recherche actuellement des profils :
+Au sein de la Direction Marketing Professionnalisation & Opérations (DMPO) de la DCR (Direction Commerciale Régionale) Île-de-France, vous intégrerez le Pôle Marketing Clients.
+Le portefeuille client de la Direction Commerciale Régionale est très riche car composé de grands clients sur différents segments avec des enjeux importants de placement de fournitures, de services et d'électrification des usages.
+Ce poste combine exécution, coordination, analyse et vision stratégique à l'échelle régionale et nationale. Ce stage vous permettra d'avoir un impact direct sur la performance commerciale via l'optimisation des campagnes marketing et la valorisation des données clients.
+? Sujet de stage :
+Data & Marketing BtoB: conquête et veille commerciale stratégique dans le secteur de l'énergie BtoB.
+? Les missions seront adaptées progressivement en fonction de votre montée en compétence.
+? Suivre et améliorer la rentabilité des campagnes marketing, en lien avec les équipes commerciales (Direction des Ventes) et de services (Direction Territoires et Services) :
+a) Assurer un suivi régulier des performances des campagnes (emails /SMS, courriers, appels sortants)
+b) Identifier les points d'optimisation et proposer des actions correctrices
+c) Préparer les flash info Campagne Marketing et présentation PPT pour les réunions de suivi (MY Actu Vente, Copil Fourniture, point suivi campagne etc)
+?Nettoyer, structurer et fiabiliser les données clients issues de différentes sources (CRM, DataHub, fichiers externes)
+?Construire des ciblages clients et prospects à partir des données traitées
+?Participer activement au réseau national une fois par mois, pour partager les bonnes pratiques, mutualiser les actions marketing et contribuer à des projets communs à l'échelle nationale.
+? Mettre en œuvre des campagnes emailing et courrier ciblées destinées à générer des leads qualifiés, en assurer le suivi et transmettre les leads aux équipes commerciales.
+?Utiliser, mettre à jour et faire évoluer les différents tableaux de bord POWER BI et CRM de suivi de campagne marketing et de connaissance clients.
+Pourquoi nous rejoindre
+Un stage à forte exposition (COPIL, My Actu Vente.)
+Une interaction directe avec les équipes commerciales et le management
+Une montée en compétence rapide sur des outils data
+Un rôle à impact direct sur la performance commerciale
+? , d'une université ou d'une école spécialisée (spécialisation Data Science, Data Analyst, Statistiques, Mathématiques Appliquées, Informatique avec une forte composante Data, ou équivalent), à la recherche d'un stage de césure ou de fin d'études.
+Merci de joindre à votre candidature : votre CV accompagné de vos bulletins de notes des deux dernières années.
+?Nous recherchons les compétences et les qualités suivantes pour ce poste:
+Compétence indispensable : maîtrise de Power BI et Power Query
+Maîtrise du Pack Office (Excel, Power Point, OneNote)
+Maîtrise de SQL serait un plus
+Maîtrise de Python serait un plus
+Appétence pour l'analyse de données et l'automatisation
+Polyvalence, curiosité et capacité d'adaptation
+Esprit d'analyse et de synthèse
+Sens du collectif, sens du client et du résultat
+Capacité à monter en compétence rapidement",M1806,Consultant fonctionnel / Consultante fonctionnelle des systèmes d'information,,75056,75 - Paris,CDI,débutant,[],[],2026-10-23 13:33:29,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+7990309,2026-10-16 05:33:08,Stage - Ingénieur/Ingénieure Data Analyst F/H,"
+            Vous souhaitez participer à la construction d'un avenir énergétique responsable et bas carbone ?  Vous recherchez des missions variées, innovantes, qui ont du sens ?  Alors, rejoignez les femmes et les hommes du groupe EDF, acteur majeur de la transition énergétique.    Rejoindre EDF c'est intégrer :Un Groupe international qui innove pour développer des énergies neutres en CO2Avec 230 métiers différents il y en a forcément un pour vous !Une entreprise engagée dans l'accueil et la formation des étudiants + de 90% des étudiants recommandent EDF à l'issue de leur alternance ou de leur stage (source : enquête Happy Trainees 2026)Une opportunité vers une embauche L'Unité Technique Opérationnelle (UTO) intervient en appui de l'ensemble du parc nucléaire en exploitation. Elle apporte ses compétences en maintenance, logistique, pièces de rechange, expertise technique et relations fournisseurs. Ses équipes se composent à la fois de personnels expérimentés et de jeunes ingénieures et ingénieurs. L'UTO vous propose un stage d'études ou de fin d'études en tant que stagiaire Ingénieur/Ingénieure DATA ANALYST basé au sein de notre siège très convivial de Montévrain (RER A, station Val d'Europe, à 40 mn du cœur de Paris) sur l'agglomération de Marne-la-Vallée, à moins de 40 minutes du cœur de Paris. Vos missions Au sein du Département Pièces de Rechange et Logistique (DPRL) au Service Projet et Appui aux CNPE (SPAC), et sous la responsabilité d'un tuteur de stage, vous participerez aux principales missions suivantes :  Analyser de la donnée sur la sécurisation des consommations de PDR (Pièces de Rechange) en croisant du flux logistique et des bases techniques sur des arrêts spécifiques.  Développer des indicateurs pour mesurer la performance du service SPAC  Expérimenter des analyses en lien avec l'IA  Analyse des causes des constats du département (AMDEC, PARETO) Ces missions sont au cœur du fonctionnement de la Division de Production Nucléaire et donc un tremplin pour un parcours professionnel vers les autres métiers de l'Unité et de la Division. Ce stage ouvre droit à une gratification selon une grille définie par EDF.Vous êtes en école d'ingénieur en deuxième année ou dernière année (BAC+5/Bac+4), en recherche d'un stage d'une durée de 4 à 6 mois. Doté(e) d'un bon relationnel, vous appréciez de travailler en équipe et d'interagir avec de multiples acteurs, dans le cadre de projets variés. Vos capacités d'analyse et de synthèse, vos qualités d'expression seront des atouts pour porter les sujets que vous pilotez auprès des différents interlocuteurs Compétences et qualités recherchées pour ce stage : - Proactivité et autonomie.- Rigoureux(se), vous avez le sens du résultat.- Une réelle appétence et maîtrise des outils (POWER BI, VBA, SQL.). Dans le groupe EDF, accueillir des personnes en situation de handicap fait partie de notre ADN.Notre objectif est d'ouvrir nos portes à toutes les compétences, toutes les énergies et toutes les personnalités sans exclusion. Le poste proposé est donc ouvert à toutes et à tous.  
+            ",M1419,Data analyst,,77389,77 - Rochette,CDI,exigée,[],[],2026-10-16 05:33:08,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+7990294,2026-10-16 05:33:07,Stage - Ingénieure ou Ingénieur data analyst en appui des chefs de segment F/H,"
+            Vous souhaitez participer à la construction d'un avenir énergétique responsable et bas carbone ?  Vous recherchez des missions variées, innovantes, qui ont du sens ?  Alors, rejoignez les femmes et les hommes du groupe EDF, acteur majeur de la transition énergétique.   Rejoindre EDF c'est intégrer :Un Groupe international qui innove pour développer des énergies neutres en CO2Avec 230 métiers différents il y en a forcément un pour vous !Une entreprise engagée dans l'accueil et la formation des étudiants + de 90% des étudiants recommandent EDF à l'issue de leur alternance ou de leur stage (source : enquête Happy Trainees 2026)Une opportunité vers une embauche L'Unité Technique Opérationnelle (UTO) intervient en appui de l'ensemble du parc nucléaire en exploitation. Elle apporte ses compétences en maintenance, logistique, pièces de rechange, expertise technique et relations fournisseurs. Ses équipes se composent à la fois de personnels expérimentés et de jeunes ingénieures et ingénieurs. L'UTO vous propose un stage d'études en tant qu'Ingénieur(e) Data analyst en appui des chefs de segment basé au sein de notre siège très convivial de Montévrain (RER A, station Val d'Europe, à 40 mn du cœur de Paris) sur l'agglomération de Marne-la-Vallée, à moins de 40 minutes du cœur de Paris. Vos missions Au sein du Département Performance Economique et Fournisseurs (DPEF) au Service Mission Politique Industrielle (MPI) et sous la responsabilité de votre tuteur, vous participerez aux principales missions suivantes :  Développer des outils SI permettant la mise à disposition des données requises dans le cadre des activités des Chefs de segment (ex : établir les stratégies industrielles, création de synthèses sur un industriel). Elaborer et automatiser la cartographie des marchés d'un segment. Ces missions sont au cœur du fonctionnement de la Division de Production Nucléaire et donc un tremplin pour un parcours professionnel vers les autres métiers de l'Unité et de la Division.Ce stage ouvre droit à une gratification selon une grille définie par EDF.Vous êtes étudiant(e) en deuxième année d'école d'ingénieur ou en première année de master (BAC+4) en informatique avec une composante en data analyst et en recherche d'un stage d'études de 4 à 6 mois.Doté(e) d'un bon relationnel, vous appréciez de travailler en équipe et d'interagir avec de multiples acteurs, dans le cadre de projets variés. Vos capacités d'analyse et de synthèse, vos qualités d'expression seront des atouts pour porter les sujets que vous pilotez auprès des différents interlocuteurs.  Compétences et qualités recherchées pour ce stage :- Maitrise des méthodes et outils de traitement des données,- Rigueur et curiosité- Aisance relationnelle Dans le groupe EDF, accueillir des personnes en situation de handicap fait partie de notre ADN.Notre objectif est d'ouvrir nos portes à toutes les compétences, toutes les énergies et toutes les personnalités sans exclusion. Le poste proposé est donc ouvert à toutes et à tous.
+            ",K2102,Coordinateur / Coordinatrice pédagogique,,77389,77 - Rochette,CDI,exigée,[],[],2026-10-16 05:33:07,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+7990021,2026-10-16 05:32:55,STAGE - Data Analyst & Développeur applications Power Platform F/H,"
+            Cette année, faites partie des 5000 stagiaires à rejoindre le groupe EDF !   Votre profil A la rentrée de septembre 2026, vous finalisez un BAC +5 (Master, écolde d'ingénieur ou formation spécialisée en Data Analytics et Transformation Digitale.La durée de stage envisagée pour ce poste est 6 mois. Compétences et qualités recherchéesMaîtrise des outils de traitement et d'analyse de données (Excel, Power BI, SQL).Connaissances en développement d'applications Microsoft Power Platform (Power Apps, Power Automate).Capacité à analyser des données complexes et à proposer des solutions innovantes.Autonomie, rigueur et esprit de synthèse.Bon relationnel et aptitude à travailler en équipe.Ce poste est fait pour vous !Vos missions  Au sein de l'équipe PMO de Penly, et sous la responsabilité de Manager de site, vous participerez tout au long de votre contrat à la digitalisation des processus du pilotage de projets et à la valorisation des données de performance via des solutions Power Platform et des outils décisionnels. Dans ce cadre, vos principales missions seront : Développer et maintenir des applications métiers sous Power Apps pour faciliter les activités et de contrôle de projet. Concevoir et automatiser des workflows numériques à l'aide de Power Automate afin d'améliorer l'efficacité des processus. Collecter, structurer et analyser les données provenant des différents sources projets pour produire des indicateurs pertinents. Créer et améliorer des tableaux de bords interactifs sous Power BI destinées aux équipes opérationnelles et au management. Participer à l'identification des besoins utilisateurs, proposer des solutions innovantes et accompagner le déploiement des outils développés. Vous serez accompagné par votre tuteur qui pourra faire évoluer vos missions en fonction de vos attentes, vos envies et vos idées en adéquation avec les enjeux de l'équipe.Ce qu'EDF peut vous offrir AvantagesVous profitez des activités sociales de l'entrepriseUne prise en charge de vos dépenses d'hébergements peut vous être proposée sous conditions Le Groupe EDF a pour ambition d'ouvrir ses portes à toutes les compétences et à toutes les énergies, sans exclusion.Le poste proposé est donc ouvert à toutes et à tous.Rejoindre EDF c'est intégrerUne entreprise engagée dans l'accueil et la formation des étudiants + de 92% des étudiants recommandent EDF à l'issue de leur alternance ou de leur stage (source : enquête Happy Trainees 2025)Un environnement qui offre la possibilité de se développerPrès de 90% de nos stagiaires déclarent avoir des opportunités d'apprendre et de développer leurs compétences(source : enquête Happy Trainees 2025)Une opportunité vers une embauche  En 2024, 56% des recrutements de jeunes diplômés étaient issus de l'alternance et du stageUn Groupe international, qui innove pour développer des énergies neutres en CO2Avec 230 métiers différents il y en a forcément un pour vous !  
+            ",M1419,Data analyst,,50034,50 - Baudre,CDI,exigée,[],[],2026-10-16 05:32:55,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+7990003,2026-10-16 05:32:55,STAGE - Bac+4/5 - Data Analyst F/H,"
+            Cette année, faites partie des 5000 stagiaires à rejoindre le groupe EDF !Votre profil A la rentrée 2026, vous préparez un Master ou Diplôme d'ingénieur spécialisé en Data Analytics/ Data Science/ Information ou Génie Industriel ou équivalentLa durée de stage envisagée pour ce poste est 4 à 6 mois, à Lyon.  Compétences et qualités recherchéesLa maîtrise de SQL ou autre langage de base de données est un plus.À l'aise avec Excel et les outils BI (Power BI idéalement).Appétence pour la manipulation, l'analyse et la visualisation de données.Rigueur, esprit d'analyse, proactif et capacité à interagir avec des interlocuteurs métiers variés Ce poste est fait pour vous !Vos missions  Au sein de la DCE, (Direction Construction et Essais), service OPC-Planning, équipe méthode et outils, vous participerez tout au long de votre contrat à la mise en place d'un outil d'Ordonnancement Pilotage et Coordination (OPC) incluant la méthodes Advanced Work Package (AWP) pour les chantiers EPR2. Dans ce cadre, vos principales missions seront : Définir et calculer des indicateurs de maturité et de qualité des données AWP. Contrôler la qualité, la cohérence, la complétude et la continuité des données entre les systèmes. Extraire et consolider des données issues des différents outils du programme (planning, ingénierie, construction, AWP). Identifier les ruptures de chaîne de données, anomalies et incohérences impactant les processus métier. Développer des tableaux de bord et reporting BI pour le suivi des KPI de qualité de données. Réaliser des analyses et formuler des recommandations d'amélioration auprès des équipes métier et digitales. Vous serez accompagné(e) par votre tuteur qui pourra faire évoluer vos missions en fonction de vos attentes, vos envies et vos idées en adéquation avec les enjeux de l'équipe.Ce qu'EDF peut vous offrir AvantagesVous profitez des activités sociales de l'entrepriseVous bénéficiez d'un remboursement minimum de 50% de votre titre de transport Une prise en charge de vos dépenses d'hébergements peut vous être proposée sous conditionsLe Groupe EDF a pour ambition d'ouvrir ses portes à toutes les compétences et à toutes les énergies, sans exclusion. Le poste proposé est donc ouvert à toutes et à tous.Rejoindre EDF c'est intégrerUne entreprise engagée dans l'accueil et la formation des étudiants+ de 92% des étudiants recommandent EDF à l'issue de leur alternance ou de leur stage (source : enquête Happy Trainees 2025)Un environnement qui offre la possibilité de se développerPrès de 90% de nos stagiaires déclarent avoir des opportunités d'apprendre et de développer leurs compétences (source : enquête Happy Trainees 2025)Une opportunité vers une embaucheEn 2024, 56% des recrutements de jeunes diplômés étaient issus de l'alternance et du stageUn Groupe international, qui innove pour développer des énergies neutres en CO2Avec 230 métiers différents il y en a forcément un pour vous !
+            ",M1811,Data engineer,,69381,69 - Lyon 1er Arrondissement,CDI,exigée,[],[],2026-10-16 05:32:55,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+7990269,2026-10-16 05:33:07,STAGE - Analyse de données vibratoires F/H,"
+            Cette année, soyez l'un des 6500 stagiaires à rejoindre le Groupe EDF!90% des étudiants recommandent l'entreprise à l'issue de leur alternance ou de leur stage.Découvrez en images nos orientations et nos valeurs sur la chaîne YouTube EDF : https://www.youtube.com/user/EDFCommunitymanager  Votre environnement Le service Comportement Machines (CM) regroupe 34 salariés au service des principaux moyens de production du Groupe EDF : centrales hydrauliques, nucléaires, thermiques et parcs éoliens.Il est spécialisé dans l'analyse des comportements dynamiques des machines tournantes, machines statiques et robinets nucléaires, en appui aux exploitants pour orienter les actions de maintenance, estimer la durée de vie résiduelle des équipements, et contribuer aux enjeux de performance, disponibilité et sûreté des installations. Le service CM assure également :La caractérisation et l'optimisation des performances des turbines hydrauliquesL'e-monitoring de sûreté des Conduites ForcéesL'e-monitoring des performances du parc hydrauliqueIl collabore étroitement avec le service ERM (Essais & Réglages Machine) et héberge le Centre de Compétences Acoustique, en charge des activités de mesurage, modélisation et analyse d'impact sonore sur les sites de production, ainsi que de l'évaluation de l'exposition sonore des travailleurs. Dans ce contexte, notre unité EDF DTG propose pour son service CM un stage sur le poste d'analyse de données vibratoires F/H.  Objectif du stageL'objectif du stage est de contribuer à la réalisation du bilan vibratoire d'un parc de motopompes, afin d'établir une cartographie précise de ces matériels.Ce projet s'inscrit dans une démarche d'amélioration de la fiabilité et de la maintenance prédictive des équipements. Votre mission  Évaluer les périodes d'analyse et extraire les données depuis la base de données nationale. Mettre en forme les données dans un format universel. Traiter les données à l'aide d'un outil de traitement du signal (nCode Glyphworks). Déterminer les niveaux des principaux indicateurs vibratoires associés. Mettre en forme les résultats à l'aide d'un outil graphique existant. Proposer de nouvelles fonctionnalités (développement en Python). Proposer des outils de suivi efficaces pour la mise en œuvre du bilan. Rédiger une note technique sur la méthodologie de réalisation du bilan vibratoire. Rédiger une première version du bilan vibratoire. Découvrez également les activités de la Division Technique Générale d'EDF sur la chaine YouTube EDF : Présentation des activités d'EDF DTGVotre profil   Vous êtes en fin d'école d'ingénieur (ENSIMAG, ENSAM, INSA.) avec spécialisation en traitement des données et connaissances en mécanique.Dans le cadre de votre diplôme BAC+4/5 vous avez un stage à effectuer.  Durée du stage : 6 mois  Lieu : 134 Chemin de l'Etang, 38950 Saint Martin Le Vinoux (à 15 minutes de Grenoble en transport en commun) Une visite de site de production électrique pourra être proposée.  Nous recherchons les compétences et qualités suivantes pour ce poste :Connaissances en traitement du signal appréciées.Maîtrise des outils de programmation (Python).Travail collaboratif, confiance en soi, maîtrise de soi et prise de recul.Rigueur et autonomie.  Ce qu'EDF peut vous offrirune aide au logement de 185 € maximum si obligation de déménager pour faire le stageune aide sur les abonnements de transport en commun (remboursement de 50% de l'abonnement mensuel)   Pour candidater votre CVune lettre de motivationvos bulletins de notes des deux dernières annéesDans le groupe EDF, accueillir des personnes en situation de handicap fait partie de notre ADN. Notre objectif est d'ouvrir nos portes à toutes les compétences, toutes les énergies et toutes les personnalités sans exclusion. Le poste proposé est donc ouvert à toutes et à tous.
+            ",M1419,Data analyst,,38185,38 - Grenoble,CDI,exigée,[],[],2026-10-16 05:33:07,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+7920360,2026-10-14 14:34:23,Stage - Analyste Performance F/H,"
+Quel environnement de travail ?
+
+La Direction technique Orange France (DTOF) est un acteur majeur de Lead The Future, ses métiers étant au coeur de cette ambition et de la réussite d'Orange. Elle oeuvre avec ses équipes, jour après jour, à la qualité des réseaux et à la mise en place de solutions techniques et applicatives pour faciliter l'expérience des clients et développer leurs usages.
+
+Au sein de la DTOF, la direction Plateformes de services (PFS) est au service de la stratégie d'opérateur multi-services d'Orange France (TV, mail, identité, SIM & Devices, services financiers, services 'maison protégée', ...). Elle porte les enjeux de production, d'exploitation des services, de qualité de service offerte et perçue par nos clients, de leur performance, de leur sécurité et de leur optimisation économique. 
+
+Au sein du domaine ADRES, le département SAXXO est en charge de la mise en production de services et d'enablers utilisés pour fournir les services digitaux des clients d'Orange France. Ces services sont hébergés sur une infrastructure Cloud privé d'Orange France.
+
+Les équipes prennent en charge toutes les étapes de qui mènent à la bonne exploitation (tests de métrologie, mise en supervision, mise en place du monitoring et des outils, vérification de l'exploitabilité...).
+
+Les équipes travaillent en mode agile en lien étroit avec les développeurs internes ou externes (DevOps) au travers de sprint. 
+
+        À quoi ressemble le poste ?
+Tu travailles à développer un système de suivi de la performance de l'activité au travers de l'utilisation de Microsoft PowerBI déjà en place au sein de l'équipe, à la fois pour les internes mais aussi pour le forfait de services en utilisant les données issues des outils métiers comme SWAN, Océane ou JIRA...
+Tu optimises la collecte des données en réalisant l'intégration des data hébergées sous GCP. Tu travailles en collaboration avec d'autres équipes qui utilisent les mêmes outils et contribue au projet Data de la direction Plateforme de Services.
+Tu analyses les données et suggères des évolutions permettant d'améliorer le fonctionnement au sein des équipes et tu proposes des évolutions de processus.
+Tu réalises la documentation et les présentations de tes travaux afin de garantir la pérennité de tes études.
+  
+ Qui recherchons-nous ?
+Il s'agit d'un stage de 6 mois à partir de février 2027.
+Tu prépares un diplôme de niveau Bac+4/5 dans une école d'ingénieur, spécialisé en informatique, science des données ou data analyse.
+Tu recherches un stage qui te permette de mettre en oeuvre tes connaissances et de découvrir le monde professionnel.
+Tu souhaites être formé(e) à des outils récents, encadré(e) par des experts, dans une ambiance positive et des évènements fédérateurs tout au long de l'année.
+La maîtrise de PowerBI est obligatoire pour le poste, et des connaissances sur Gitlab sont appréciables.
+Tu possèdes des qualités d'analyse, un bon esprit de synthèse et communiques facilement avec tous types d'interlocuteur, en français comme en anglais. Un niveau B1/B2 est obligatoire pour réussir le poste, surtout pour la lecture de la documentation qui est en anglais.
+Tu as le sens des responsabilités et tu es force de proposition. Tu sais faire preuve d'autonomie mais tu aimes également le travail d'équipe.
+Pour information, nous ne proposons pas de stage alterné (ni de stage avec trois interruptions ou plus) et nos stages ne peuvent pas être convertis en alternance (la campagne d'alternance commencera vers mars).
+",M1419,Data analyst,Orange SA,92020,92 - Châtillon,CDD,débutant,[],[],2026-10-14 14:34:23,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+8017609,2026-10-16 14:41:08,Stage ingénieur.e analyse de base de données modélisations explosion F/H,"En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise EDF recherche actuellement des profils :  Qui sommes-nous ?La DirIN est l'entité du Groupe EDF qui porte l'ensemble des activités d'ingénierie et de conception pour le parc en exploitation ainsi que les futurs réacteurs nucléaires. Elle intègre également la relation fournisseurs, de l'élaboration de la stratégie industrielle jusqu'à la mise en œuvre des contrats et au contrôle de la réalisation des fabrications.Nous sommes plus de salariés qui composons la Direction Technique (DT), l'une des directions de la DirIN. Actrice incontournable au sein de la filière nucléaire française, la DT fait rayonner son savoir-faire à l'international.Plus spécifiquement, nous intervenons en amont des projets de conception et sommes garants du respect des règles de sûreté tout au long du cycle de vie des installations nucléaires.Envie d'en savoir plus ? Consultez notre site internet :  https://www.edf.fr/groupe-edf Ce que nous pouvons accomplir ensembleVous rejoignez les 5 ingénieurs du pôle explosion du groupe IEI (Incendie & Explosion Internes).Ce pôle a pour mission d'estimer les conséquences de potentielles explosions dans les CNPE (Centres Nucléaires de Production d'Électricité) existants et futurs et de déterminer les moyens pour les en protéger. Ces études sont majoritairement réalisées à l'aide du logiciel FLACS.Un tuteur vous accompagne dans votre prise d'autonomie et de responsabilisation dans votre mission.Vous aurez pour mission de :- Prendre en main la base de données rassemblant un grand nombre d'études de modélisations d'explosion interne réalisées par EDF ;- Continuer à compléter cette base de données en créant de nouvelles routines d'extraction des information (langage Python et utilisation du module Python du logiciel de modélisation FLACS)- A partir des résultats, associé à une connaissance de la phénoménologie des explosions en milieu confiné, dégager des tendances permettant de prédire les effets possibles d'une explosion interne à partir de la configuration d'un local ou d'un scénario donné (base power BI).Ceci permettra à l'Entreprise de mieux capitaliser ses études et d'en tirer parti sans avoir systématiquement recours à des modélisations lorsque de nouveaux scénarios sont à investiguer.Votre profilVous êtes en dernière année de formation généraliste ou spécialisé en risques industriels.Vous avez de l'appétence pour la technique et le partage avec vos collègues, vous avez des capacités de développement et si possible des connaissances en programmation Python. Rémunération comprise entre 935 et euros/mois, complétée d'avantages du Groupe EDF (tarif subventionné pour la restauration d'entreprise, prise en charge d'une partie des frais de transport, accès aux activités sociales de l'entreprise.)Vous avez l'esprit critique, et le goût pour le travail d'enquête ?Vous avez envie de découvrir l'ingénierie nucléaire ?Vous partagez les mêmes valeurs d'entreprise responsable que les nôtres ?Vous souhaitez mettre votre regard au service de nos équipes ?Vous souhaitez apprendre au contact de nos experts ? Vous souhaitez devenir bâtisseur d'un avenir énergétique neutre en CO2, conciliant préservation de la planète, bien-être et développement, grâce à l'électricité et à des solutions et services innovants ? Rejoignez la DirIN !Dans le groupe EDF, accueillir des personnes en situation de handicap fait partie de notre ADN. Notre objectif est d'ouvrir nos portes à toutes les compétences, toutes les énergies et toutes les personnalités sans exclusion. Le poste proposé est donc ouvert à toutes et tous.",M1405,Data scientist,,01033,01 - Valserhône,CDI,débutant,[],[],2026-10-16 14:41:08,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+7990199,2026-10-16 05:33:04,Stage Ingénieur en méta modélisation - Etude de sûreté nucléaire F/H,"
+            Qui sommes-nous ?La DirIN est l'entité du Groupe EDF qui porte l'ensemble des activités d'ingénierie et de conception pour le parc en exploitation ainsi que les futurs réacteurs nucléaires. Elle intègre également la relation fournisseurs, de l'élaboration de la stratégie industrielle jusqu'à la mise en oeuvre des contrats et au contrôle de la réalisation des fabrications.Nous sommes plus de 1350 salariés qui composons la Direction Technique (DT), l'une des directions de la DirIN. Actrice incontournable au sein de la filière nucléaire française, la DT fait rayonner son savoir-faire à l'international.Plus spécifiquement, nous intervenons en amont des projets de conception et sommes garants du respect des règles de sûreté tout au long du cycle de vie des installations nucléaires.Envie d'en savoir plus ? Consultez notre site internet : https://www.edf.fr/groupe-edfCe que nous pouvons accomplir ensembleVous rejoignez les 16 ingénieurs du groupe Thermomécanique du crayon Combustible (TC) au sein du département Physique des Réacteur et du Combustible basé à Lyon.Ce groupe a pour mission de justifier la conception des crayons de combustible nucléaire, qui constituent le coeur des réacteurs nucléaires du parc EDF, en fonctionnement normal, incidentel et accidentel.Un tuteur vous accompagne dans votre prise d'autonomie et de responsabilisation dans votre mission.Vos missions :- Entrainer un réseau de neurones développé par EDF afin de prédire le comportement thermomécanique des crayons de combustible nucléaire- Exploiter ce réseau de neurones dans des cas concrets rencontrés dans les études de sureté- Analyser ses performances et proposer des améliorationsVotre profilVous êtes en dernière année d'école d'ingénieur ou d'une formation universitaire dans le domaine du nucléaire / de l'informatique / de la physique / de la mécanique / des matériaux avec une forte appétence pour la modélisation, les analyses physiques et le développement informatique.Il est recommandé d'être familier avec les environnements informatiques sous Linux et de posséder de bonnes connaissances du langage de programmation Python (utilisation de Pytorch).Rémunération comprise entre 935 et 1682 euros/mois, complétée d'avantages du Groupe EDF (tarif subventionné pour la restauration d'entreprise, prise en charge d'une partie des frais de transport, accès aux activités sociales de l'entreprise.)Vous souhaitez devenir bâtisseur d'un avenir énergétique neutre en CO2, conciliant préservation de la planète, bien-être et développement, grâce à l'électricité et à des solutions et services innovants ? Rejoignez la DirIN !Dans le groupe EDF, accueillir des personnes en situation de handicap fait partie de notre ADN. Notre objectif est d'ouvrir nos portes à toutes les compétences, toutes les énergies et toutes les personnalités sans exclusion. Le poste proposé est donc ouvert à toutes et tous.
+            ",M1405,Data scientist,,69381,69 - Lyon 1er Arrondissement,CDI,exigée,[],[],2026-10-16 05:33:04,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+7534352,2026-09-30 22:12:03,Stage - Data Engineer  F/H h/f,"Rejoins VISEO et découvre un monde de possibilités où l'Humain, le Collectif et le Challenge sont au cœur de tout ce que nous faisons. Qui es-tu ? Tu es étudiant en dernière année d'école d'ingénieurTu as une première expérience de stage dans le domaine de la Data.Tu as un intérêt prononcé pour les technologies Cloud et une forte appétence pour l'intégration de donnée et le développement.Idéalement tu possèdes un premier niveau de connaissances sur Microsoft Azure et/ou Google CloudTu as une parfaite maitrise de la langue française (oral et écrit) et un niveau d'anglais « courant » te permettant d'évoluer aisément dans des contextes internationaux.Ce que nous allons faire ensemble ?Tu seras rattaché à l'équipe Cloud Data Platforms qui travaille à la mise en place de plateformes modernes de données auprès de clients français mais également internationaux.Ton stage se déroulera en deux phases : Première partie : montée en compétences techniquesFormations pour monter en compétences sur les technologies en lien avec le projet (GCP ou Azure)Réalisation d'un projet interne, suivi par nos experts techniques, pour s'exercer,Deuxième partie : Projet ClientAccompagner et conseiller le client dans son adoption des Modern Data Platform dans Azure ou GoogleCloud (Etude d'architecture, préparation des DATA, FinOps, DevOps)Concevoir des architectures Cloud Data exploitant efficacement les services de données managés d'Azure ou GoogleCloudConduire des projets de déploiement des Modern Data Platform (Applications Cloud Native, Migration d'applications existantes) et participer à la mise en œuvre Etablir des relations de confiance avec les décisionnaires techniques et métiers afin de favoriser l'adoption du Cloud Microsoft Azure ou GoogleCloud à long terme au sein de l'entreprise. Fournir une expertise technique approfondie aux équipes projets Assister et former le client sur les usages et outils Data du Cloud Azure ou GoogleCloudRéaliser une veille technologique permanente sur les tendances du marché et les perspectives concurrentielles Ce que nous avons à t'offrir ?Tu bénéficieras d'un management de proximité tout au long de ton parcours chez VISEO.Ton encadrant, consultant expérimenté, sera à tes côtés pour favoriser ta montée en compétences, te challenger et te conseiller durant ton stage.En parallèle, une Campus Manager se tiendra disponible pour t'accompagner, s'assurer que ton stage se déroule au mieux et répondre à toutes tes questions.Un haut niveau d'expertise, de formation et de certification sur les différentes plateformes des éditeurs, Microsoft, Google, Snowflake & Databricks, avec qui nous avons bâti depuis de nombreuses années, des relations de partenariat fort et stratégique.Le développement d'aptitudes de futur Data Engineer dans un contexte client :Expertise technique sur les technologies Azure et/ou GoogleCloud, Snowflake & DatabricksCompétences autour des problématiques d'ingénierie des donnéesAppropriation de nouveaux concepts dans le monde de la Data (Datahub, Datalake, Lakehouse, DataLab & Cloud Data Warehouse)Méthodologie et rigueur professionnelleApproche réelle de la relation client et de la DataSens du service et du conseil.Les petits plus :La possibilité de télétravailler 1 jour maximum par semaineUne communauté active de passionnés : talks, retours d'expérience, événements internes et partage de connaissances.Avec 3000 collaborateurs intervenant sur 5 continents, VISEO concilie agilité et complémentarité de ses savoir-faire pour faire du numérique un réel levier de compétitivité et de performance.Employeur inclusif et engagé, VISEO agit au quotidien pour promouvoir la diversité, prévenir toute forme de discrimination et garantir un environnement de travail respectueux. Attachés à la mixité des équipes et à la richesse des parcours, nous encourageons toutes les candidatures, valorisons tous les talents, et mettons en œuvre tous les dispositifs adaptés nécessaires pour accompagner chaque talent dans la durée.#PositiveDigitalMakers",M1811,Data engineer,,31555,31 - Toulouse,CDI,exigée,[],[],2026-09-30 22:12:03,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+8017693,2026-10-16 14:41:11,Stage - Ingénieur Data & IA - Analyse de cohérence SI/PLM vs Exigences documentaires F/H F/H,"En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.
+L'entreprise EDF recherche actuellement des profils :
+Vous souhaitez enrichir vos compétences dans le domaine de l'éco conception et vivre une expérience professionnelle avec de vraies responsabilités ?
+Rejoignez :
+Un Groupe international, champion de la croissance bas carbone qui lutte au quotidien contre le réchauffement climatique !
+Le projet EPR2 vise à construire 3 paires de tranches nucléaires en optimisant la conception de l'EPR afin d'en améliorer la constructibilité et l'industrialisation. Sa conception et sa construction doivent notamment concrétiser deux objectifs prioritaires : réduction du coût et fiabilisation du planning de construction.
+Vous travaillerez au sein de la Direction Technique de la Direction de Projet EPR2, dans le groupe Performance Ingénierie (pôles : Data BIM & Process, Ingénierie Système, Gestion Configuration, Outils & PLM). Le stage s'inscrit au pôle Data en interface forte avec les autres pôles du groupe pour assurer la qualité et la cohérence des données du PLM EPR2 et des documents.
+Nous recherchons un(e) stagiaire en fin d'études. Vous interviendrez pour renforcer la cohérence data entre les documents (contrats, exigences, spécifications techniques, .) et leur déclinaison dans le PLM.
+Vous réaliserez une solution qui permette d'identifier les exigences dans nos documents et vérifier que leur déclinaison data dans le SI/PLM est complète, correcte et cohérente (traçabilité, attributs, règles de gestion). Vous travaillerez également à la valorisation des données du projet en développant des indicateurs pour le projet
+Vos missions
+Cadrer l'expression de besoin : périmètre documents (contrats, tech specs), jeux d'exigences, règles de cohérence à vérifier.
+Spécifier fonctionnellement la solution : cas d'usage, indicateurs de qualité (complétude, validité, unicité), parcours utilisateur.
+Proposer différents scénarios de solution : approche heuristique/NLP, moteur de règles, graphe d'exigences, RAG.
+Concevoir la solution (fonctionnel & technique) : architecture Data/IA, choix des composants (NLP, index, graph), pipelines.
+Définir le planning d'implémentation : jalons, critères de réussite, stratégie de tests & validation métier.
+Implémenter la solution et la faire valider aux métiers : POC → pilote → industrialisation (documentation, transfert).
+Vous interagirez avec les équipes PLM EPR2, Ingénierie Système (exigences/validation), et Data (1D/2D/3D, continuité numérique) pour garantir le bon alignement des données et la traçabilité.
+Vous développerez des indicateurs de pilotage de projet, de suivi de cohérence, de suivi de maturité,. Les développements pourront se faire avec le langage Python.
+Vous avez de solides bases en NLP, recherche d'information, modélisation de règles, graphes et data engineering. Vous avez des capacités à analyser et  structurer des données complexes et à formaliser des règles.
+Vous avez un bon relationnel, de l'autonomie, de la rigueur, et sens du résultat.
+Dans le groupe EDF accueillir des personnes en situation de handicap fait partie de notre ADN. Notre objectif est d'ouvrir nos portes à toutes les compétences, toutes les énergies et toutes les personnalités sans exclusion. Le poste proposé est donc ouvert à toutes et à tous.",M1811,Data engineer,,01033,01 - Valserhône,CDI,débutant,[],[],2026-10-23 13:37:08,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+7990055,2026-10-16 05:32:57,STAGE - Data Centric Engineering & Automatisation de la Production d'Études d'Ingénierie F/H,"
+            Cette année, faites partie des 5000 stagiaires à rejoindre le groupe EDF !Votre profil  A la rentrée 2025, vous serez titulaire d'un diplôme Bac+4 (3ème année d'école d'ingénieur ou équivalent), et vous préparez un diplôme d'ingénieur avec une spécialisation en informatique, systèmes industriels, data, génie industriel ou ingénierie des systèmes complexes.La durée de stage envisagée pour ce poste est de 6 mois.Compétences et qualités recherchéesBonne maîtrise de Microsoft Office 365, connaissances de Word avancé et ExcelIntérêt pour Power Platform (Power Automate, Power Apps, Power BI)Bases en modélisation de données (UML, bases SQL ou graphes)Sensibilité aux approches MBSE, PLM ou Digital TwinCuriosité, esprit d'innovation, autonomie et rigueurCapacité d'analyse et de synthèse, force de propositionCe poste est fait pour vous ! MissionAu sein d'une équipe d'ingénierie et de transformation, et sous la responsabilité de votre tuteur, vous participerez tout au long de votre contrat à l'étude et au développement d'une démarche de Data Centric Engineering visant à automatiser la production de documents d'ingénierie à partir d'un modèle de données métier structuré.Dans ce cadre, vos principales missions seront : Étudier les principes du Data Centric Engineering et du Digital Thread, et définir un modèle de données métier pour la production d'études Concevoir des modèles Word intelligents utilisant les Content Controls et développer des workflows automatisés avec Power Automate Mettre en place un référentiel de données basé sur SharePoint et Microsoft Lists Générer automatiquement des notes d'études, fiches techniques et spécifications Réaliser un démonstrateur industriel et mesurer les gains obtenus en termes de productivité, qualité et capitalisationVous serez accompagné par votre tuteur qui pourra faire évoluer vos missions en fonction de vos attentes, vos envies et vos idées en adéquation avec Ce qu'EDF peut vous offrir AvantagesVous profitez des activités sociales de l'entrepriseVous bénéficiez d'un remboursement minimum de 50% de votre titre de transport Une prise en charge de vos dépenses d'hébergement peut vous être proposée sous conditionsLe Groupe EDF a pour ambition d'ouvrir ses portes à toutes les compétences et à toutes les énergies, sans exclusion. Le poste proposé est donc ouvert à toutes et à tous.Rejoindre EDF c'est intégrerUne entreprise engagée dans l'accueil et la formation des étudiantsde 92% des étudiants recommandent EDF à l'issue de leur alternance ou de leur stage (source : enquête Happy Trainees 2025)Un environnement qui offre la possibilité de se développer Près de 90% de nos stagiaires déclarent avoir des opportunités d'apprendre et de développer leurs compétences (source : enquête Happy Trainees 2025)Une opportunité vers une embauche En 2024, 56% des recrutements de jeunes diplômés étaient issus de l'alternance et du stageUn Groupe international, qui innove pour développer des énergies neutres en CO2 Avec 230 métiers différents il y en a forcément un pour vous ! 
+            ",M1811,Data engineer,,92050,92 - Nanterre,CDI,exigée,[],[],2026-10-16 05:32:57,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+8017699,2026-10-16 14:41:11,Stage - Bac +5 - Ingénieure/Ingénieur Data Analytics F/H,"En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.
+L'entreprise EDF recherche actuellement des profils :
+Vos missions ?
+Au sein d'un Centre Nucléaire de Production d'Électricité, et sous la responsabilité d'un manager de service, vous participerez tout au long de votre contrat à l'amélioration de la performance des activités de maintenance et à l'optimisation des Lead Time. En combinant analyse de données, compréhension des processus industriels et présence sur le terrain, vous contribuerez à l'analyse de la performance industrielle du site, à l'identification de leviers d'amélioration concrets et à l'accompagnement des équipes dans une démarche d'amélioration continue.
+Dans ce cadre, vos principales missions seront : 
+- Cartographier et analyser les processus liés aux activités de maintenance
+- Exploiter les données issues des outils EDF et analyser les écarts de performance
+- Construire des tableaux de bord de pilotage sous Excel et Power BI
+- Identifier et proposer des leviers d'optimisation des délais d'activités
+- Tester des solutions sur le terrain et mesurer les gains obtenus
+Vous serez accompagné par votre tuteur qui pourra faire évoluer vos missions en fonction de vos attentes, vos envies et vos idées en adéquation avec les enjeux de l'équipe.
+Après une phase d'intégration, des modalités de télétravail pourront être envisagées selon les besoins du service, l'autonomie acquise et l'organisation locale de l'équipe et de la Direction.
+Vous êtes titulaire d'un Bac +4 scientifique ou technique et vous préparerez un Bac +5 en école d'ingénieur avec une spécialisation en génie industriel, maintenance, supply chain ou data. La durée de stage envisagée pour ce poste est 6 mois. Le stage se déroule à Braud-et-Saint-Louis, avec un démarrage prévu fin d'année / début .
+Compétences et qualités recherchées :
+- Maîtrise avancée d'Excel
+- Connaissance de Power BI et/ou Python
+- Capacité d'analyse et de structuration
+- Aisance relationnelle avec des interlocuteurs variés
+- Intérêt pour les environnements industriels exigeants
+?Ce qu'EDF peut vous offrir ?
+Votre gratification sera comprise entre euros/mois et euros/mois conformément à la règlementation en vigueur pour les stages et sera complétée d'avantages du Groupe EDF (tarif subventionné pour la restauration d'entreprise, possibilité de prendre les transports mis à disposition par l'entreprise, prise en charge de vos dépenses d'hébergements sous conditions, accès aux activités sociales de l'entreprise .).
+La diversité alimente notre performance. Dans le groupe EDF, accueillir des personnes en situation de handicap fait partie de notre ADN. Notre objectif est d'ouvrir nos portes à toutes les compétences, toutes les énergies et toutes les personnalités sans exclusion. Le poste proposé est donc ouvert à toutes et à tous.
+Rejoindre EDF c'est intégrer :
+- Un environnement qui offre la possibilité de se développer : près de 90% de nos stagiaires déclarent avoir des opportunités d'apprendre et de développer leurs compétences (source : enquête Happy Trainees )
+- Un Groupe international, qui innove pour développer des énergies neutres en CO2, avec 230 métiers différents il y en a forcément un pour vous !
+- Une opportunité vers une embauche : en , 56% des recrutements de jeunes diplômés étaient issus de l'alternance et du stage.
+Epanouissez-vous au sein d'un Groupe qui révèle.",M1811,Data engineer,,08189,08 - Girondelle,CDI,débutant,[],[],2026-10-23 13:37:13,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+7990192,2026-10-16 05:33:04,Stage Ingénieur Mécanique et Data Science F/H,"
+            Qui sommes-nous ?La DirIN est l'entité du Groupe EDF qui porte l'ensemble des activités d'ingénierie et de conception pour le parc en exploitation ainsi que les futurs réacteurs nucléaires. Elle intègre également la relation fournisseurs, de l'élaboration de la stratégie industrielle jusqu'à la mise en œuvre des contrats et au contrôle de la réalisation des fabrications.Nous sommes plus de 1350 salariés qui composons la Direction Technique (DT), l'une des directions de la DirIN. Actrice incontournable au sein de la filière nucléaire française, la DT fait rayonner son savoir-faire à l'international.Plus spécifiquement, nous intervenons en amont des projets de conception et sommes garants du respect des règles de sûreté tout au long du cycle de vie des installations nucléaires.Envie d'en savoir plus ? Consultez notre site internet :  https://www.edf.fr/groupe-edf Ce que nous pouvons accomplir ensembleVous rejoignez les 10 ingénieurs du groupe produits Combustibles et Assemblages du département Physique des Réacteurs et du Combustible.Ce groupe s'assure de la bonne prise en compte du comportement mécanique de l'assemblage combustible (AC) et des grappes de contrôle dans la démonstration de sûreté des réacteurs nucléaires de production d'électricité. Dans ce cadre, les ingénieurs du groupe sont amenés à réaliser des calculs mécaniques en support à cette démonstration.Afin d'améliorer notre compréhension de l'influence des paramètres d'entrée sur le comportement mécaniques des AC d'un côté et des grappes de l'autre, vous aurez pour mission de :- Etablir un plan d'expérience- Produire un méta-modèle des codes mécaniques (krigeage, réseau de neurone, chaos polynomial, autres.)- Calculer les sorties à partir du plan d'expérience échantillonné- Analyser les résultats (indices de Sobol, .)- Documenter vos travaux et développements à travers un rapport et une documentation dédiée.  Votre profilVous êtes en dernière année d'école d'ingénieur (BAC+5) ou d'une formation universitaire équivalente avec une spécialisation en mécanique et science des données.Une bonne connaissance des outils de simulation numérique est appréciée, ainsi qu'une appétence pour le langage de programmation PYTHON.Rémunération comprise entre 935 et 1682 euros/mois, complétée d'avantages du Groupe EDF (tarif subventionné pour la restauration d'entreprise, prise en charge d'une partie des frais de transport, accès aux activités sociales de l'entreprise.)Vous avez l'esprit critique ?Vous avez envie de découvrir l'ingénierie nucléaire ?Vous partagez les mêmes valeurs d'entreprise responsable que les nôtres ?Vous souhaitez mettre votre regard au service de nos équipes ?Vous souhaitez apprendre au contact de nos experts ? Vous souhaitez devenir bâtisseur d'un avenir énergétique neutre en CO2, conciliant préservation de la planète, bien-être et développement, grâce à l'électricité et à des solutions et services innovants ? Rejoignez la DirIN !Dans le groupe EDF, accueillir des personnes en situation de handicap fait partie de notre ADN. Notre objectif est d'ouvrir nos portes à toutes les compétences, toutes les énergies et toutes les personnalités sans exclusion. Le poste proposé est donc ouvert à toutes et tous.
+            ",M1811,Data engineer,,69381,69 - Lyon 1er Arrondissement,CDI,exigée,[],[],2026-10-16 05:33:04,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+7990044,2026-10-16 05:32:56,STAGE - Référentiel de données vibratoires F/H,"
+            Cette année, soyez l'un des 6500 stagiaires à rejoindre le Groupe EDF !90% des étudiants recommandent l'entreprise à l'issue de leur alternance ou de leur stage.Découvrez en images nos orientations et nos valeurs sur la chaîne YouTube EDF : https://www.youtube.com/user/EDFCommunitymanager   Votre environnementLe service Comportement Machines (CM) regroupe 34 salariés au service des principaux moyens de production du Groupe EDF : centrales hydrauliques, nucléaires, thermiques et parcs éoliens.Il est spécialisé dans l'analyse des comportements dynamiques des machines tournantes, machines statiques et robinets nucléaires, en appui aux exploitants pour orienter les actions de maintenance, estimer la durée de vie résiduelle des équipements, et contribuer aux enjeux de performance, disponibilité et sûreté des installations.Le service CM assure également :La caractérisation et l'optimisation des performances des turbines hydrauliquesL'e-monitoring de sûreté des Conduites ForcéesL'e-monitoring des performances du parc hydrauliqueIl collabore étroitement avec le service ERM (Essais & Réglages Machine) et héberge le Centre de Compétences Acoustique, en charge des activités de mesurage, modélisation et analyse d'impact sonore sur les sites de production, ainsi que de l'évaluation de l'exposition sonore des travailleurs.  Objectif du stage L'objectif du stage est de contribuer à la mise à jour du référentiel EDF HYDRO en réévaluant les seuils d'acceptabilité appliqués aux mécanismes de manœuvre des portes d'écluses du Rhin et aux turbines Francis, à partir des mesures réalisées ces dernières années. Cette étude permettra d'affiner les critères existants et d'améliorer la pertinence des analyses. Votre mission   Exploiter les données vibratoires expérimentales disponibles dans les bases de données DTG. Réaliser des calculs statistiques afin de réévaluer les seuils d'acceptabilité des mécanismes de manœuvre des portes d'écluses du Rhin. Identifier des familles de matériels présentant des comportements vibratoires similaires et proposer des seuils adaptés. Comparer les seuils d'acceptabilité des instabilités hydrauliques des turbines Francis aux mesures réalisées ces dernières années. Analyser les résultats obtenus et proposer des évolutions des critères d'acceptabilité lorsque cela est pertinent. Contribuer à la mise à jour du référentiel EDF HYDRO. Découvrez également les activités de la Division Technique Générale d'EDF sur la chaine YouTube EDF : Présentation des activités d'EDF DTGVotre profil  Vous êtes en 3ème année d'un cycle ingénieur et recherchez un stage.OuVous êtes en 1ère année de master en mécanique. Dans le cadre de votre diplôme BAC+4/5 vous avez un stage à effectuer.Vous avez un intérêt pour le monde de la production d'électricité et plus particulièrement pour l'hydroélectricité.  Durée du stage : 2 mois  Lieu :134 Chemin de l'Etang, 38950 Saint Martin Le Vinoux (à 15 minutes de Grenoble en transport en commun)  Nous recherchons les compétences et qualités suivantes pour ce poste :Maîtrise des outils bureautiques de base (Pack Office)Appétence pour le traitement de données et l'analyse statistiqueDes connaissances de base en Python sont appréciées, sans être indispensablesRigueur, autonomie et capacité d'adaptation  Ce qu'EDF peut vous offrirune aide au logement de 185 € maximum si obligation de déménager pour faire le stageune aide sur les abonnements de transport en commun (remboursement de 70% de l'abonnement mensuel)  Pour candidater votre CVune lettre de motivationvos bulletins de notes des deux dernières années  Dans le groupe EDF accueillir des personnes en situation de handicap fait partie de notre ADN. Notre objectif est d'ouvrir nos portes à toutes les compétences, toutes les énergies et toutes les personnalités sans exclusion. Le poste proposé est donc ouvert à toutes et à tous.
+            ",M1811,Data engineer,,38185,38 - Grenoble,CDI,exigée,[],[],2026-10-16 05:32:56,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+7133237,2026-09-23 12:17:00,Stage - Développeur/euse Java augmenté/e par l'IA - Transport - Lyon H/F,"Votre futur environnement de travail :
+Intéressé/e par la transformation digitale et les innovations technologiques ?
+Voici 4 bonnes raisons de rejoindre la région Auvergne Rhône-Alpes :
+Une variété de projets pour des entreprises locales et des grands groupes dans des secteurs divers : énergie, télécoms, transports, industrie, tertiaire, banque, santé, services publics ;
+Des postes diversifiés en intégration sur des domaines innovants : Cloud, Big Data, IA, SAP ;
+Un accompagnement RH, une proximité managériale et des perspectives de carrière ;
+Des équipes dynamiques à taille humaine et des communautés métier aux compétences variées.
+Par exemple, nous vous proposons de prendre part à l'initiative Tech'me UP qui a pour but de valoriser les filières techniques chez Sopra Steria.
+Les axes principaux sont les suivants :
+Excellence Tech : développer les compétences par du craftsmanship et de l'algorithmie, améliorer les environnements de développement pour répondre aux enjeux de time-to-market et de qualité ;
+Image Tech : préparation et répétition de talk en interne et en externe, conférences et rédaction de billets tech ;
+Développement humain : permettre à chaque développeur/euse et architecte de trouver sa voie d'évolution jusqu'au plus haut niveau et mettre en lumière les compétences des expert/es !
+Contexte du poste
+Au sein de la Business Unit Transport, les équipes développent et font évoluer des plateformes critiques d'échange, de transformation et de supervision de données. Vous rejoignez une équipe Agile encadrée par un Technical Leader et votre tuteur, et contribuez à des services Java cloud-native dédiés à la médiation de flux.
+Vous participez pleinement à la vie de l'équipe, aux cérémonies Agile et aux évolutions de la solution. Vous utilisez également GitHub Copilot et le framework BMAD afin d'expérimenter, de sécuriser et de mesurer les apports de l'IA générative dans les activités de développement logiciel.
+Votre rôle et vos missions
+Vous participez activement au développement de composants Java et de flux de données :
+Analyser les besoins et participer à la conception technique.
+Développer des microservices, API et médiations en Java avec Spring Boot ou Quarkus.
+Implémenter des échanges synchrones et asynchrones avec REST, JMS, Kafka et Apache Camel.
+Modéliser et exploiter les données avec une base SQL, selon les besoins du projet.
+Réaliser les tests unitaires et d'intégration, les revues de code et la documentation associée.
+Intégrer les développements dans la chaîne CI/CD et contribuer aux déploiements sur AWS.
+Utiliser GitHub Copilot pour accélérer le développement, les tests et la compréhension du code.
+Expérimenter BMAD pour structurer le besoin, l'architecture et le delivery avec des agents spécialisés.
+Environnement technologique : Java, Spring Boot, Quarkus, Apache Camel, Kafka, REST, JMS, SQL, AWS, Docker, Kubernetes, Maven, GitLab CI, Jenkins, SonarQube, Datadog, Jira, méthodes Agile.
+Les apports du stage
+Développer une fonctionnalité ou un flux de bout en bout, de la conception au déploiement.
+Approfondir Java, les architectures distribuées et les services cloud AWS.
+Découvrir les enjeux de performance, de traçabilité, d'observabilité et de haute disponibilité.
+Maîtriser un usage responsable de l'IA avec contextualisation, contrôle et validation humaine.
+Évoluer au sein d'une équipe expérimentée et gagner progressivement en autonomie.",K1712,Pilote d'aéronef militaire,,69123,69 - Lyon,CDI,débutant,[],[],2026-10-27 12:59:33,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,stage hors périmètre,,
+6751921,2026-09-09 07:00:55,Data Analyst (H/F),"Vous êtes mordu(e) d'innovation et êtes prêt(e) à relever de nouveaux défis captivants ? Vous avez une envie de plonger tête la premier/ière dans l'univers démesuré du Marketing Digital ? Ne cherchez plus, Editus est l'entreprise qu'il vous faut !Intégrer Editus c'est se laisser séduire par une entreprise collaborative et « data oriented », qui place la donnée au cœur de ses métiers.Fun, Target et Team Spirit ça vous parle ? Ce sont justement les valeurs par lesquelles sont animés nos collaborateurs !Base de données référente au Luxembourg, Editus est aussi le Partenaire Marketing de nombreur/euses entreprises au niveau local. Notre ambition est de proposer à nos clients des solutions Marketing sur mesure et adaptées à leurs besoins. Et si vous deveniez notre futur(e) Data Analyst (H/F) ? Responsabilités Rattaché(e) au Directeur Innovation & Technologie et en interaction régulier/ière avec les services Marketing et Commercial, vos responsabilités seront les suivant/antes : Analyse de données et modélisation des indicateurs métier Explorer et analyser les jeux de données existants pour identifier les leviers d'exploitation métierÉvaluer la qualité, la pertinence et la richesse des données collectéesTraduire les problématiques business en analyses et en indicateurs exploitables, en lien direct avec les parties prenant/antesConcevoir les modèles de données adaptés aux indicateurs identifiésDévelopper et maintenir des tableaux de bord orientés décision Gestion et supervision de la plateforme Data Cloud Assurer la supervision opérationnelle de la plateforme Data POST (Hue, Zeppelin, Airflow à venir)Suivre son évolution, gérer les migrations, incidents et performancesGarantir la disponibilité et la fiabilité des outils analytiques déployés Conception et optimisation des pipelines de données Développer et maintenir des pipelines de traitement de données (Python, PySpark)Optimiser les traitements pour garantir leur scalabilité et efficacitéParticiper à la structuration technique de l'écosystème analytique Architecture, automatisation et CI/CD Concevoir et opérer les environnements analytiques conteneurisés (Docker), du développement local à la productionOrchestrer les traitements et livrables analytiques via Airflow (DAGs, dépendances, reprise sur incident, alerting)Intégrer les pratiques DevOps dans les projets data : versioning, tests automatisés, revue de code, reproductibilité des traitementsContribuer à la conception du backend data et à l'automatisation des flux de bout en bout Innovation et data science Conduire des POC autour de l'intelligence artificielle et du machine learningUtiliser les librairies Python (pandas, scikit-learn, matplotlib, etc.) pour expérimenter et proposer de nouveaux modèlesFaire « parler » les données à travers des analyses prédictives ou exploratoires Intelligence artificielle et exploitation des modèles de langage Concevoir et industrialiser des cas d'usage IA sur le patrimoine de données (assistants d'accès à la donnée, extraction et structuration automatisées, enrichissement de contenu)Préparer le contexte nécessaire aux modèles : couche sémantique, documentation des métriques, savoir procédural sur les jeux de donnéesÉvaluer et maintenir la qualité des systèmes IA dans le temps : jeux d'évaluation sur questions métier réelles, mesure de la dérive, non-régressionEncadrer les enjeux de fiabilité, de coût, de confidentialité et de conformité des traitements IAAssurer une veille active et arbitrer entre solutions internes et briques éditeurs Pérennité et évolution de la solution Insights de mobilité Assurer le maintien en conditions opérationnelles du produit : surveillance des traitements, traitement des anomalies, mise à jour des référentiels et des dépendancesGarantir la reproductibilité et la traçabilité des résultats (versioning des jeux de données, des facteurs de projection et des méthodes de calcul)Faire évoluer le produit : nouvelles granularités, nouveaux indicateurs, extension à de nouveaux usages, contribution à la roadmapDocumenter la solution, assurer le transfert de connaissance et porter la relation technique avec les partenaires Compétences requises Vous et vos points forts : Excellente maîtrise de Python et de ses librairies data (pandas, numpy, matplotlib, scikit-learn, etc.)Connaissance avancée de PySpark pour le traitement distribuéBonne pratique des outils de visualisation et d'analyse (Hue, Zeppelin,Power BI ou équivalent)Expérience en modélisation de données et création d'indicateursConnaissance des workflows de traitement automatisés (Airflow souhaité)Compréhension des environnements CI/CD, backend data et gestion de plateforme cloudSensibilité aux enjeux de qualité, gouvernance et sécurité des donnéesConteneurisation (Docker) et environnements reproductiblesConnaissance CI/CD sous Azure...",M1419,Data analyst,,,Luxembourg,CDI,exigée,[],[],2026-10-31 07:00:44,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,offre à l'étranger,,
+8231258,2026-10-24 07:00:56,REGULATORY REPORTING IT ANALYST WKFS (H/F),"Regulatory Reporting IT Analyst WKFS Contexte : Notre client, une banque luxembourgeoise, recherche 2 profils disposant de compétences principalement techniques, assorties de connaissances fonctionnelles nécessaires à l'exécution de leurs missions de « Regulatory Reporting IT Analyst ». Ces personnes seront affectées à l'équipe « Pilotage & Support » du département Informatique et intègreront : L'équipe projet de migration de l'application RegPro (WKFS) vers RRH (Regnology) L'équipe de maintenance et de support sur les applications RegPro et RiskPro principalement ainsi que sur d'autres applications réglementaires Les profils recherchés doivent impérativement être orientés IT avec de bonnes connaissances sur les process et outils de reporting réglementaires RegPro (WKFS) et/ou RRH (Regnology). Informations sur la mission : Durée : 6 mois renouvelables Taux d'occupation : temps plein Lieu : Leudelange Démarrage souhaité : // Votre Mission : Travaux d'interfaçage des outils RegPro ou RRH (analyse des besoins, analyse des systèmes sources, élaboration et mise en place de solutions d'interfaçage) Rédaction de spécifications technico-fonctionnelles à destination des développeurs Tests, scenarii de tests Alimentation des rapports en amont de leur construction Analyse de données systèmes tiers, recherche de données Lecture / Compréhension de dossiers d'architecture IT Collaboration avec les équipes techniques et fonctionnelles Communication avec les fournisseurs Votre profil : Bonnes connaissances des interfaces de l'outil de reporting RegPro (WKFS) ou RRH (Regnology) Bonne maîtrise des requêtes SQL obligatoire La connaissance de T est un avantage important Expérience de minimum 3 ans dans un poste similaire, dans le secteur bancaire et dans le domaine du reporting réglementaire Bonnes compétences de communication et de rédaction Capacité à collaborer avec les différentes parties prenant/antes Autonomie, rigueur, esprit analytique, esprit d'équipe et force de proposition Maîtrise des langues : excellente maîtrise du français et maîtrise de l'anglais Envoyez votre candidature comprenant une lettre de motivation et un C.V. détaillé à  ou contactez-nous directement au +   pour plus de renseignements. Votre candidature sera traitée en toute confidentialité. ",M1419,Data analyst,,,Luxembourg,CDI,débutant,[],[],2026-10-31 07:00:47,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,offre à l'étranger,,
+8103388,2026-10-20 14:34:38,Data Engineer F/H,"Viveris est un groupe de conseil et d'ingénierie spécialisé dans la conduite et la réalisation de projets dans les domaines de l'informatique et de l'électronique.
+
+S'engager avec Viveris, c'est l'assurance de relever des défis techniques et humains tout en travaillant sur des projets innovants dans un environnement collaboratif et solidaire. 
+
+        Contexte de la mission:
+ 
+ Dans le cadre du développement de nos activités data et de la montée en puissance de nos plateformes analytiques, nous recherchons un Data Engineer pour concevoir, construire et optimiser les pipelines de données alimentant nos applications métiers, nos plateformes analytiques et nos modèles d'intelligence artificielle.Vous rejoindrez une équipe Data pluridisciplinaire (Data Engineers, Data Scientists, Data Analysts, Architectes) et interviendrez sur toute la chaîne de traitement de la donnée : ingestion, transformation, structuration, optimisation, industrialisation et monitoring.
+
+Vos responsabilités:
+ 
+ Vous serez en charge de: 
+
+ - Concevoir, développer et maintenir des pipelines de données robustes (batch & streaming)
+ - Industrialiser la collecte, la transformation et la mise à disposition des données (ETL/ELT)
+ - Assurer la qualité, la fiabilité et la disponibilité des datasets critiques
+ - Participer à la modélisation et à la structuration des données (Data Lake, Data Warehouse)
+ - Collaborer avec Data Scientists & Analysts pour fournir des données fiables et exploitables
+ - Contribuer aux choix techniques et à l'évolution de l'architecture data
+ - Documenter les pipelines, les schémas et les bonnes pratiques d'exploitation
+
+
+
+
+
+
+
+
+  
+ Profil recherché:
+ 
+ Diplômé(e) d'une école d'ingénieur ou d'un Master (Bac+5) en informatique, mathématiques, data engineering ou domaine équivalent.Vous justifiez d'une première expérience réussie en Data Engineering, idéalement dans un environnement cloud ou distribué.
+Vous êtes reconnu(e) pour :
+
+ - votre sens du détail et votre rigueur technique
+ - votre capacité d'analyse et de résolution de problèmes
+ - votre autonomie, votre organisation et votre capacité à travailler en équipe
+ - votre intérêt pour les architectures data modernes et les bonnes pratiques DevOps
+
+
+La maîtrise de l'anglais professionnel est un plus selon les projets.
+
+Compétences techniques:
+
+ - Python / SQL
+ - Spark / PySpark (ou équivalent)
+ - ETL/ELT et traitements batch & streaming
+ - AWS, Azure ou GCP
+ - Data Lake / Data Warehouse (S3, ADLS, BigQuery, Snowflake...)
+ - Architectures distribuées : Spark, Databricks, Hadoop
+ - Tests automatiques, observabilité des pipelines
+ - Catalogage & gouvernance (Data Catalog, Data Quality tools)
+
+
+Nos avantages:
+ 
+
+ - Rémunération attractive et évolutive
+ - Assurance santé DKV
+ - Assurance groupe
+ - Tickets restaurant
+ - Voiture de fonction ou plan mobilité (sous conditions)
+ - Primes d'intéressement, de participation et de cooptation
+ - Jusqu'à 2 jours de télétravail par semaine
+ - Formation continue via LinkedIn Learning
+
+",M1811,Data engineer,VIVERIS,,Belgique,CDI,exigée,[],[],2026-10-20 14:34:38,False,"Annuel de 40000.0 Euros à 45000.0 Euros - assurance, tickets restaurants ",2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,offre à l'étranger,,
+7735656,2026-10-07 11:30:54,DEEP - Datacenter Project Engineer (H/F)," Afin de renforcer les équipes de DEEP au sein de Business Line Datacenter, nous recherchons actuellement un(e) Datacenter Project Engineer (m/f/n) à temps plein. Ce rôle consiste à gérer tout projet lié aux installations techniques nécessaires au fonctionnement des Datacenters mais également aux projets d'aménagement et d'hébergement des systèmes informatiques dans les espaces spécifiques pour les Clients de DEEP. Ceci s'applique aussi bien aux Datacenters actuels de DEEP qu'à d'autres sites futurs. Véritable chef d'orchestre technique, vous intervenez depuis les phases d'étude et de conception jusqu'à la mise en service des installations, en garantissant le respect des objectifs de qualité, coût, délai, performance et sécurité. Cela inclut également la mise en place des infrastructures techniques (électricité, racks, data, télécom, salles IT colocation), dans un respect strict des conditions contractuelles.Vos missions Piloter des projets d'infrastructures techniques pour les Datacenters DEEP, de l'étude à la mise en service. Recueillir les besoins, élaborer les cahiers des charges et coordonner les intervenants internes et externes. Superviser les phases d'installation, de tests et de réception en garantissant le respect des coûts, délais, qualité et sécurité. Concevoir et faire évoluer les infrastructures électriques et énergétiques des sites critiques. Participer à l'urbanisation et à l'aménagement des salles IT, espaces techniques et solutions d'hébergement clients. Évaluer les impacts techniques liés à l'intégration de nouvelles infrastructures et accompagner les projets clients. Contribuer aux projets de construction, rénovation et extension du patrimoine technique exploité par DEEP. Participer aux démarches d'amélioration continue, aux audits et au maintien des certifications et standards techniques. Représenter DEEP auprès des clients, fournisseurs et partenaires sur les sujets techniques liés aux projets.  Votre profil Diplôme d'Ingénieur, Bachelor technique ou équivalent. Minimum 5 ans d'expérience dans la gestion de projets techniques complexes. Expérience dans un ou plusieurs des domaines suivants : Datacenters, électricité industrielle, distribution d'énergie ou infrastructures critiques. Solides compétences en gestion de projet et coordination de parties prenant/antes multiples. Bonne connaissance des infrastructures électriques et des environnements techniques critiques. Sens de l'organisation, esprit d'analyse et capacité à piloter plusieurs projets en parallèle. Français courant et anglais professionnel indispensables.La maîtrise du luxembourgeois ou de l'allemand constitue un atout. Intéressé(e) ? Envie de relever un nouveau défi professionnel dans une entreprise multiculturelle et dynamique, qui investit dans le développement et le bien-être de ses collaborateurs ? Rejoignez-nous en cliquant sur Postuler Une copie conforme de votre diplôme et une copie récente de l'extrait du  vous seront demandées au cours du processus de recrutement. POST souscrit au principe de l'égalité d'accès à l'emploi   #niveau intermediaire #CDI #LI-HYBRID #informatique-infra-reseau  #bachelor  #cdi  #experimente  #fr  #en  ",M1811,Data engineer,,,Luxembourg,CDI,exigée,[],[],2026-10-31 07:00:40,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,offre à l'étranger,,
+7992639,2026-10-16 07:00:56,DEEP - Dessinateur Datacenter (H/F),"  Afin de renforcer les équipes de DEEP au sein de Business Line Datacenter, nous recherchons actuellement un(e) Dessinateur Datacenter (m/f/n) à temps plein.Vos missions Gérer, mettre à jour et garantir la qualité de la documentation technique et des plans des Datacenters DEEP. Réaliser et mettre à jour les plans d'exécution et maquettes BIM sous AutoCAD, Revit et BIM . Produire les documents techniques relatifs aux installations électriques, CVC et infrastructures Datacenter. Coordonner les aspects techniques avec les ingénieurs, chefs de projet, techniciens et entreprises externes. Réaliser les métrés, participer au suivi de chantier et contrôler la conformité des travaux. Piloter de petits projets d'adaptation ou d'amélioration des infrastructures techniques. Votre profil Diplôme de technicien/Bac+2 ou expérience équivalente en Techniques Spéciales, Électromécanique ou Génie Technique du Bâtiment. Expérience confirmée en dessin technique dans les techniques spéciales du bâtiment ou un bureau d'études. Maîtrise d'AutoCAD, Revit, BIM  et de la suite Microsoft Office. Bonnes connaissances des installations électriques, CVC et infrastructures techniques. Rigueur, autonomie, sens de l'organisation et esprit d'équipe. Français courant et anglais professionnel ; l'allemand constitue un atout. Une expérience en Datacenter ou en infrastructures critiques est un avantage significatif. Intéressé(e) ? Envie de relever un nouveau défi professionnel dans une entreprise multiculturelle et dynamique, qui investit dans le développement et le bien-être de ses collaborateurs ? Rejoignez-nous en cliquant sur Postuler Une copie conforme de votre diplôme et une copie récente de l'extrait du  vous seront demandées au cours du processus de recrutement. POST souscrit au principe de l'égalité d'accès à l'emploi   #niveau intermediaire #CDI #LI-HYBRID #informatique-infra-reseau  #bachelor  #cdi  #experimente  #fr  #en  ",M1811,Data engineer,,,Luxembourg,CDI,exigée,[],[],2026-10-31 07:00:50,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,offre à l'étranger,,
+7937879,2026-10-15 07:00:57,Project Manager Data Intelligence (m/f/n) (H/F),"Envie de rejoindre une institution renommée et innovant/ante? Spuerkeess, pilier de la place financier/ière luxembourgeoise avec des notations parmi les meilleures au monde, et employeur de confiance alliant tradition et innovation bancaire depuis , est activement à la recherche d'un nouveau talent. Département :  Information Technologies Service :  Data Management Division :  Data Intelligence Vos missions Dans le cadre du renforcement de ses activités et de l'amélioration continue de son organisation, la division DAT recherche un(e) Project Manager Data Intelligence afin de piloter les projets Data, Reporting et Dashboarding, depuis le cadrage jusqu'à la mise en production. Le rôle vise à assurer la bonne exécution des projets, la coordination entre les équipes Data et les métiers, ainsi que la qualité des livrables dans le respect des délais, des priorités et des standards de gouvernance.En tant que Project Manager Data Intelligence, vous contribuerez activement au bon fonctionnement de la division en assurant les responsabilités suivant/antes:Piloter les projets data (cadrage, planification, suivi, coordination, reporting, mise en production)Recueillir, analyser et formaliser les besoins métiers en matier/ière de reporting, de tableaux de bord et de valorisation des donnéesTraduire les besoins en exigences fonctionnelles et techniques, en collaboration avec les équipes Data Management et ITCoordonner les parties prenant/antes (métiers, équipes Data Management, IT, partenaires externes) afin de garantir l'alignement et la bonne exécution des projetsConstruire et suivre les plans de projet (jalons, charges, dépendances, risques, plans d'action)Assurer le pilotage des priorités, du backlog et de la capacité, en lien avec les responsables d'équipe et les ressources disponibles.Veiller à la qualité des livrables Data (cohérence des données, conformité aux règles de gouvernance, performance, documentation, tests)Superviser les phases de recette, validation métier et déploiement, en garantissant l'adoption des solutions livréesProduire un reporting régulier à destination du managementIdentifier, analyser et anticiper les risques, obstacles et dépendances, et proposer des mesures correctives ou préventivesAccompagner le changement et favoriser la collaboration entre les différentes équipesEffectuer toute tâche complémentaire conformément aux besoins de l'organisation Qualifications requises Titulaire d'un Bachelor ou Master à orientation InformatiqueExpérience professionnelle d'au moins ans dans l'administration des bases de donnéesMaîtrise des langues française et anglaise; la connaissance de la langue luxembourgeoise constitue un avantage Compétences techniques L'acquisition de ces compétences peut, sur base de prédispositions d'apprentissage démontrées, être effectuée par l'encadrement et la formation proposée par la Banque au cours de la prise de fonction et la période d'intégration. Compétences métier Business IntelligenceVisualisation de donnéesDatawarehousingSQL (programmation) Compétences réglementaires : GDPR Compétences informatiques et digitales : ExcelPower BI SQL Server (ea SSRS, SSAS)Azure DevOps Server (Microsoft TFS)Data AnalyticsData Governance & Data Management Modélisation de données Compétences comportementales Organiser le travail de ses collaborateurs et donner du feedback objectif et constructifMaintenir un climat de travail valorisant, respectueux de tous et en conformité avec les politiques de la banqueAccompagner les interlocuteurs et répondre à leurs besoinsMettre en œuvre des solutions efficaces Raisons pour rejoindre Spuerkeess : Parmi le Top 3 des employeurs les plus attractifs du Luxembourg selon Randstad (2e place en ) Engagement fort envers la responsabilité sociale et économique Conditions salariales attractives avec un statut de droit public assimilé à celui des employés de l'État Grande flexibilisation des heures de travail et mode de travail hybride Programme d'encadrement personnalisé avec un suivi tout au long de l'intégration Large offre de formations et une forte mobilité interne synonyme d'évolution de carrier/ière Actions de bien-être au travail et salle de fitness Spuerkeess gratuite avec cours collectifs Informations sur le recrutement : Veuillez nous adresser votre CV ainsi qu'une lettre de motivation en postulant directement sur notre site carrier/ière. Un vous sera demandé courant le processus de recrutement.Pour les diplômes obtenus à l'étranger, hors Benelux, une inscription au registre des titres des diplômes universitaires délivré par le Ministère de la Recherche et de l'Enseignement supérieur devra obligatoirement être introduite.Conformément à nos valeurs d'équité et de respect, nous favorisons un environnement de travail inclusif et diversifié. Ainsi, nous nous engageons en faveur de l'égalité des...",M1811,Data engineer,,,Luxembourg,CDI,exigée,[],[],2026-10-31 07:00:50,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,offre à l'étranger,,
+7735881,2026-10-07 11:31:02,Service Level Manager & Performance Data/IA (H/F),"Sur un marché de plus en plus exigeant et concurrentiel, notre organisation place l'excellence opérationnelle, l'innovation et l'amélioration continue au cœur de sa stratégie. Dans le cadre du renforcement de notre Direction des Systèmes d'Information, nous recherchons un(e) : Service Level Manager & Data/IA (h/f) Vos missions Au sein de l'équipe Service Delivery Management de la DSI Production, vous jouez un rôle clé dans la construction et l'industrialisation du pilotage de la performance opérationnelle. Vous transformez les données issues du monitoring, des outils ITSM et des fournisseurs en indicateurs pertinents, tableaux de bord décisionnels et analyses à forte valeur ajoutée. Votre mission consiste également à faire évoluer le Service Level Management vers un pilotage proactif, prédictif et automatisé grâce à l'exploitation de la donnée et de l'intelligence artificielle. Concevoir le dispositif de pilotage de la ProductionRecueillir et formaliser les besoins de pilotage des équipes Production, des Service Delivery Managers, des métiers et des fournisseurs.Définir et maintenir un référentiel cohérent de KPI, KRI, SLA, SLO et OLA.Concevoir et développer des tableaux de bord opérationnels, managériaux et exécutifs.Mettre en place des dispositifs de reporting adaptés aux différents publics : équipes techniques, management DSI, métiers et partenaires externes. Industrialiser la collecte et la qualité des donnéesCartographier les différentes sources de données : monitoring, observabilité, ITSM, CMDB, infrastructures, cloud et fournisseurs.Définir et implémenter une stratégie d'alerting basée sur des seuils de performance et de criticité.Automatiser les flux de collecte, d'analyse et de publication des indicateurs.Garantir la qualité, la cohérence et la traçabilité des données.Documenter les modèles de données, les règles de gestion et le catalogue des indicateurs.Superviser le cycle de vie des environnements IT et assurer leur stabilité opérationnelle. Développer un Service Level Management augmenté par l'IAIdentifier et prioriser les cas d'usage IA à forte valeur ajoutée.Mettre en œuvre des solutions d'analyse prédictive, de détection d'anomalies et de corrélation d'événements.Automatiser la production des synthèses de performance, des reportings et des recommandations d'actions.Développer des capacités de requêtage en langage naturel sur les données de Production.Définir les règles de gouvernance et les garde-fous nécessaires à l'usage responsable de l'IA.Mesurer les bénéfices apportés par les solutions d'intelligence artificielle. Animer la performance et l'amélioration continuePréparer et animer les revues de services, comités de performance et comités SLA.Analyser les écarts de performance et piloter les plans d'amélioration.Challenger les niveaux de service afin d'optimiser l'équilibre entre qualité, coûts et besoins métiers.Accompagner les équipes dans l'adoption d'une culture orientée données et résultats.Votre profil Vous êtes titulaire d'un diplôme supérieur de niveau Bac+5 en informatique, data, ingénierie, management des systèmes d'information ou domaine équivalent.Vous disposez d'une expérience professionnelle d'au moins 5 ans dans les domaines de la Production IT, du Service Delivery Management, du Service Level Management, de la Data/BI ou de l'observabilité.Vous possédez une excellente connaissance des bonnes pratiques ITIL, notamment en gestion des niveaux de service, incidents, problèmes, changements et capacités.Vous maîtrisez les outils de Business Intelligence (Power BI, Tableau ou équivalent), SQL et les principes de modélisation de données.Vous avez une bonne connaissance des API, mécanismes ETL/ELT et des outils d'automatisation ; la maîtrise de Python constitue un atout.Vous comprenez les concepts et usages de l'IA générative et du machine learning appliqués aux opérations IT.Vous êtes sensibilisé(e) aux enjeux de sécurité, confidentialité, gouvernance et auditabilité des données.Reconnu(e) pour votre esprit d'analyse et votre rigueur, vous savez transformer des données complexes en informations claires et exploitables.Vous faites preuve d'un excellent sens du service, d'une forte orientation résultats et d'une capacité à fédérer des interlocuteurs variés.Curieux(se) et innovant(e), vous êtes force de proposition et appréciez les environnements en transformation.Vous disposez d'excellentes capacités de communication en français, à l'écrit comme à l'oral. La maîtrise de l'anglais professionnel constitue un avantage. Nous offrons Un environnement de travail innovant et orienté transformation digitale.La possibilité de contribuer à des projets stratégiques mêlant Data, IA et performance des services IT.Une collaboration étroite avec des équipes multidisciplinaires...",M1811,Data engineer,,,Luxembourg,CDI,exigée,[],[],2026-10-31 07:00:44,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,offre à l'étranger,,
+7937878,2026-10-15 07:00:57,Generative AI Engineer FR/AN (H/F),"Depuis , NSI Luxembourg PSF intervient en tant que fournisseur de services informatiques à valeur ajoutée (développement d'applications Agile, ERP, infrastructure cloud, support, IA, etc.) pour ses clients des secteurs privés et publics. Nous proposons une approche flexible combinant consultance et projets au forfait, afin de répondre précisément aux enjeux de chaque client. Dans le cadre de notre développement, nous sommes à la recherche d'un(e) Generative AI Engineer (H/F/X) parlant français et ayant de bonnes connaissances en anglais. Vos principales responsabilités :En tant que consultant, vous accompagnerez nos clients dans la conception et la mise en œuvre de solutions basées sur l'Intelligence Artificielle Générative. Vos activités incluent :Concevoir, développer et déployer des solutions basées sur les Large Language Models (LLM)Concevoir et mettre en œuvre des architectures Retrieval-Augmented Generation (RAG)Développer des assistants conversationnels, copilotes et agents IA répondant aux besoins métiersIntégrer les solutions IA aux systèmes d'information existants via des API et services cloudParticiper à la collecte, la préparation et la valorisation des données utilisées par les modèles d'IAOptimiser les performances, la qualité des réponses et la fiabilité des solutions déployéesCollaborer avec les équipes fonctionnelles et techniques afin de transformer les besoins métiers en solutions IA concrètesParticiper aux phases de tests, de déploiement et d'amélioration continue des solutions développéesAssurer une veille technologique permanente sur les évolutions de l'Intelligence Artificielle Générative Votre profil :Titulaire d'un Master en Informatique, Intelligence Artificielle, Data Science ou équivalentVous justifiez d'au moins 3 ans d'expérience dans le développement de solutions IA, Machine Learning ou Intelligence Artificielle GénérativeVous maîtrisez Python ainsi que les principaux frameworks IA (LangChain, LlamaIndex, Semantic Kernel ou équivalents)Vous possédez une bonne connaissance des Large Language Models (OpenAI, Azure OpenAI, Claude, Gemini, Mistral, Llama...)Vous maîtrisez les architectures RAG, les bases de données vectorielles et la recherche sémantiqueVous avez une expérience du développement d'API et de leur intégration dans des applications métierUne expérience des environnements cloud (Azure, AWS ou GCP) constitue un réel atoutDes connaissances en MLOps, CI/CD ou conteneurisation (Docker, Kubernetes) sont appréciéesVous êtes curieux, autonome et passionné par les nouvelles technologiesVous appréciez le travail en équipe et le partage de connaissancesVous maîtrisez le français et possédez un bon niveau d'anglais Si à l'issue du processus de recrutement, votre candidature est retenue, un extrait de votre  vous sera demandé conformément aux exigences liées à notre statut PSF. Ce que NSI pourra vous offrir  :  Environnement dynamique et innovant Formations et accompagnement Suivi de carrier/ière personnalisé et individuel par un interlocuteur dédié Missions variées grâce à un porte-feuille client riche et diversifié Package salarial attractif et à la hauteur de vos compétences Avantages extra-légaux Evènements réguliers pour se réunir et partager des moments tous ensemble Saisissez l'opportunité de rejoindre notre « famille NSI », où les valeurs humaines restent au cœur de nos priorités Signataire de la Charte de la Diversité, ce poste est ouvert à tous, sans distinction d'origine, de , de genre, d'âge, de invalidité, de religion ou d'orientation sexuelle.",M1896,Analyste cycle de vie dans les télécoms,,,Luxembourg,CDI,exigée,[],[],2026-10-31 07:00:45,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,offre à l'étranger,,
+6227183,2026-08-24 07:01:36,Ingénieur IA (M/F/D) Livange - CDI - h () (H/F)," La Croix-Rouge luxembourgeoise recrutePour son Service informatique à Livange  à h/semaine, pour un démarrage au plus tôt Ingénieur IA (M/F/D) - CDI - h - référence  Missions :Participer à l'identification et à la priorisation des cas d'usage IA avec les métiersConcevoir, développer et déployer des solutions d'IA générative et d'orchestration agentique Intégrer les solutions d'IA au système d'information (API, services, collaboration avec équipes data, infra et sécurité)Définir et mettre en œuvre des architectures robustes, sécurisées et évolutivesAssurer la supervision, l'évaluation et l'amélioration continue des solutions (performance, fiabilité, coûts)Garantir la conformité (RGPD, AI Act) et la sécurité des données et des modèles ;Mettre en place des pratiques de LLMOps, d'observabilité et de gouvernance des solutions IA Accompagner les équipes dans l'adoption de l'IA et contribuer à la diffusion des bonnes pratiquesDocumenter les architectures, procédures et standards de développement IA. Profil :Études supérieures en informatique, data ou intelligence artificielle, ou expérience professionnelle équivalenteMinimum 5 ans d'expérience en ingénierie logicielle, data et/ou IA, dont une expérience en IA générativeExcellente maîtrise de Python, SQL et des architectures orientées services (API)Bonne connaissance des LLM, des architectures RAG et de l'orchestration agentiqueSensibilité forte aux enjeux de sécurité, de conformité et de protection des donnéesExpérience en intégration de solutions dans des systèmes d'information complexeLa connaissance des pratiques LLMOps, CI/CD et des environnements cloud est un atoutExpérience dans un environnement à données sensibles (, social, réglementation) constitue un avantage ;Maîtrise du français et de l'anglais technique, la connaissance du luxembourgeois et/ou de l'allemand est un atout. En cas d'embauche un extrait de  vous sera demandé aux fins de l'appréciation de votre honorabilité compte tenu des besoins spécifiques du poste à pourvoir. ",M1889,Ingénieur / Ingénieure en Intelligence Artificielle (IA),,,Luxembourg,CDI,exigée,[],[],2026-10-31 07:00:42,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,offre à l'étranger,,
+215TGCN,2026-10-28 12:07:31,Analyste Performance Junior #SEB26 (H/F),"CWF qui sommes-nous ?
+
+Depuis 60 ans, nous enchantons la mode pour enfants en développant les collections de marques premium et luxe : BOSS, Chloé, DKNY, Givenchy, HUGO, Karl Lagerfeld, Kenzo kids, Lanvin, Marc Jacobs, Michael Kors, Timberland, Zadig&Voltaire et Calvin Klein mais aussi nos marques en propre Billieblush et Catimini.
+Du design à la commercialisation, nous traduisons le style iconique de chaque maison en pièces exclusives adaptées aux besoins spécifiques de chaque âge.
+Notre mission ? Offrir le meilleur du style pour une enfance à la fois joyeuse, fraîche, chic et élégante.
+
+Au sein de notre siège social basé aux Herbiers, vous serez rattaché(e) à l'équipe d'analystes, en lien direct avec les équipes Digital.
+
+Vous serez amené(e) à réaliser les missions suivantes pour l'ensemble de nos réseaux digitaux (Site dédié et Marketplaces) :
+-Analyser la performance au quotidien via les KPIs principaux (CA, Marges, Tx de retour, Conversion, Rebond, ...)
+-Effectuer des analyses ponctuelles (Benchmark inter-sites, Tendances, Palmarès produits, KPIs logistiques, ...)
+-Identifier les facteurs de progression et les focus par enjeux pour guider les équipes sur les priorisation des plans d'actions
+-Mesurer le R.O.I de ces plans d'actions et proposer des préconisations à suivre (renforcement, changement d'orientation, tests A/B)
+-Réaliser le bilan d'opérations commerciales ou de mise en avant produit et établir des REX pour les actions suivantes
+-Aider les équipes sur les actions techniques (référentiels, pilotage des images de stocks, conversions de prix, ...)
+
+Profil recherché :
+Issu(e) d'une formation orientée contrôle de gestion ou data Analyst, vous justifiez d'une première expérience réussie dans le domaine de l'analyse et du traitement des données. Vous êtes rigoureux(se), autonome et doté(e) d'un esprit analytique et de solides compétences en matière de manipulation de chiffres.
+
+Vous êtes un(e) professionnel(le) reconnu(e) pour votre sens critique.
+
+Vous êtes à l'aise avec l'outil informatique et plus particulièrement avec Excel et Business Object.
+
+Vous souhaitez rejoindre une entreprise dynamique, leader sur son marché, pleine de projets et d'ambitions ? Venez nous rencontrer sur le Salon de l'Emploi du Bocage aux Herbiers le 5 novembre 2026",G1211,Analyste de la performance sportive,CWF CHILDREN WORLDWIDE FASHION,85109,85 - LES HERBIERS,CDI,débutant,[],"[{""code"": ""123324"", ""libelle"": ""Collecter des données statistiques"", ""exigence"": ""S""}, {""code"": ""300408"", ""libelle"": ""Rédiger un rapport, un compte rendu d'activité"", ""exigence"": ""S""}, {""code"": ""300426"", ""libelle"": ""Utiliser les outils numériques"", ""exigence"": ""S""}]",2026-10-28 12:09:11,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,métier hors périmètre,85,Pays de la Loire
+8250896,2026-10-24 12:04:19,Business Analyst Salesforce -Lyon H/F,"En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.
+L'entreprise Capgemini recherche actuellement des profils :
+Missions
+Les activités clés (liste non exhaustive) liées à ce rôle sont :
+Participation à des projets d'envergure Salesforce en tant que Senior Business Analyst / expert Solution et Métier autour de la gestion des interventions terrain
+Initiatives d'innovation autour de la plateforme Salesforce et en collaboration avec l'ensemble de l'organisation Capgemini (accélérateur FSL Salesforce Capgemini)
+Gain de nouvelles affaires stratégiques et globales
+Promotion de l'expertise de Capgemini dans les événements publics en prenant la parole lors d'événements (Dreamforce, London World Tour, groupes d'utilisateurs, événements axés sur la diversité)
+Renforcement de la relation Capgemini-Salesforce",G1211,Analyste de la performance sportive,,01033,01 - Valserhône,CDI,débutant,[],[],2026-10-24 12:04:19,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,métier hors périmètre,01,Auvergne-Rhône-Alpes
+6967084,2026-09-17 12:23:00,CDI - Performance and pricing analyst H/F,"Rejoignez une équipe au cœur des décisions business
+Vous êtes passionné(e) par la donnée, l'analyse business et
+les nouvelles technologies ? Vous souhaitez contribuer directement à la
+performance d'un réseau de plusieurs centaines de restaurants tout en
+participant à la transformation de nos méthodes grâce à la Data et à
+l'Intelligence Artificielle ?
+Au sein de la direction Insights, Pricing &
+Performance Opérationnelle, vous jouerez un rôle central dans le pilotage
+de la performance du réseau, l'amélioration de l'expérience client et
+l'optimisation de notre stratégie prix.
+À la croisée des enjeux opérationnels, marketing, financiers
+et digitaux, vous contribuerez à transformer les données en décisions et les
+analyses en actions concrètes :
+- Performance
+Opérationnelle & Transformation Data
+Vous accompagnez les équipes dans le pilotage de la
+performance du réseau et participez activement à la modernisation des outils et
+des méthodes de pilotage :
+Analyser
+ les principaux indicateurs de performance du réseau (satisfaction client,
+ temps de service, exactitude des commandes, performance
+ opérationnelle...).
+ Produire
+ les analyses et reportings destinés aux instances de pilotage (CODIR,
+ comités opérationnels, directions métiers).
+ Évaluer
+ l'efficacité des projets stratégiques et formuler des recommandations
+ actionnables.
+ Identifier
+ les leviers d'amélioration de la performance et accompagner les équipes
+ dans le suivi des plans d'actions.
+ Développer
+ et automatiser les outils de reporting et d'aide à la décision en
+ collaboration avec la DSI.
+ Mettre
+ en œuvre de nouvelles solutions fondées sur la Data et l'Intelligence
+ Artificielle pour gagner en efficacité et améliorer l'exploitation des
+ données.
+ Contribuer
+ à l'acculturation des équipes aux usages de l'IA et aux nouvelles
+ pratiques de pilotage.
+
+- Satisfaction Client
+& Customer Insights
+Vous êtes la voix du client au sein de l'organisation et
+transformez les retours clients en leviers de progrès pour le réseau :
+Piloter
+ et développer l'utilisation de notre plateforme de management de
+ l'expérience client.
+ Animer
+ la culture satisfaction client auprès du réseau.
+ Identifier
+ les principaux moteurs de satisfaction et d'insatisfaction.
+ Exploiter
+ les technologies d'Intelligence Artificielle pour analyser plusieurs
+ milliers de verbatims clients, détecter les signaux faibles et anticiper
+ les irritants émergents.
+ Développer
+ de nouvelles approches d'écoute client combinant données quantitatives,
+ analyses avancées et IA.
+ Produire
+ des synthèses et recommandations permettant d'améliorer durablement
+ l'expérience client.
+
+- Pricing, Analytics
+& Intelligence Artificielle
+En collaboration étroite avec notre cabinet de conseil
+spécialisé, vous participez au développement et à l'optimisation de la
+stratégie prix du réseau :
+Suivre
+ la performance économique des produits et menus.
+ Analyser
+ les marges et identifier les opportunités d'amélioration de la
+ rentabilité.
+ Accompagner
+ le déploiement des recommandations prix auprès du réseau.
+ Produire
+ les analyses permettant d'éclairer les décisions stratégiques liées au
+ pricing.
+ Participer
+ au développement de modèles prédictifs et d'outils d'aide à la décision
+ basés sur l'IA.
+ Réaliser
+ des analyses ad hoc mêlant données commerciales, comportements clients et
+ enjeux de rentabilité.",G1211,Analyste de la performance sportive,,92024,92 - Clichy,CDI,débutant,[],[],2026-10-23 13:39:50,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,métier hors périmètre,92,Île-de-France
+8196868,2026-10-23 12:54:52,SPM Performance & Transformation F/H,"Vos missions : Membre du CODIR IBC-F et rattaché(e) à la Directrice IBC-F, vous êtes en charge du pilotage de la performance et de la transformation de la Business Line.Définir et déployer les méthodes de pilotage et de suivi des projets IBC-F.Manager la cellule Performance, regroupant les expertises chiffrage/offres, planification, PMO, gestion des risques, contrôle de gestion et approvisionnements.Définir et mettre en œuvre les processus applicables à IBC-F dans une démarche d'excellence opérationnelle.Piloter les activités de transformation nécessaires à l'amélioration de la performance de la Business Line.Assurer la coordination et l'efficacité des interfaces avec les fonctions Commerce, Finance, Achats et Juridique.Accompagner les équipes dans l'amélioration continue des pratiques, méthodes et outils de pilotage.",G1211,Analyste de la performance sportive,,69123,69 - Lyon,CDI,débutant,[],[],2026-10-23 12:54:52,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,métier hors périmètre,69,Auvergne-Rhône-Alpes
+6343479,2026-08-27 12:39:48,SPM Performance & Transformation F/H,"Vos missions : Membre du CODIR IBC-F et rattaché(e) à la Directrice IBC-F, vous êtes en charge du pilotage de la performance et de la transformation de la Business Line.Définir et déployer les méthodes de pilotage et de suivi des projets IBC-F.Manager la cellule Performance, regroupant les expertises chiffrage/offres, planification, PMO, gestion des risques, contrôle de gestion et approvisionnements.Définir et mettre en œuvre les processus applicables à IBC-F dans une démarche d'excellence opérationnelle.Piloter les activités de transformation nécessaires à l'amélioration de la performance de la Business Line.Assurer la coordination et l'efficacité des interfaces avec les fonctions Commerce, Finance, Achats et Juridique.Accompagner les équipes dans l'amélioration continue des pratiques, méthodes et outils de pilotage.",G1211,Analyste de la performance sportive,,71076,71 - Chalon-sur-Saône,CDI,débutant,[],[],2026-10-23 12:54:52,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,métier hors périmètre,71,Bourgogne-Franche-Comté
+214ZDCV,2026-10-08 16:58:09,Lead HVAC Engineer - Data Centers (H/F),"Patriarche est une agence d'architecture augmentée.
+
+Son modèle unique, intégrant toutes les ressources nécessaires à la création, à la réalisation et à l'exploitation de projets innovants, repose sur une pratique renouvelée de l'architecture qui favorise l'émergence de solutions toujours plus conscientes, responsables et ancrées dans le temps long.
+
+Grâce à la diversité de ses talents et à sa dimension internationale, l'agence déploie une plateforme amplifiée de compétences et de services pour imaginer, concevoir et animer des espaces qui favorisent l'engagement et cultivent l'enthousiasme.
+
+Patriarche - Augmented Architecture / 500+ collaborateurs / 13 agences dans le monde / 5 entités / 100 compétences / 33 nationalités
+
+Notre entreprise s'engage fermement en faveur de la diversité, de l'équité et de l'inclusion, et nous sommes déterminés à créer un environnement de travail respectueux et inclusif pour tous nos collaborateurs et collaboratrices.
+
+Descriptif de du poste :
+
+En tant que Lead HVAC Engineer - Data Centers, vous piloterez la conception des systèmes CVC et des installations mécaniques pour des projets de data centers critiques, en garantissant des performances thermiques optimales, une efficacité énergétique élevée et une fiabilité des systèmes.
+
+Vos missions :
+
+Pilotage de la conception mécanique & CVC
+
+Concevoir et dimensionner les systèmes CVC, les installations de refroidissement, les systèmes CRAH/CRAC, les chillers et les systèmes de ventilation
+
+Définir l'architecture des systèmes mécaniques en fonction des exigences de redondance et de résilience
+
+Superviser les livrables des bureaux d'études mécaniques sous-traitants
+
+Performance thermique & optimisation
+
+Assurer la stabilité thermique et la gestion des flux d'air dans les salles informatiques
+
+Optimiser l'efficacité énergétique (stratégies d'amélioration du PUE)
+
+Valider les simulations thermiques et les résultats de calcul
+
+Coordination pluridisciplinaire
+
+Coordonner les systèmes mécaniques avec les contraintes électriques et architecturales
+
+Garantir l'intégration spatiale dans les environnements BIM/Revit
+
+Participer aux workshops de coordination de conception
+
+Support à la construction & à l'exécution
+
+Examiner la documentation des entreprises et les dossiers techniques
+
+Accompagner l'exécution sur site et résoudre les problématiques techniques
+
+Participer aux phases de mise en service et aux tests de performance
+
+Normes & conformité
+
+Veiller au respect des normes ASHRAE, des standards Uptime Tier et des bonnes pratiques du secteur
+
+Valider les stratégies de résilience et de redondance des systèmes mécaniques
+
+Développement des compétences
+
+Contribuer au développement de l'expertise interne en ingénierie CVC
+
+Participer à l'élaboration des standards de conception et des méthodologies de calcul
+
+Profil recherché :
+
+Diplôme d'ingénieur en génie mécanique / CVC
+
+8 à 12 ans d'expérience dans les data centers ou les environnements critiques
+
+Excellente maîtrise de la conception CVC et de l'ingénierie thermique
+
+Anglais et français courants obligatoires
+
+Intégrer le groupe Patriarche. Augmented Architecture, c'est rejoindre un groupe avec des valeurs, qui œuvre chaque jour pour le bien-être et l'épanouissement de ses salarié-es.
+
+Locaux modernes, spacieux et agréables
+
+Politique Intéressement Groupe
+
+Charte télétravail
+
+Titres restaurants pris en charge à 60%
+
+Mutuelle d'entreprise compétitive prise en charge à 100%
+
+Chèque emploi Service universel pris en charge à 50%
+
+Abonnement transport en commun pris en charge à 100%
+
+Indemnité kilométrique vélo
+
+Vélo à assistance électrique pour les trajets domicile-travail
+
+Œuvres sociales dans les domaines, du sport, de la culture, ou des loisirs .",F1117,Ingénieur / Ingénieure d'étude CVC,PATRIARCHE,73051,73 - Le Bourget-du-Lac,CDI,exigée,[],"[{""code"": ""118639"", ""libelle"": ""Analyser les données d'une étude, d'un projet"", ""exigence"": ""S""}]",2026-10-30 11:43:50,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,métier hors périmètre,73,Auvergne-Rhône-Alpes
+214ZDCH,2026-10-08 16:57:22,Lead HVAC Engineer - Data Centers (H/F),"Patriarche est une agence d'architecture augmentée.
+
+Son modèle unique, intégrant toutes les ressources nécessaires à la création, à la réalisation et à l'exploitation de projets innovants, repose sur une pratique renouvelée de l'architecture qui favorise l'émergence de solutions toujours plus conscientes, responsables et ancrées dans le temps long.
+
+Grâce à la diversité de ses talents et à sa dimension internationale, l'agence déploie une plateforme amplifiée de compétences et de services pour imaginer, concevoir et animer des espaces qui favorisent l'engagement et cultivent l'enthousiasme.
+
+Patriarche - Augmented Architecture / 500+ collaborateurs / 13 agences dans le monde / 5 entités / 100 compétences / 33 nationalités
+
+Notre entreprise s'engage fermement en faveur de la diversité, de l'équité et de l'inclusion, et nous sommes déterminés à créer un environnement de travail respectueux et inclusif pour tous nos collaborateurs et collaboratrices.
+
+Descriptif de du poste :
+
+En tant que Lead HVAC Engineer - Data Centers, vous piloterez la conception des systèmes CVC et des installations mécaniques pour des projets de data centers critiques, en garantissant des performances thermiques optimales, une efficacité énergétique élevée et une fiabilité des systèmes.
+
+Vos missions :
+
+Pilotage de la conception mécanique & CVC
+
+Concevoir et dimensionner les systèmes CVC, les installations de refroidissement, les systèmes CRAH/CRAC, les chillers et les systèmes de ventilation
+
+Définir l'architecture des systèmes mécaniques en fonction des exigences de redondance et de résilience
+
+Superviser les livrables des bureaux d'études mécaniques sous-traitants
+
+Performance thermique & optimisation
+
+Assurer la stabilité thermique et la gestion des flux d'air dans les salles informatiques
+
+Optimiser l'efficacité énergétique (stratégies d'amélioration du PUE)
+
+Valider les simulations thermiques et les résultats de calcul
+
+Coordination pluridisciplinaire
+
+Coordonner les systèmes mécaniques avec les contraintes électriques et architecturales
+
+Garantir l'intégration spatiale dans les environnements BIM/Revit
+
+Participer aux workshops de coordination de conception
+
+Support à la construction & à l'exécution
+
+Examiner la documentation des entreprises et les dossiers techniques
+
+Accompagner l'exécution sur site et résoudre les problématiques techniques
+
+Participer aux phases de mise en service et aux tests de performance
+
+Normes & conformité
+
+Veiller au respect des normes ASHRAE, des standards Uptime Tier et des bonnes pratiques du secteur
+
+Valider les stratégies de résilience et de redondance des systèmes mécaniques
+
+Développement des compétences
+
+Contribuer au développement de l'expertise interne en ingénierie CVC
+
+Participer à l'élaboration des standards de conception et des méthodologies de calcul
+
+Profil recherché :
+
+Diplôme d'ingénieur en génie mécanique / CVC
+
+8 à 12 ans d'expérience dans les data centers ou les environnements critiques
+
+Excellente maîtrise de la conception CVC et de l'ingénierie thermique
+
+Anglais et français courants obligatoires
+
+Intégrer le groupe Patriarche. Augmented Architecture, c'est rejoindre un groupe avec des valeurs, qui œuvre chaque jour pour le bien-être et l'épanouissement de ses salarié-es.
+
+Locaux modernes, spacieux et agréables
+
+Politique Intéressement Groupe
+
+Charte télétravail
+
+Titres restaurants pris en charge à 60%
+
+Mutuelle d'entreprise compétitive prise en charge à 100%
+
+Chèque emploi Service universel pris en charge à 50%
+
+Abonnement transport en commun pris en charge à 100%
+
+Indemnité kilométrique vélo
+
+Vélo à assistance électrique pour les trajets domicile-travail
+
+Œuvres sociales dans les domaines, du sport, de la culture, ou des loisirs .",F1117,Ingénieur / Ingénieure d'étude CVC,PATRIARCHE,94041,94 - Ivry-sur-Seine,CDI,exigée,[],"[{""code"": ""118639"", ""libelle"": ""Analyser les données d'une étude, d'un projet"", ""exigence"": ""S""}]",2026-10-30 11:32:10,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,métier hors périmètre,94,Île-de-France
+214ZDBZ,2026-10-08 16:56:46,Lead HVAC Engineer - Data Centers (H/F),"Patriarche est une agence d'architecture augmentée.
+
+Son modèle unique, intégrant toutes les ressources nécessaires à la création, à la réalisation et à l'exploitation de projets innovants, repose sur une pratique renouvelée de l'architecture qui favorise l'émergence de solutions toujours plus conscientes, responsables et ancrées dans le temps long.
+
+Grâce à la diversité de ses talents et à sa dimension internationale, l'agence déploie une plateforme amplifiée de compétences et de services pour imaginer, concevoir et animer des espaces qui favorisent l'engagement et cultivent l'enthousiasme.
+
+Patriarche - Augmented Architecture / 500+ collaborateurs / 13 agences dans le monde / 5 entités / 100 compétences / 33 nationalités
+
+Notre entreprise s'engage fermement en faveur de la diversité, de l'équité et de l'inclusion, et nous sommes déterminés à créer un environnement de travail respectueux et inclusif pour tous nos collaborateurs et collaboratrices.
+
+Descriptif de du poste :
+
+En tant que Lead HVAC Engineer - Data Centers, vous piloterez la conception des systèmes CVC et des installations mécaniques pour des projets de data centers critiques, en garantissant des performances thermiques optimales, une efficacité énergétique élevée et une fiabilité des systèmes.
+
+Vos missions :
+
+Pilotage de la conception mécanique & CVC
+
+Concevoir et dimensionner les systèmes CVC, les installations de refroidissement, les systèmes CRAH/CRAC, les chillers et les systèmes de ventilation
+
+Définir l'architecture des systèmes mécaniques en fonction des exigences de redondance et de résilience
+
+Superviser les livrables des bureaux d'études mécaniques sous-traitants
+
+Performance thermique & optimisation
+
+Assurer la stabilité thermique et la gestion des flux d'air dans les salles informatiques
+
+Optimiser l'efficacité énergétique (stratégies d'amélioration du PUE)
+
+Valider les simulations thermiques et les résultats de calcul
+
+Coordination pluridisciplinaire
+
+Coordonner les systèmes mécaniques avec les contraintes électriques et architecturales
+
+Garantir l'intégration spatiale dans les environnements BIM/Revit
+
+Participer aux workshops de coordination de conception
+
+Support à la construction & à l'exécution
+
+Examiner la documentation des entreprises et les dossiers techniques
+
+Accompagner l'exécution sur site et résoudre les problématiques techniques
+
+Participer aux phases de mise en service et aux tests de performance
+
+Normes & conformité
+
+Veiller au respect des normes ASHRAE, des standards Uptime Tier et des bonnes pratiques du secteur
+
+Valider les stratégies de résilience et de redondance des systèmes mécaniques
+
+Développement des compétences
+
+Contribuer au développement de l'expertise interne en ingénierie CVC
+
+Participer à l'élaboration des standards de conception et des méthodologies de calcul
+
+Profil recherché :
+
+Diplôme d'ingénieur en génie mécanique / CVC
+
+8 à 12 ans d'expérience dans les data centers ou les environnements critiques
+
+Excellente maîtrise de la conception CVC et de l'ingénierie thermique
+
+Anglais et français courants obligatoires
+
+Intégrer le groupe Patriarche. Augmented Architecture, c'est rejoindre un groupe avec des valeurs, qui œuvre chaque jour pour le bien-être et l'épanouissement de ses salarié-es.
+
+Locaux modernes, spacieux et agréables
+
+Politique Intéressement Groupe
+
+Charte télétravail
+
+Titres restaurants pris en charge à 60%
+
+Mutuelle d'entreprise compétitive prise en charge à 100%
+
+Chèque emploi Service universel pris en charge à 50%
+
+Abonnement transport en commun pris en charge à 100%
+
+Indemnité kilométrique vélo
+
+Vélo à assistance électrique pour les trajets domicile-travail
+
+Œuvres sociales dans les domaines, du sport, de la culture, ou des loisirs .",F1117,Ingénieur / Ingénieure d'étude CVC,PATRIARCHE,69387,69 - Lyon 7e Arrondissement,CDI,exigée,[],"[{""code"": ""118639"", ""libelle"": ""Analyser les données d'une étude, d'un projet"", ""exigence"": ""S""}]",2026-10-30 11:43:08,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,métier hors périmètre,69,Auvergne-Rhône-Alpes
+215HFTC,2026-10-15 18:38:11,Développeur Full Stack Mobile / Web (H/F),"Dans le cadre d'une initiative technologique prometteuse dédiée à dynamiser notre écosystème, nous recherchons le profil technique qui portera la conception et le lancement de ce futur projet.
+
+Une application conçue pour simplifier le quotidien et l'accès aux opportunités locales
+
+Pour concevoir le MVP et assurer ses évolutions futures, nous recherchons un développeur full stack autonome capable de piloter l'ensemble de la réalisation technique de bout en bout.
+
+Missions
+
+Rattaché(e) directement au fondateur du projet, vous assurez la conception, le développement, les tests et la mise en production de l'infrastructure logicielle :
+
+Développer l'application mobile cross-platform (iOS et Android).
+Implémenter le tunnel d'achat, les statuts de suivi de commande en temps réel et la génération de codes de retrait sécurisés.
+Bâtir l'interface pour la gestion des offres, des horaires et la validation des remises de commande.
+Reprendre, nettoyer et structurer le socle technique existant.
+Modéliser la base de données (gestion multi-rôles).
+Concevoir une API sécurisée et performante commune aux applications
+Intégrer la passerelle de paiement sécurisée.
+Configurer l'envoi de messages transactionnels (SMS / Notifications).
+Intégrer l'authentification.
+Développer une interface d'administration Web.
+Gérer la configuration des environnements serveurs.
+Produire les builds, configurer les certificats et assurer la soumission sur l'Apple App Store et le Google Play Store jusqu'à la mise en ligne effective.
+Profil Recherché & Compétences RequisesCompétences Techniques
+
+Solide maîtrise de Flutter (Dart) ou React Native (TypeScript) avec expérience prouvée sur des applications publiées sur les stores.
+Bonne maîtrise d'un environnement backend (Node.js, Python, Supabase, Firebase ou équivalent) et conception d'APIs REST.
+Maîtrise de la modélisation de données (SQL ou NoSQL) adaptée aux plateformes multi-vendeurs.
+Capacité à réaliser un back-office web responsive et fonctionnel (React, Vue ou solution admin).
+Intégrations tierces : Expérience avec les APIs et d'envoi de SMS/notifications.
+Connaissance des consoles Apple Developer et Google Play Console (certificats, déploiement, soumission).
+Soft Skills
+
+Capacité à piloter le développement d'un MVP en respectant les délais et les objectifs fonctionnels.
+Sens du détail pour concevoir des parcours simples et intuitifs, adaptés aussi bien au grand public qu'aux commerçants occupés sur le terrain.
+Respect des bonnes pratiques de sécurité (données de paiement, RGPD) et des tests qualité.",M1855,Développeur / Développeuse web,AKAZ,,972 - Martinique,CDI,débutant,"[{""codeFormation"": ""31067"", ""domaineLibelle"": ""Développement informatique"", ""niveauLibelle"": ""Bac+3, Bac+4 ou équivalents"", ""exigence"": ""S""}, {""codeFormation"": ""31067"", ""domaineLibelle"": ""Développement informatique"", ""niveauLibelle"": ""Bac+5 et plus ou équivalents"", ""exigence"": ""S""}]","[{""code"": ""300688"", ""libelle"": ""Application web"", ""exigence"": ""S""}, {""code"": ""491491"", ""libelle"": ""Licence sciences, technologies, santé mention informatique et applications"", ""exigence"": ""S""}, {""code"": ""109846"", ""libelle"": ""Concevoir une application web"", ""exigence"": ""S""}, {""code"": ""300586"", ""libelle"": ""Concevoir et développer une solution digitale"", ""exigence"": ""S""}, {""code"": ""113317"", ""libelle"": ""Développer une application en lien avec une base de données"", ""exigence"": ""S""}, {""code"": ""113312"", ""libelle"": ""Optimiser des algorithmes, une application informatique et mettre en oeuvre leur développement"", ""exigence"": ""S""}, {""code"": ""300679"", ""libelle"": ""Tester un logiciel, un système d'informations, une application"", ""exigence"": ""S""}, {""libelle"": ""Optimisation de la productivité via les outils IA"", ""exigence"": ""S""}]",2026-10-20 17:22:48,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,métier hors périmètre,972,Martinique
+215TSVJ,2026-10-28 18:18:08,Software Engineer Web H/F (H/F),"Chez Fifteen, nous concevons et déployons des services de vélos partagés à l'échelle internationale, alliant vélos électriques connectés, exploitation en temps réel et applications logicielles.
+
+Fifteen recherche un-e ingénieur-e software confirmé-e (de 3 à 5 ans d'expérience) pour concevoir l'architecture, juger la qualité du produit et en garder la maîtrise.
+
+Au sein de l'équipe web, vous travaillez avec le Lead Developer pour architecturer, développer et fiabiliser nos applications web, à travers la stack technique Vue + Nuxt, armé de TypeScript.
+
+MISSIONS
+
+Architecture & Core
+- Appréhender et faire évoluer l'architecture des applications web
+- Garantir la qualité et la performance des applications web, en veillant à la rationalisation et à la factorisation des développements
+- Appliquer les standards de code et les guidelines de développement, en accord avec les standards de l'équipe Web
+- Garantir une dette technique minimale via des revues de code rigoureuses et une veille technologique active
+- Assurer la scalabilité de la déclinaison des applications pour chaque client
+
+Développement & Déploiement
+- Comprendre les enjeux métier et développer et maintenir de nouvelles fonctionnalités
+- Proposer des parcours front-end optimisés, en collaboration avec les équipes produit et design
+
+Qualité & Accessibilité
+- Assurer une couverture de tests suffisante et la mise en place de tests automatisés
+- Assurer une prise en charge active des retours (bugs, incidents) et proactive
+- Garantir la sécurité des développements livrés
+- Assurer un niveau d'accessibilité élevé des applications
+
+PROFIL RECHERCHÉ
+
+Hard Skills
+- Vous justifiez d'une solide expérience dans le développement d'applications web complexes, et avez une compréhension profonde de l'architecture web et des design patterns associés
+- Vous avez un niveau avancé en programmation web sur au moins un framework réactif, idéalement Vue et/ou Nuxt, et maîtrisez TypeScript
+- Vous êtes à l'aise également pour écrire et maintenir des fonctionnalités côté serveur, avez une bonne compréhension de leurs logiques (SSR, API REST, session, authentification, etc.)
+- Vous êtes sensibilisé-e aux problématiques de sécurité et de performance web, et savez les prendre en compte dans le cycle de développement
+- Vous disposez d'une expérience significative dans la mise en place de tests (unitaires, d'intégration, end-to-end) et l'utilisation d'outils de CI/CD
+- Vous utilisez l'IA au quotidien de manière intelligente pour optimiser vos productions, tout en les maîtrisant
+- Vous maîtrisez le français et l'anglais (écrit et oral)
+
+Soft Skills
+- Autonomie & Initiative : Vous avez une forte capacité de recul et êtes force de proposition sur les choix techniques
+- Pragmatisme : Face à un problème complexe, vous privilégiez toujours la solution la plus simple et élégante
+- Rigueur : Vous délivrez des productions de qualité avec constance (clean code, maquettes respectées, process appliqués, cas limites explorés)
+- Exigence graphique : Vous possédez une sensibilité pour les designs ergonomiques et accessibles, êtes capable de challenger les choix de parcours et de design, et d'assurer un respect strict des maquettes
+- Pédagogie & Communication : Vous savez partager vos connaissances clairement et collaborer efficacement avec des équipes transverses (Produit, Design, Backend, Mobile, Embarqué.)
+- Ouverture : De nature curieuse, vous êtes ouvert-e à la nouveauté et au changement
+
+CONDITIONS
+CDI, statut Cadre au forfait 218 jours
+Rémunération : entre 45 000 € et 60 000 €, selon l'expérience
+Télétravail : jusqu'à 2 jours par semaine (présence obligatoire le jeudi)
+Participation télétravail : jusqu'à 150 €
+Aide à l'achat d'un vélo : jusqu'à 600 €
+Abonnement vélo pris en charge à 100 % par l'entreprise
+Mutuelle 100 % prise en charge sans reste à charge pour vous
+
+Temps de travail hebdomadaire: 35+ (cadre)",M1855,Développeur / Développeuse web,FIFTEEN,92040,92 - ISSY LES MOULINEAUX,CDI,exigée,"[{""niveauLibelle"": ""Bac+5 et plus ou équivalents"", ""exigence"": ""E""}]","[{""code"": ""300688"", ""libelle"": ""Application web"", ""exigence"": ""S""}, {""code"": ""109846"", ""libelle"": ""Concevoir une application web"", ""exigence"": ""S""}, {""libelle"": ""tests unitaires, d’intégration et end-to-end"", ""exigence"": ""E""}, {""libelle"": ""Utilisation de l’IA en développement"", ""exigence"": ""E""}, {""libelle"": ""Sens de l’ergonomie et exigence graphique"", ""exigence"": ""E""}, {""libelle"": ""Sécurité et performance web"", ""exigence"": ""E""}, {""libelle"": ""Développement côté serveur (SSR, API REST,...)"", ""exigence"": ""E""}, {""libelle"": ""CI/CD"", ""exigence"": ""E""}, {""libelle"": ""Revue de code et maîtrise de la dette technique"", ""exigence"": ""E""}, {""libelle"": ""Développement d’applications web complexes "", ""exigence"": ""E""}, {""libelle"": ""Accessibilité web"", ""exigence"": ""E""}, {""libelle"": ""Vue.js / Nuxt et TypeScript (niveau avancé)"", ""exigence"": ""E""}]",2026-10-30 08:54:47,False,"Mensuel de 45000.0 Euros à 60000.0 Euros - entre 45 000 € et 60 000 €, selon l'expérience",2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,métier hors périmètre,92,Île-de-France
+213HYWT,2026-09-03 10:45:40,Gestionnaire d'établissement Culturel (H/F)," Coordination générale
+Pilotage des activités, suivi des échéances, reporting.
+Coordination des bénévoles, stagiaires et prestataires. 
+ Gestion Administrative & financière
+Accomplissement des obligations administratives, suivi budgétaire.
+Préparation des dossiers de subventions et appels à projets. 
+ Fonds documentaire & programmation culturelle
+. Assurer la mise en œuvre des événements.  
+ Accueil & médiation
+        Faire venir et fidéliser des publics nouveaux au plan local, régional et national.
+ Organiser l'accueil des différents publics, scolaires, touristes culturels, professionnels. 
+ Participations aux réunions, partenaires associatifs ou institutionnels. Relations  presse. 
+ Gestion des moyens & communication",K1808,Chargé / Chargée de développement culturel,MAISON ALBERT LONDRES,03310,03 - VICHY,CDD,débutant,"[{""codeFormation"": ""13187"", ""domaineLibelle"": ""Gestion association"", ""niveauLibelle"": ""Bac+5 et plus ou équivalents"", ""commentaire"": ""Gestionnaire d'établissement"", ""exigence"": ""S""}]","[{""code"": ""300123"", ""libelle"": ""Créer, organiser ou coordonner un évènement"", ""exigence"": ""S""}, {""code"": ""118949"", ""libelle"": ""Collaborer avec des partenaires institutionnels"", ""exigence"": ""S""}, {""libelle"": ""Maitrise pack Office -GED-IA- Site web - Réseaux"", ""exigence"": ""E""}]",2026-10-14 16:25:17,False,,2026-10-31 12:43:25,France Travail - API Offres d'emploi v2,métier hors périmètre,03,Auvergne-Rhône-Alpes

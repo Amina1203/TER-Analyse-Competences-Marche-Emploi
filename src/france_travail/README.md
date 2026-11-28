@@ -4,7 +4,7 @@
 
 Transformer les offres d'emploi collectées depuis France Travail en une base propre et structurée, conforme au dictionnaire de données (`data/processed/dictionnaire_donnees.md`). Cette base servira à l'analyse des données (phase 3) et à l'extraction des compétences (phase 4).
 
-Le script travaille sur le JSON produit par `collect_offres.py` (collecte du 31/10/2026) : **615 offres lues, 597 offres finales**.
+Le script travaille sur le JSON produit par `collect_offres.py` (collecte du 31/10/2026) : **615 offres lues, 577 offres finales**.
 
 ## Fichiers
 
@@ -20,8 +20,8 @@ data/
   processed/
     dictionnaire_donnees.md                       # schéma de la base et règles de nettoyage
     mcd_mod.md                                    # MCD / MOD et script SQL de la base relationnelle
-    offres_propres.csv                            # généré par le script
-    offres_retirees.csv                           # généré : offres retirées + motif
+    offres_propres.csv                            # dataset final (577 offres), généré par le script
+    offres_retirees.csv                           # offres retirées + motif, généré par le script
 src/
   france_travail/
     nettoyage.py
@@ -64,18 +64,19 @@ Les règles détaillées et leur justification sont dans le dictionnaire de donn
 3. **Offres incomplètes** : un champ obligatoire manquant → offre retirée. Fait avant le dédoublonnage pour ne jamais garder une version incomplète à la place d'une version complète.
 4. **Périmètre contrat** : `type_contrat` devient « alternance » si `alternance` = vrai ; CDI et CDD sont gardés ; le reste est retiré (ex. intérim). Les **stages** sont retirés d'après le titre, car l'API les classe en CDI ou CDD.
 5. **Fenêtre d'un an** : seules les offres créées dans l'année précédant la date de référence sont gardées.
-6. **Géographie** : département (code) et région (nom) déduits du code commune, sinon du libellé du lieu (ex. « 75 - Paris »).
-7. **Doublons exacts** : même `job_id` → on garde la version la plus récente (`date_actualisation`, ou `date_creation` si elle manque, puis `date_collecte`).
-8. **Doublons probables** : même titre + entreprise + description → signalés dans `doublon_suspect`, non supprimés.
-9. **Métiers à vérifier** : code ROME hors du cœur du périmètre → signalé dans `metier_a_verifier`, non supprimé.
+6. **Géographie** : département (code) et région (nom) déduits du code commune, sinon du libellé du lieu (ex. « 75 - Paris »). Les **offres à l'étranger** (lieu qui n'est ni une région française ni un code de département, ex. « Luxembourg ») sont retirées : le TER se limite à la France.
+7. **Métiers hors périmètre** : code ROME hors du cœur du périmètre **et** titre sans terme Data/IA (ou titre « data center ») → offre retirée. Une offre classée sous un autre code ROME mais dont le titre est Data/IA (ex. « Data Engineer Snowflake ») est gardée.
+8. **Doublons exacts** : même `job_id` → on garde la version la plus récente (`date_actualisation`, ou `date_creation` si elle manque, puis `date_collecte`).
+9. **Doublons probables** : même titre + entreprise + description → signalés dans `doublon_suspect`, non supprimés.
 10. **Écriture** des offres propres, des offres retirées (avec leur motif) et affichage d'un rapport.
 
 ## Où sont appliqués les filtres du périmètre
 
 | Filtre | Où | Détail |
 | --- | --- | --- |
-| Métiers Data/IA | **Collecte** (mots-clés de la requête API) puis **nettoyage** (étape 9) | Le nettoyage signale sans retirer, avec la liste `CODES_ROME_PERIMETRE` de `nettoyage.py`. Cette liste reste à valider par l'équipe. |
+| Métiers Data/IA | **Collecte** (mots-clés de la requête API) puis **nettoyage** (étape 7) | Liste `CODES_ROME_PERIMETRE` et termes Data/IA du titre (`MOTIF_DATA_IA`) dans `nettoyage.py`. |
 | Contrats CDI / CDD / alternance | **Collecte** puis **nettoyage** (étape 4) | Stages retirés d'après le titre. |
+| France uniquement | **Nettoyage** (étape 6) | Offres à l'étranger retirées. |
 | Fenêtre d'un an | **Collecte** (`minCreationDate`, `maxCreationDate`) puis **nettoyage** (étape 5), sur `date_creation` | **Date de référence** = `date_collecte` la plus récente du fichier, ou une date fixe dans `DATE_REFERENCE`. Fenêtre = [référence − 1 an ; référence]. |
 
 ## Résultat sur les vraies offres
@@ -86,33 +87,36 @@ Date de référence : 2026-10-31, fenêtre du 2025-10-31 au 2026-10-31.
 | --- | --- |
 | Offres lues | 615 |
 | Stages retirés | 18 |
+| Offres à l'étranger retirées (8 Luxembourg, 1 Belgique) | 9 |
+| Métiers hors périmètre retirés (ex. « Développeur Web », « Lead HVAC Engineer - Data Centers ») | 11 |
 | Autres offres retirées (champ manquant, contrat, fenêtre, doublon exact) | 0 |
-| **Offres finales** | **597** (525 CDI, 38 CDD, 34 alternance) |
-| Doublons probables signalés | 30 offres |
-| Métiers à vérifier signalés | 103 offres |
+| **Offres finales** | **577** (506 CDI, 37 CDD, 34 alternance) |
+| Doublons probables signalés | 25 offres |
 
-Colonnes facultatives les moins renseignées dans les 597 offres :
+Parmi les 577 offres, 91 ont un code ROME hors du cœur du périmètre mais un titre Data/IA : elles sont gardées.
+
+Colonnes facultatives les moins renseignées dans les 577 offres :
 
 | Colonne | Offres renseignées |
 | --- | --- |
-| `formation` | 60 |
-| `competences` | 114 |
-| `salaire` | 235 |
-| `entreprise` | 397 |
-| `commune` | 537 |
-| `departement`, `region` | 578 |
+| `formation` | 57 |
+| `competences` | 107 |
+| `salaire` | 233 |
+| `entreprise` | 389 |
+| `commune` | 527 |
+| `departement`, `region` | 567 |
 
 ## Limites à connaître
 
 - **Période réelle :** les offres vont du 07/05/2026 au 31/10/2026. L'API ne renvoie que les offres encore en ligne : la fenêtre d'un an ne garantit pas une année complète de données.
-- **`metier_a_verifier` reste approximatif :** le code ROME signale aussi de bonnes offres (ex. « IA - ML Engineer ») et ne garantit pas que les 494 autres sont dans le périmètre.
-- **Compétences :** le champ structuré est rempli pour seulement 114 offres. La phase 4 devra s'appuyer sur `description`.
+- **Tri des métiers par mots-clés :** la règle repose sur le titre. Une offre Data/IA au titre vague (ex. « Business Analyst ») peut être retirée, et une offre dont le titre cite « data » sans en être le cœur peut être gardée.
+- **Compétences :** le champ structuré est rempli pour seulement 107 offres. La phase 4 devra s'appuyer sur `description`.
 - **`experience` :** la valeur vient de l'API et peut contredire le titre (ex. « Consultant Senior » en « débutant »). Elle n'est pas corrigée.
-- **19 offres sans département ni région :** 9 n'indiquent qu'une région, 9 sont à l'étranger (Luxembourg, Belgique) et 1 est à Nouméa, absente des tables INSEE utilisées.
+- **10 offres sans département ni région :** 9 n'indiquent qu'une région (« Île-de-France », « Auvergne-Rhône-Alpes ») et 1 est à Nouméa, absente des tables INSEE utilisées.
 
 ## Vérification sur le fichier fictif
 
-Le fichier `data/raw/offres_fictives.csv` contient un cas par règle. Résultat attendu : **18 offres lues, 11 offres finales**.
+Le fichier `data/raw/offres_fictives.csv` contient un cas par règle. Résultat attendu : **21 offres lues, 11 offres finales**.
 
 | Motif de retrait | Offres |
 | --- | --- |
@@ -120,11 +124,8 @@ Le fichier `data/raw/offres_fictives.csv` contient un cas par règle. Résultat 
 | Contrat hors périmètre | FT005 (intérim) |
 | Stage hors périmètre | FT016 |
 | Hors fenêtre d'un an | FT013 |
+| Offre à l'étranger | FT019 (Luxembourg) |
+| Métier hors périmètre | FT020 (« Data Centers »), FT021 (« Développeur Web ») |
 | Doublon exact | FT002, FT012 (ancienne version sans date d'actualisation) |
 
-Doublons probables signalés : FT009, FT010. Cas de géographie : Corse (`2A004` → 2A), outre-mer (`97411` → 974), département lu dans le libellé (FT004 → 92), libellé sans code (FT015 → vide).
-
-## Reste à faire
-
-- Valider avec l'équipe la liste `CODES_ROME_PERIMETRE` et le sort des offres signalées dans `metier_a_verifier`.
-- Décider du sort des offres à l'étranger.
+Doublons probables signalés : FT009, FT010. Cas de géographie : Corse (`2A004` → 2A), outre-mer (`97411` → 974), département lu dans le libellé (FT004 → 92), région seule, gardée (FT015 → vide). Métier gardé malgré un code ROME hors liste, grâce au titre : FT003 (« Data Analyst », M1403).
