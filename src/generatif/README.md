@@ -1,0 +1,86 @@
+# Méthode sémantique : LLM + embeddings
+
+## Objectif dans le TER
+
+Composante sémantique de l'approche hybride : rapprocher les compétences des offres France Travail des concepts ESCO, là où la baseline lexicale (`src/esco/`) échoue (formulations différentes, ambiguïtés, compétences implicites). Les deux méthodes sont appliquées aux mêmes **25 offres communes** pour être comparées.
+
+## Méthode
+
+```text
+offre → 1. extraction des compétences (LLM) → 2. candidats ESCO (embeddings) → 3. choix du concept (LLM) → concept ESCO + URI
+```
+
+1. **Extraction** (`extraction_llm.py`) : le LLM lit la description et renvoie la liste des compétences demandées, au format JSON (consigne dans le script).
+2. **Candidats** (`alignement_esco.py`) : chaque compétence extraite et chaque libellé ESCO (libellé principal et synonymes, 20 555 libellés) sont transformés en vecteurs. Les 5 concepts ESCO les plus proches (similarité cosinus) sont retenus.
+3. **Choix** (`alignement_esco.py`) : le LLM lit le début de l'offre et choisit le concept qui a le même sens, ou « aucun ». Deux règles encadrent ce choix :
+   - score ≥ 0,90 : quasiment le même libellé, accepté sans LLM ;
+   - score < 0,60 : candidats trop éloignés, rejetés sans LLM.
+
+| Élément | Choix |
+| --- | --- |
+| LLM | `qwen2.5:7b`, en local avec Ollama (aucune donnée envoyée à l'extérieur) |
+| Embeddings | `bge-m3`, multilingue, en local avec Ollama |
+| Reproductibilité | température 0 et graine fixe : mêmes résultats à chaque exécution |
+
+## Prérequis
+
+- **Ollama** lancé (`ollama serve`) avec les deux modèles : `ollama pull qwen2.5:7b` et `ollama pull bge-m3`. Les versions récentes d'Ollama demandent macOS 14 ; sur un Mac plus ancien, la version 0.5.7 (programme autonome `ollama-darwin` sur GitHub) fonctionne.
+- Python avec **pandas**, **numpy**, **requests** et **openpyxl**.
+- Les fichiers d'entrée, dans `data/processed/` :
+
+| Fichier | Origine |
+| --- | --- |
+| `offres_propres.csv` | dataset final (`feature/nettoyage-offres`) |
+| `echantillon_offres_extraction.csv` | 25 offres communes (branche `amina-france-travail`) |
+| `esco_dictionnaire_competences_fr.csv` | dictionnaire ESCO 1.2.1 (branche `feature/esco`) |
+| `alignements_lexicaux_v2_25.csv` | résultats de la baseline lexicale (branche `feature/esco`), pour l'annotation |
+
+## Lancer la méthode
+
+Depuis la racine du dépôt :
+
+```bash
+python src/generatif/extraction_llm.py data/processed/echantillon_offres_extraction.csv
+python src/generatif/alignement_esco.py
+python src/generatif/preparer_annotation.py data/processed/alignements_lexicaux_v2_25.csv
+```
+
+Durée sur un Mac M1 (16 Go) : environ 10 min pour l'extraction et 15 min pour l'alignement. Au premier lancement, les vecteurs ESCO sont calculés (environ 9 min) puis gardés dans `esco_vecteurs_bge-m3.npz` (exclu de Git).
+
+## Fichiers produits
+
+| Fichier | Contenu |
+| --- | --- |
+| `data/processed/competences_llm.json` | compétences extraites par offre |
+| `data/processed/alignement_llm_esco.csv` | détail : candidats, score, résultat des embeddings seuls et choix du LLM |
+| `data/processed/resultats_methode_semantique.csv` | correspondances retenues, au format commun : `job_id`, `titre`, `competence_detectee`, `skillUri`, `preferredLabel`, `score_similarite`, `evidence` |
+| `data/annotation/annotation_alignement.xlsx` | fichier d'annotation commun (voir ci-dessous) |
+
+`evidence` est le passage de l'offre où la compétence apparaît mot pour mot. Il est vide quand le LLM a reformulé la compétence.
+
+## Annotation commune
+
+Le fichier d'annotation rassemble, pour chaque offre, tous les concepts ESCO proposés par au moins une méthode (embeddings seuls, embeddings + LLM, baseline lexicale). Chaque couple offre–concept est jugé une seule fois (*oui / non / incertain*), **sans indiquer quelle méthode l'a proposé**, pour ne pas biaiser le jugement. Les offres sont réparties entre les quatre membres du groupe.
+
+La correspondance entre couples et méthodes est écrite dans `data/annotation/cle_methodes.csv`. Ce fichier est gardé hors du dépôt pendant l'annotation ; le script le régénère à l'identique.
+
+## Résultats sur les 25 offres communes
+
+| Indicateur | Résultat |
+| --- | --- |
+| Compétences extraites par le LLM | 405 |
+| Reliées à un concept ESCO, embeddings seuls (score ≥ 0,75) | 163 |
+| Reliées à un concept ESCO, embeddings + LLM | 258 |
+| Couples offre–concept distincts | 235 |
+| Concepts ESCO distincts | 143 |
+| Offres avec au moins une correspondance | 25 / 25 |
+
+Comparaison des couples avec la baseline lexicale V2 (210 couples) : 78 sont trouvés par les deux familles de méthodes, 132 seulement par la méthode lexicale, 210 seulement par la méthode sémantique. La qualité de chaque méthode (précision) sera mesurée après l'annotation.
+
+## Limites à connaître
+
+- **Outils récents absents d'ESCO** (React, Snowflake, Databricks, Power BI…) : ils restent sans correspondance, ou sont rapprochés d'un concept trop général.
+- **Erreurs de rapprochement** : ex. « Intégration et déploiement continu Jenkins » → *systèmes embarqués*.
+- **Synonymes ESCO surprenants** : « développement logiciel » est un synonyme officiel d'*environnement de développement intégré*, et la règle du score ≥ 0,90 l'accepte.
+- **Seuils (0,60 ; 0,75 ; 0,90) fixés à la main**, sur un premier test de 18 offres (échantillon de la baseline lexicale V1), distinct de l'échantillon d'évaluation.
+- **Petit modèle (7 milliards de paramètres)** : il oublie parfois des outils quand une offre en cite beaucoup.
