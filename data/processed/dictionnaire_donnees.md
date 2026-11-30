@@ -46,9 +46,10 @@
 - **Doublons exacts** : même `job_id` → on garde la version la plus récente. Date utilisée : `date_actualisation`, ou `date_creation` si elle manque ; à égalité, la `date_collecte` la plus récente.
 - **Doublons probables** : même titre + entreprise + description → on signale (`doublon_suspect`), on ne supprime pas.
 - **Contrat hors périmètre** : ni CDI, ni CDD, ni alternance → offre retirée.
-- **Stages** : un titre contenant « stage » ou « stagiaire » → offre retirée. L'API classe souvent les stages en CDI ou CDD : le type de contrat ne suffit pas à les repérer.
+- **Stages** : un titre contenant « stage » ou « stagiaire », ou une description contenant une formule propre aux stages (« sujet du stage », « durée du stage », « stage de fin d'études »…) → offre retirée. L'API classe souvent les stages en CDI ou CDD : le type de contrat ne suffit pas à les repérer.
 - **Offres à l'étranger** : le TER se limite à la France. Une offre sans département dont le lieu n'est ni une région française ni un code de département (ex. « Luxembourg ») → offre retirée.
-- **Métier hors périmètre** : la recherche par mots-clés de la collecte ramène des offres hors sujet. Une offre est retirée si son code ROME est hors de la liste M1811, M1419, M1405, M1889, M1873, M1423 **et** si son titre ne contient aucun terme Data/IA (data, données, IA, machine learning, BI…) ou parle de « data center ». Le code ROME seul ne suffit pas : beaucoup de vraies offres Data/IA sont classées sous un autre code (ex. « Développeur web »).
+- **Métier hors périmètre** : la recherche par mots-clés de la collecte ramène des offres hors sujet. Une offre est retirée si son code ROME est hors de la liste M1811, M1419, M1405, M1889, M1873, M1423 **et** si son titre ne contient aucun terme Data/IA (data, données, IA, machine learning, BI…) ou parle de « data center ». Le code ROME seul ne suffit pas : beaucoup de vraies offres Data/IA sont classées sous un autre code (ex. « Développeur web »). À l'inverse, France Travail a classé des offres d'infirmier (IDE, IDEC) en M1889 (ingénieur IA) : une offre dont le titre contient « IDE », « IDEC » ou « infirmier » est retirée quel que soit son code.
+- **Code ROME incohérent** : les offres dont le code ROME est Data/IA mais dont le titre ne contient aucun terme Data/IA ont été relues une par une. Celles dont le métier n'a pas de lien avec la donnée (ex. « Business Developer », « Consultant DevOps ») sont listées, avec une justification, dans `src/france_travail/exclusions_manuelles.csv` → offre retirée.
 - **Fenêtre d'un an** : on garde les offres dont `date_creation` est comprise entre la date de référence moins un an et la date de référence. **Date de référence** : la `date_collecte` la plus récente du fichier (modifiable dans le script).
 - **Texte original** : la description brute n'est jamais modifiée.
 
@@ -75,4 +76,5 @@ Aucune offre n'est retirée en silence : chaque offre retirée est écrite dans 
 | hors fenêtre d'un an                    | fenêtre d'un an            |
 | offre à l'étranger                      | offres à l'étranger        |
 | métier hors périmètre                   | métier hors périmètre      |
+| code ROME incohérent                    | code ROME incohérent       |
 | doublon exact (version plus ancienne)   | doublons exacts            |

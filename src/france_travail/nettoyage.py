@@ -23,6 +23,8 @@ FICHIER_ENTREE = DOSSIER / "data" / "raw" / "offres_france_travail_public_2026-1
 FICHIER_SORTIE = DOSSIER / "data" / "processed" / "offres_propres.csv"
 FICHIER_RETIREES = DOSSIER / "data" / "processed" / "offres_retirees.csv"
 DOSSIER_INSEE = DOSSIER / "data" / "raw" / "insee"
+# Offres relues à la main : code ROME Data/IA mais métier sans lien avec la donnée.
+FICHIER_EXCLUSIONS = Path(__file__).resolve().parent / "exclusions_manuelles.csv"
 
 # --- Correspondance avec l'API (colonne « source API » du dictionnaire) -----
 CHAMPS_API = {
@@ -62,6 +64,10 @@ DUREE_FENETRE = pd.DateOffset(years=1)
 
 # Stages : l'API les classe souvent en CDI ou CDD, on les repère par le titre.
 MOTIF_STAGE = r"\bstage\b|stagiaire"
+# Certains stages n'ont pas « stage » dans le titre : on les repère aussi
+# par des formules de la description propres aux offres de stage.
+MOTIF_STAGE_DESCRIPTION = (r"sujet du stage|objectifs? du stage|dur[ée]e d[eu] stage"
+                           r"|type : stage|stage de fin d'[ée]tude")
 
 # Codes ROME du cœur du périmètre Data/IA : data engineer, data analyst,
 # data scientist, ingénieur IA, spécialiste IA embarquée, Chief Data Officer.
@@ -72,6 +78,9 @@ MOTIF_DATA_IA = (r"data|donn[ée]es|\bia\b|\bai\b|intelligence artificielle"
                  r"|machine learning|\bml\b|\bllm|business intelligence|\bbi\b|analytics")
 # « Data center » contient « data » mais n'est pas un métier de la donnée.
 MOTIF_HORS_DATA = r"data ?cent"
+# Offres d'infirmier (IDE, IDEC) classées par erreur en M1889 (ingénieur IA)
+# par France Travail : retirées même avec un code ROME du périmètre.
+MOTIF_SANTE = r"infirmi|\bidec?\b"
 
 
 def convertir_json(chemin):
@@ -141,12 +150,13 @@ def retirer_incompletes(df, retirees):
 def appliquer_perimetre(df, retirees):
     """4. Type de contrat : alternance si alternance = vrai,
     CDI / CDD gardés, tout le reste exclu (ex. intérim). Les stages sont
-    retirés d'après le titre."""
+    retirés d'après le titre ou la description."""
     df.loc[df["alternance"] == True, "type_contrat"] = "alternance"
     hors_contrat = ~df["type_contrat"].isin(CONTRATS_GARDES + ["alternance"])
     df = retirer(df, hors_contrat, "contrat hors périmètre", retirees)
 
-    stage = df["titre"].str.contains(MOTIF_STAGE, case=False, regex=True)
+    stage = (df["titre"].str.contains(MOTIF_STAGE, case=False, regex=True)
+             | df["description"].str.contains(MOTIF_STAGE_DESCRIPTION, case=False, regex=True))
     return retirer(df, stage, "stage hors périmètre", retirees)
 
 
@@ -218,11 +228,20 @@ def signaler_doublons_probables(df):
 
 def retirer_metiers_hors_perimetre(df, retirees):
     """6 ter. Code ROME hors du cœur du périmètre et titre sans terme Data/IA
-    (ou titre de type « data center ») : l'offre est hors sujet et retirée."""
+    (ou titre de type « data center ») : l'offre est hors sujet et retirée.
+    Les offres d'infirmier sont retirées quel que soit leur code ROME."""
     hors_rome = ~df["code_rome"].isin(CODES_ROME_PERIMETRE)
     titre_data_ia = (df["titre"].str.contains(MOTIF_DATA_IA, case=False, regex=True)
                      & ~df["titre"].str.contains(MOTIF_HORS_DATA, case=False, regex=True))
-    return retirer(df, hors_rome & ~titre_data_ia, "métier hors périmètre", retirees)
+    sante = df["titre"].str.contains(MOTIF_SANTE, case=False, regex=True)
+    return retirer(df, (hors_rome & ~titre_data_ia) | sante, "métier hors périmètre", retirees)
+
+
+def retirer_exclusions_manuelles(df, retirees):
+    """6 quater. Offres relues à la main (exclusions_manuelles.csv) : code ROME
+    Data/IA donné par France Travail, mais métier sans lien avec la donnée."""
+    exclues = pd.read_csv(FICHIER_EXCLUSIONS, dtype=str)["job_id"]
+    return retirer(df, df["job_id"].isin(exclues), "code ROME incohérent", retirees)
 
 
 def main():
@@ -238,6 +257,7 @@ def main():
     df = ajouter_geographie(df)
     df = retirer_etranger(df, retirees)
     df = retirer_metiers_hors_perimetre(df, retirees)
+    df = retirer_exclusions_manuelles(df, retirees)
     df = retirer_doublons_exacts(df, retirees)
     df = signaler_doublons_probables(df)
 
