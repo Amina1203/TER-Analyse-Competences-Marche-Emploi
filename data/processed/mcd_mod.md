@@ -1,6 +1,6 @@
 # MCD / MOD — base d'offres France Travail
 
-Ce modèle décrit la base relationnelle construite à partir de `offres_propres.csv` (577 offres de la collecte du 31/10/2026). Les colonnes sont définies dans `dictionnaire_donnees.md`.
+Ce modèle décrit la base relationnelle construite à partir de `offres_propres.csv` (552 offres de la collecte du 31/10/2026). Les colonnes sont définies dans `dictionnaire_donnees.md`.
 
 Le CSV est une table à plat : une ligne par offre, avec les formations et les compétences en texte JSON. Dans la base, ces valeurs multiples et les référentiels (métiers, géographie) deviennent des tables séparées.
 
