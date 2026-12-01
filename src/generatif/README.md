@@ -89,6 +89,16 @@ Le fichier `data/annotation/gold_standard.xlsx` suit le schéma d'annotation du 
 
 Chaque offre garde l'annotateur de l'annotation commune. On relève les compétences demandées au candidat, y compris celles citées comme « un plus » ; pas ce qui décrit seulement l'employeur, ni le diplôme demandé.
 
+Une fois les fichiers remplis déposés dans `data/annotation/gold_annotes/`, `evaluation_gold.py` compare chaque méthode au gold standard, avec les métriques du plan de projet :
+
+| Niveau | Métriques | Ce qui est comparé |
+| --- | --- | --- |
+| Extraction | précision, rappel, F1 | compétences repérées dans le texte / lignes du gold (correspondance des mots avec la compétence ou le span) |
+| Retrieval ESCO | Recall@1, Recall@5, MRR | rang de la bonne URI parmi les 5 candidats (méthode sémantique seulement) |
+| Alignement final | précision, rappel, F1, exactitude du rapprochement | concepts ESCO retenus par offre / URI du gold |
+
+Résultats dans `data/annotation/resultats_gold.csv`. Les erreurs sont listées dans `erreurs_gold.csv`, par type : **oubli** (erreur d'extraction), **mauvais concept** (erreur de rapprochement vers ESCO), **concept en trop**.
+
 ## Résultats sur les 25 offres communes
 
 | Indicateur | Résultat |
