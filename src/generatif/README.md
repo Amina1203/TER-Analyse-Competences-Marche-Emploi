@@ -66,6 +66,29 @@ Le fichier d'annotation rassemble, pour chaque offre, tous les concepts ESCO pro
 
 La correspondance entre couples et méthodes est écrite dans `data/annotation/cle_methodes.csv`. Ce fichier est gardé hors du dépôt pendant l'annotation ; le script le régénère à l'identique.
 
+## Gold standard
+
+Le jugement des couples proposés mesure la précision, mais pas ce que les méthodes oublient. Le plan de projet (phase 5) prévoit donc un **gold standard** : pour chaque offre, l'annotateur lit le texte et relève **toutes** les compétences demandées, sans regarder les résultats des méthodes.
+
+```bash
+python src/generatif/preparer_gold_standard.py                       # 25 offres communes
+python src/generatif/preparer_gold_standard.py chemin/echantillon.csv   # ex. 100 offres
+```
+
+Le fichier `data/annotation/gold_standard.xlsx` suit le schéma d'annotation du plan de projet : une ligne par compétence relevée.
+
+| Colonne | Contenu |
+| --- | --- |
+| `offre` | identifiant de l'offre (`job_id`) |
+| `span` | bout de phrase copié de l'offre |
+| `competence` | la compétence en clair |
+| `libelle_esco` | libellé du concept ESCO correct (vide si absent d'ESCO) |
+| `uri_esco` | URI ESCO, retrouvée automatiquement à partir du libellé |
+| `confiance` | forte / moyenne / faible |
+| `commentaire` | facultatif, obligatoire si la confiance est faible |
+
+Chaque offre garde l'annotateur de l'annotation commune. On relève les compétences demandées au candidat, y compris celles citées comme « un plus » ; pas ce qui décrit seulement l'employeur, ni le diplôme demandé.
+
 ## Résultats sur les 25 offres communes
 
 | Indicateur | Résultat |
