@@ -71,9 +71,12 @@ def lire_gold(esco):
     gold = gold[gold["competence"].notna()].drop_duplicates(["offre", "competence", "span"]).copy()
     gold["span"] = gold["span"].fillna("")
 
-    par_libelle = dict(zip(esco["competence"].str.lower(), esco["skillUri"]))
+    # Certains libellés ESCO contiennent des espaces insécables : on compare
+    # les libellés sans tenir compte des espaces ni des majuscules.
+    simplifier = lambda s: " ".join(str(s).split()).lower()
+    par_libelle = dict(zip(esco["competence"].map(simplifier), esco["skillUri"]))
     uri = gold["uri_esco"].where(gold["uri_esco"].str.startswith("http", na=False))
-    gold["uri_esco"] = uri.fillna(gold["libelle_esco"].str.strip().str.lower().map(par_libelle))
+    gold["uri_esco"] = uri.fillna(gold["libelle_esco"].dropna().map(simplifier).map(par_libelle))
     introuvables = gold[gold["libelle_esco"].notna() & gold["uri_esco"].isna()]
     if len(introuvables):
         print(f"Libellés ESCO introuvables (comptés comme absents d'ESCO) : {len(introuvables)}")
