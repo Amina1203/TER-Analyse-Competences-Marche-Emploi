@@ -43,6 +43,7 @@ Depuis la racine du dépôt :
 python src/generatif/extraction_llm.py data/processed/echantillon_offres_extraction.csv
 python src/generatif/alignement_esco.py
 python src/generatif/preparer_annotation.py data/processed/alignements_lexicaux_v2_25.csv
+python src/generatif/evaluation.py          # une fois les fichiers annotés rassemblés
 ```
 
 Durée sur un Mac M1 (16 Go) : environ 10 min pour l'extraction et 15 min pour l'alignement. Au premier lancement, les vecteurs ESCO sont calculés (environ 9 min) puis gardés dans `esco_vecteurs_bge-m3.npz` (exclu de Git).
@@ -55,6 +56,7 @@ Durée sur un Mac M1 (16 Go) : environ 10 min pour l'extraction et 15 min pour l
 | `data/processed/alignement_llm_esco.csv` | détail : candidats, score, résultat des embeddings seuls et choix du LLM |
 | `data/processed/resultats_methode_semantique.csv` | correspondances retenues, au format commun : `job_id`, `titre`, `competence_detectee`, `skillUri`, `preferredLabel`, `score_similarite`, `evidence` |
 | `data/annotation/annotation_alignement.xlsx` | fichier d'annotation commun (voir ci-dessous) |
+| `data/annotation/resultats_evaluation.csv` | précision et rappel relatif de chaque méthode (voir « Évaluation ») |
 
 `evidence` est le passage de l'offre où la compétence apparaît mot pour mot. Il est vide quand le LLM a reformulé la compétence.
 
@@ -75,7 +77,28 @@ La correspondance entre couples et méthodes est écrite dans `data/annotation/c
 | Concepts ESCO distincts | 143 |
 | Offres avec au moins une correspondance | 25 / 25 |
 
-Comparaison des couples avec la baseline lexicale V2 (210 couples) : 78 sont trouvés par les deux familles de méthodes, 132 seulement par la méthode lexicale, 210 seulement par la méthode sémantique. La qualité de chaque méthode (précision) sera mesurée après l'annotation.
+Comparaison des couples avec la baseline lexicale V2 (210 couples). Les deux méthodes sémantiques (embeddings seuls et embeddings + LLM) trouvent ensemble 288 couples distincts : les 235 d'embeddings + LLM, plus 53 couples proposés par les embeddings seuls mais rejetés par le LLM.
+
+| Couples offre–concept | Nombre |
+| --- | --- |
+| trouvés par la méthode lexicale et au moins une méthode sémantique | 78 |
+| seulement par la méthode lexicale | 132 |
+| seulement par les méthodes sémantiques | 210 |
+| **total à annoter** | **420** |
+
+Méthode par méthode : embeddings + LLM partage 70 couples avec la méthode lexicale, embeddings seuls 61.
+
+## Évaluation
+
+Chaque membre dépose son fichier annoté (`.xlsx`, onglet `a_annoter` inchangé) dans `data/annotation/annotes/`, puis lance `evaluation.py`. Le script relie chaque jugement aux méthodes qui ont proposé le couple (`cle_methodes.csv`) et calcule :
+
+| Indicateur | Calcul |
+| --- | --- |
+| précision | oui / (oui + non) : les « incertain » sont mis de côté |
+| précision stricte | oui / couples jugés : les « incertain » comptent comme des erreurs |
+| rappel relatif | oui de la méthode / oui de toutes les méthodes réunies |
+
+Le rappel est **relatif** : une compétence qu'aucune méthode n'a proposée n'est pas connue. Deux combinaisons hybrides sont aussi évaluées : l'union (lexicale OU embeddings + LLM) et l'intersection (lexicale ET embeddings + LLM).
 
 ## Limites à connaître
 
