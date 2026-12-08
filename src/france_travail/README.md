@@ -28,7 +28,7 @@ src/
     README.md
 ```
 
-Le JSON public d'Amina est présent dans la branche d'intégration, au chemin indiqué ci-dessus. Il n'est plus nécessaire de le récupérer depuis une autre branche. Conserver ce fichier historique pour reproduire le nettoyage ; une nouvelle collecte ne décrit pas nécessairement les mêmes offres.
+Le nettoyage utilise le JSON public d’Amina, disponible au chemin indiqué ci-dessus. Ce fichier doit être conservé pour reproduire le nettoyage, car une nouvelle collecte peut renvoyer des offres différentes.
 
 ## Récupérer les tables INSEE
 

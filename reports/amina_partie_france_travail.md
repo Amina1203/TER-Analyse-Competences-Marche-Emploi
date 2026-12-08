@@ -1,6 +1,6 @@
 # Partie France Travail — Amina Boudaouine
 
-État vérifié le 6 décembre 2026 sur `amina-france-travail`. Ce document décrit la contribution d’Amina ; le nettoyage approfondi appartient à Ania et la baseline lexicale ESCO à Rayid. Aucun résultat de ces méthodes n’est attribué à Amina.
+État vérifié le 6 décembre 2026 sur `amina-france-travail`. Ce document présente mon travail de collecte et de préparation des offres France Travail. Le nettoyage approfondi a été réalisé par Ania et la baseline lexicale ESCO par Rayid.
 
 ## 1. Objectif
 
@@ -8,7 +8,7 @@ Constituer un corpus d’offres Data/IA France Travail, le transmettre au nettoy
 
 ## 2. Accès à l’API
 
-La collecte utilise l’API Offres d’emploi v2 et son endpoint de recherche. L’application développeur et ses autorisations doivent être disponibles avant une nouvelle collecte. L’historique atteste la préparation des variables d’environnement le 25 octobre puis une collecte le 31 octobre 2026 ; il ne permet pas de reconstituer les échanges administratifs ayant débloqué l’accès.
+La collecte utilise l’API Offres d’emploi v2 et son endpoint de recherche. L’application développeur et ses autorisations doivent être disponibles avant une nouvelle collecte. Les variables d’environnement ont été préparées le 25 octobre et la collecte a eu lieu le 31 octobre 2026. Les échanges nécessaires pour obtenir l’accès à l’API ne sont pas détaillés dans le dépôt.
 
 ## 3. Authentification OAuth2
 
@@ -30,7 +30,7 @@ Le JSON de la collecte du 31 octobre 2026 recense **664 occurrences et 615 offre
 
 ## 7. Contrôle qualité initial
 
-`verifier_collecte.py` mesure la présence des champs attendus dans les 615 offres uniques. `formations` est renseigné dans 60 offres (9,8 %) et `competences` dans 114 (18,5 %). La présence d’un objet parent tel que `entreprise` ne garantit pas que tous ses sous-champs soient remplis. Ces lacunes justifient l’exploitation des descriptions, sans considérer les compétences structurées de l’API comme une vérité exhaustive.
+`verifier_collecte.py` mesure la présence des champs attendus dans les 615 offres uniques. `formations` est renseigné dans 60 offres (9,8 %) et `competences` dans 114 (18,5 %). La présence d’un objet parent tel que `entreprise` ne garantit pas que tous ses sous-champs soient remplis. Les compétences renseignées par l’API sont incomplètes. Nous utilisons donc les descriptions pour repérer les compétences demandées.
 
 ## 8. Réception du nettoyage réalisé par Ania
 
@@ -47,7 +47,7 @@ Les 63 retraits cumulés sont tracés par Ania dans `offres_retirees.csv` et `ex
 
 ## 9. Préparation des textes
 
-`preparer_offres_extraction.py` conserve les 21 colonnes originales, sans changer leur contenu, puis ajoute `texte_complet` (titre, espace, description) et `texte_normalise` (minuscules, espaces blancs regroupés, espaces périphériques retirés). Les 552 offres sont conservées et les textes préparés sont non vides. La ponctuation de C++, C#, .NET et scikit-learn reste intacte ; la casse est modifiée par la normalisation. Il n’y a ni stemming, ni lemmatisation, ni extraction automatique de compétences dans cette étape. L’échantillon historique de 25 offres est contrôlé, jamais réécrit.
+`preparer_offres_extraction.py` conserve les 21 colonnes d’origine sans les modifier. `texte_complet` contient le titre, un espace et la description. `texte_normalise` reprend ce texte en minuscules, regroupe les espaces blancs et retire les espaces en début et en fin. Les 552 offres sont conservées et les textes préparés sont non vides. La ponctuation de C++, C#, .NET et scikit-learn reste intacte ; la casse est modifiée par la normalisation. Il n’y a ni stemming, ni lemmatisation, ni extraction automatique de compétences dans cette étape. L’échantillon historique de 25 offres est contrôlé, jamais réécrit.
 
 ## 10. Analyse exploratoire
 
@@ -61,15 +61,15 @@ Les 25 offres communes de `echantillon_offres_extraction.csv` sont conservées e
 
 Six lignes à texte redondant ont été remplacées, sans refaire les autres sélections : `6900265 → 7378609`, `215PDJS → 8209309`, `7734970 → 8107585`, `7734872 → 8312488`, `7734873 → 8017522`, `8158457 → 7883886`. Les annonces de référence et les 25 offres historiques sont conservées.
 
-Les nouvelles candidates excluent les drapeaux suspects et les textes déjà présents. Le mode correction d’un fichier existant ne remplace que les six identifiants autorisés. Le résultat contient **100 offres et 100 identifiants uniques**, sans duplication exacte de description ni de texte normalisé : 73 CDI, 14 CDD et 13 alternances ; 42 codes ROME et 14 régions renseignées. Trois annonces de référence restent marquées suspectes, sans répétition textuelle au sein de l’échantillon.
+Les nouvelles offres sont sélectionnées parmi celles qui ne sont pas signalées comme suspectes et dont le texte n’apparaît pas déjà dans l’échantillon. Le mode correction d’un fichier existant ne remplace que les six identifiants autorisés. Le résultat contient **100 offres et 100 identifiants uniques**, sans duplication exacte de description ni de texte normalisé : 73 CDI, 14 CDD et 13 alternances ; 42 codes ROME et 14 régions renseignées. Trois annonces de référence restent marquées suspectes, sans répétition textuelle au sein de l’échantillon.
 
 ## 12. Gold standard d’Amina
 
-Le fichier final est `data/annotation/gold_standard_amina_regles_harmonisees.xlsx`. La partie Amina comprend 25 offres et 562 compétences annotées : 332 correspondances ESCO et 230 compétences sans concept. Les correspondances se répartissent en 43 fortes, 261 moyennes et 28 faibles ; 304 restent si l’on exclut les faibles. Les compétences sans concept n’ont pas de confiance ESCO renseignée, puisque cette confiance qualifierait une correspondance inexistante.
+Le fichier final est `data/annotation/gold_standard_amina_regles_harmonisees.xlsx`. La partie Amina comprend 25 offres et 562 compétences annotées : 332 correspondances ESCO et 230 compétences sans concept. Les correspondances se répartissent en 43 fortes, 261 moyennes et 28 faibles ; 304 restent si l’on exclut les faibles. Aucun niveau de confiance ESCO n’est renseigné lorsqu’aucun concept n’a été retenu.
 
 Les propositions initiales ont pu être préparées avec assistance IA. L’ensemble des annotations de cette partie a ensuite été relu, vérifié et validé manuellement par Amina Boudaouine. Cette confirmation a été reçue le 6 décembre 2026 ; la date effective de la relecture n’a pas été précisée.
 
-La validation humaine ne transforme pas les 28 rapprochements discutables en correspondances fortes. Les raisons d’absence de concept restent distinguées : 148 absences de concept spécifique dans le référentiel fourni et 82 cas sans concept assez pertinent ou distinct. Les preuves textuelles, compétences, URI et niveaux de confiance sont conservés. Les cas de périmètre `7557422` (C embarqué) et `8079253` (coordination logistique malgré le titre Data Analyst) restent explicitement documentés. Les autres annotateurs et le fichier collectif original ne sont pas modifiés.
+Après la relecture humaine, les 28 rapprochements discutables restent classés en confiance faible. Les raisons d’absence de concept restent distinguées : 148 absences de concept spécifique dans le référentiel fourni et 82 cas sans concept assez pertinent ou distinct. Les preuves textuelles, compétences, URI et niveaux de confiance sont conservés. Les cas de périmètre `7557422` (C embarqué) et `8079253` (coordination logistique malgré le titre Data Analyst) restent explicitement documentés. Les autres annotateurs et le fichier collectif original ne sont pas modifiés.
 
 ## 13. Limites et intégration
 

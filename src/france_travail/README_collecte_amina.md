@@ -1,6 +1,6 @@
 # Chaîne France Travail — contribution d’Amina
 
-Cette notice complète la documentation du groupe. Le `README.md` du même dossier existe sur la branche de nettoyage d’Ania ; il n’est pas remplacé ici. Les chemins ci-dessous sont relatifs à la racine du dépôt. Les scripts d’Amina utilisent la bibliothèque standard, sauf la collecte (`requests`, `python-dotenv`) ; le notebook d’analyse utilise aussi `matplotlib`.
+Ce document présente ma partie France Travail. Il complète le `README.md` du dossier, consacré au nettoyage réalisé par Ania. Les chemins ci-dessous sont relatifs à la racine du dépôt. Les scripts d’Amina utilisent la bibliothèque standard, sauf la collecte (`requests`, `python-dotenv`) ; le notebook d’analyse utilise aussi `matplotlib`.
 
 | Ordre | Étape | Entrée | Sortie / rôle | Responsable |
 | --- | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Cette notice complète la documentation du groupe. Le `README.md` du même dossi
 | 7 | `preparer_echantillon_100.py` | Corpus préparé, 25 offres historiques, éventuellement échantillon de 100 existant | `data/processed/echantillon_100_offres.csv` ; création équilibrée ou correction ciblée des six doublons autorisés | Amina Boudaouine |
 | 8 | `notebooks/analyse_france_travail_final.ipynb` | Corpus final de 552 offres | Statistiques, graphiques et interprétations descriptives ; aucun matching ESCO | Amina Boudaouine |
 
-Les identifiants OAuth restent dans l’environnement ou un `.env` local non suivi. `test_api.py` vérifie uniquement leur chargement : ce n’est pas un test de recherche d’offres. Une nouvelle exécution de la collecte interroge un stock actif différent ; elle ne reproduira donc pas nécessairement les 615 offres historiques. Le script de publication vise une entrée brute historique qui peut ne pas être présente dans la copie locale ; ne pas recréer le corpus de référence par un nouvel appel API.
+Les identifiants OAuth restent dans l’environnement ou un `.env` local non suivi. `test_api.py` vérifie uniquement leur chargement : ce n’est pas un test de recherche d’offres. Une nouvelle exécution de la collecte interroge un stock actif différent ; elle ne reproduira donc pas nécessairement les 615 offres historiques. Le script de publication utilise le JSON brut de la collecte initiale. Ce fichier peut ne pas être présent localement. Une nouvelle collecte ne garantit pas de retrouver le corpus de référence.
 
 Les scripts de préparation n’effectuent ni nettoyage approfondi, ni matching ESCO. La ponctuation technique et la description originale sont préservées. Les candidates ajoutées à l’échantillon ne doivent pas être suspectes ou partager exactement une description/un texte normalisé déjà sélectionné. Les trois drapeaux suspects encore présents concernent des annonces de référence uniques dans l’échantillon.
 
