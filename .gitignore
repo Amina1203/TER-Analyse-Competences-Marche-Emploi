@@ -31,3 +31,9 @@ htmlcov/
 # Fichiers du système
 .DS_Store
 Thumbs.db
+
+# Nettoyage France Travail : tables INSEE (à télécharger)
+/data/raw/insee/
+
+# Partie générative : vecteurs ESCO (lourds, recalculés par alignement_esco.py)
+/data/processed/esco_vecteurs_*.npz
