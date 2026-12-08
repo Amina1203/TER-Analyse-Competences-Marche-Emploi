@@ -6,7 +6,7 @@ Constituer un corpus d'offres Data/IA France Travail et comparer l'extraction et
 
 `codex/integration-finale-ter` réunit **Amina** (`amina-france-travail`), **Ania** (`feature/generatif`, incluant son nettoyage et les annotations de Reda) et **Rayid** (`feature/esco`, version finale `254adbf`). Elle n'est pas fusionnée dans `master`.
 
-Les trois contributions finales sont présentes : code lexical V2, dictionnaire, alias, résultats des méthodes et annotations des quatre membres. Les entrées collectives restent uniques : les scripts utilisent l'échantillon partagé des 100 offres et les golds finaux sans copie manuelle. Voir [l'audit d'intégration](#validation-finale) pour les vérifications, les résultats et la réserve de confidentialité historique.
+Les trois contributions finales sont présentes : code lexical V2, dictionnaire, alias, résultats des méthodes et annotations des quatre membres. Les entrées collectives restent uniques : les scripts utilisent l'échantillon partagé des 100 offres et les golds finaux sans copie manuelle. Voir [l'audit d'intégration](#validation-finale) pour les vérifications, les résultats et la portée de l'assainissement de l'historique final.
 
 ## Objectif, périmètre et pipeline
 
@@ -87,7 +87,7 @@ Le manifeste contient les imports externes réellement utilisés : `requests`, `
 Prérequis externes :
 
 - **Nouvelle collecte** : accès API Offres d'emploi v2, `CLIENT_ID` et `CLIENT_SECRET` dans l'environnement ou un `.env` local non suivi. Inutile de relancer l'API pour consulter les données historiques livrées.
-- **Recalcul du nettoyage géographique** : fichiers INSEE 2026 à installer suivant la [notice de nettoyage](src/france_travail/README.md).
+- **Reproduction complète du nettoyage 615 → 552** : télécharger les trois tables du COG INSEE 2026 `v_commune_2026.csv`, `v_departement_2026.csv` et `v_region_2026.csv`, puis les placer dans `data/raw/insee/`, suivant la [notice et le lien de téléchargement](src/france_travail/README.md#récupérer-les-tables-insee). Ces fichiers externes ne sont pas versionnés. Le nettoyage lit le JSON public nettoyé, jamais l'ancien JSON brut. Les analyses et évaluations à partir des 552 offres déjà livrées ne nécessitent pas ces tables.
 - **Méthode sémantique** : Ollama local, modèles `qwen2.5:7b` et `bge-m3`, dictionnaire ESCO français. Voir la [notice d'Ania](src/generatif/README.md).
 - **ESCO / baseline** : le dictionnaire français, les alias et le code final sont livrés ; la baseline s'exécute avec ces fichiers et l'échantillon commun. Les CSV bruts officiels ESCO ne sont nécessaires que pour reconstruire le dictionnaire et réexécuter l'exploration complète ; voir [la notice de Rayid](src/esco/README.md).
 
@@ -173,9 +173,9 @@ Le tableau complet et l'interprétation sont dans la notice d'Ania. `erreurs_gol
 
 Le corpus dépend du stock actif, des mots-clés et de codes ROME parfois incohérents. Les champs structurés sont incomplets. Le gold repose sur un annotateur par offre ; trois offres du jeu de réglage des seuils figurent également dans l'évaluation, comme indiqué dans la notice d'Ania.
 
-Retirer contact/agence du JSON public n'anonymise pas les textes libres et n'efface pas l'ancien brut de l'historique Git. La décision collective sur la confidentialité de cet historique reste à traiter avant diffusion finale. Aucun `.env`, secret ou fichier local d'outillage ne doit être ajouté au dépôt.
+Retirer contact/agence du JSON public n'anonymise pas par principe tous les textes libres. L'ancien JSON brut a en outre été retiré de tous les commits de cette branche finale par une réécriture limitée à celle-ci. Le contrôle des contenus de son historique n'a détecté ni courriel d'annonce ni champ de contact renseigné. Aucun `.env`, secret ou fichier local d'outillage ne doit être ajouté au dépôt.
 
-Les trois contributions et les annotations des quatre membres sont intégrées. Avant remise publique : traiter la réserve de confidentialité historique, puis faire relire cette branche avant toute fusion dans `master`. Aucun nettoyage d'historique ni merge dans `master` n'est effectué automatiquement.
+Les trois contributions et les annotations des quatre membres sont intégrées. L'historique final assaini peut être fusionné dans une branche `master` dont l'histoire est également saine. Ne pas refusionner ensuite les anciennes branches de travail non assainies : cela pourrait réintroduire l'ancienne histoire. Les autres branches et les anciennes copies du dépôt n'ont pas été réécrites ; l'opération ne constitue donc pas une purge globale de GitHub. Aucun merge dans `master` n'a été effectué.
 
 
 ## Validation finale
@@ -201,4 +201,12 @@ Validation réalisée le **8 décembre 2026** après intégration du commit fina
 
 Environnement de validation : Python 3.12.2, pandas 3.1.2, numpy 2.5.5, requests 2.34.2, openpyxl 3.1.5, matplotlib 3.11.2, python-dotenv 1.2.4, notebook 7.6.6 et ipykernel 7.4.0. Les imports de Rayid sont déjà couverts par le manifeste commun ; aucune dépendance supplémentaire n'a été ajoutée artificiellement.
 
-**Réserve avant diffusion :** l'arbre courant ne contient ni fichier de secret ni chemin local détecté, et aucune forme de courriel n'a été trouvée dans les descriptions du JSON public ou des 552 offres. L'ancien JSON brut demeure cependant accessible dans l'historique, avec des champs de contact renseignés (notamment 46 entrées de nom et 28 de courriel dans les 615 offres ; ce ne sont pas des nombres de personnes uniques). Aucun secret API n'a été détecté par les contrôles ciblés, mais ces contrôles ne prouvent pas l'absence de toute information sensible dans chaque ancien contenu Git. La décision sur le traitement de ces contacts historiques doit être validée collectivement avant une remise déclarée sans réserve. Aucun historique n'a été réécrit automatiquement.
+## Assainissement de l'historique final
+
+L'ancien fichier `data/raw/offres_france_travail_2026-10-31_13-43.json` a été retiré de tous les commits atteignables depuis `codex/integration-finale-ter`, sans réécrire les autres branches. Son ancien blob n'est plus atteignable dans cette histoire. L'arbre du projet était strictement identique avant et après filtrage ; seules ces précisions de documentation ont ensuite été ajoutées.
+
+Les contrôles ont été relancés après réécriture : entrées du gold, évaluations avec et sans confiance faible, contrôles des CSV, préparation des textes, échantillon de 100 et exécution des deux notebooks France Travail. Les six notebooks sont syntaxiquement valides et tous les livrables scientifiques sont conservés sans changement. Les notebooks qui reconstruisent des données externes nécessitent les prérequis INSEE ou ESCO décrits dans leurs notices ; la réécriture Git ne change pas leurs fichiers ni leurs dépendances.
+
+Le scan des contenus historiques atteignables depuis la branche finale n'a détecté ni fichier `.env`, ni forme de courriel, ni champ JSON contact/agence non vide, ni motif usuel de secret. Les noms et adresses d'auteur Git sont conservés pour l'attribution ; ils ne sont pas des champs de contact issus des offres. Un contrôle automatisé ciblé ne constitue pas une garantie absolue de l'absence de toute information sensible possible.
+
+**Portée exacte :** le filtrage porte uniquement sur la branche finale. L'ancienne branche `amina-france-travail`, notamment, conserve son ancien historique ; le fichier reste donc récupérable à partir de ces autres références. Un clone de tout le dépôt peut les récupérer. Ne pas présenter cette opération comme une suppression globale ou définitive de toutes les copies hébergées par GitHub ; une telle purge nécessiterait de traiter séparément les autres références et les copies conservées. Pour vérifier ou transmettre seulement l'histoire assainie, utiliser un téléchargement ou un clone limité à la branche finale (ou à `master` après fusion et vérification).
