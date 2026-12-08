@@ -2,7 +2,7 @@
 
 Auteur : Ania Aït Cherif
 
-> **Branche d'intégration Amina + Ania :** les résultats ci-dessous sont conservés comme références publiées. La version finale de Rayid (baseline, dictionnaire et annotations) n'est pas encore intégrée. L'évaluation collective attend ses entrées ; aucun score ne doit être présenté comme recalculé sur cette branche pour le moment. Voir le [README principal](../../README.md).
+> **Branche d'intégration finale :** Amina, Ania et la version finale de Rayid (`254adbf`) sont réunies. Le dictionnaire, les sorties lexicales et les annotations nécessaires sont présents. Le chargeur utilise les sources finales des quatre annotateurs sans copie manuelle. Voir le [README principal](../../README.md) et [l'audit d'intégration](../../README.md#validation-finale).
 
 ## Objectif dans le TER
 
@@ -61,7 +61,7 @@ python src/generatif/alignement_esco.py
 # 2. Fichier d'annotation du gold standard (vide, 25 lignes prévues par offre)
 python src/generatif/preparer_gold_standard.py data/processed/echantillon_100_offres.csv
 
-# 3. Évaluation, seulement après intégration des entrées finales de Rayid
+# 3. Évaluation des 100 offres avec les entrées finales intégrées
 python -X utf8 src/generatif/evaluation_gold.py --verifier-entrees
 python -X utf8 src/generatif/evaluation_gold.py
 python -X utf8 src/generatif/evaluation_gold.py --sans-faible   # test sans les concepts de confiance « faible »

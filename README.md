@@ -4,9 +4,9 @@ Constituer un corpus d'offres Data/IA France Travail et comparer l'extraction et
 
 ## État de cette branche
 
-`codex/integration-finale-ter` réunit **Amina** (`amina-france-travail`) et **Ania** (`feature/generatif`, incluant son nettoyage et les annotations de Reda). Elle n'est pas fusionnée dans `master`.
+`codex/integration-finale-ter` réunit **Amina** (`amina-france-travail`), **Ania** (`feature/generatif`, incluant son nettoyage et les annotations de Reda) et **Rayid** (`feature/esco`, version finale `254adbf`). Elle n'est pas fusionnée dans `master`.
 
-**La contribution finale de Rayid reste en attente** : code de la baseline lexicale V2, dictionnaire ESCO, sorties lexicales sur les 100 offres et annotations Rayid. Aucune ancienne version de sa branche n'est utilisée pour les remplacer. Les scores publiés par Ania sont conservés comme références, mais l'évaluation collective ne peut pas encore être relancée depuis cette seule branche.
+Les trois contributions finales sont présentes : code lexical V2, dictionnaire, alias, résultats des méthodes et annotations des quatre membres. Les entrées collectives restent uniques : les scripts utilisent l'échantillon partagé des 100 offres et les golds finaux sans copie manuelle. Voir [l'audit d'intégration](#validation-finale) pour les vérifications, les résultats et la réserve de confidentialité historique.
 
 ## Objectif, périmètre et pipeline
 
@@ -31,9 +31,9 @@ Le gold est une référence annotée manuellement, distincte des prédictions de
 | --- | --- | --- |
 | Collecte, contrôles, textes, EDA, échantillonnage | Amina Boudaouine | [Chaîne France Travail](src/france_travail/README_collecte_amina.md), [contribution détaillée](reports/amina_partie_france_travail.md) |
 | Nettoyage, exclusions et modèle de données | Ania Aït Cherif | [Nettoyage](src/france_travail/README.md), [MCD/MOD](data/processed/mcd_mod.md), [dictionnaire](data/processed/dictionnaire_donnees.md) |
-| ESCO et baseline lexicale V2 | Rayid — intégration finale attendue | Code, notice et données à intégrer après son push final |
+| ESCO et baseline lexicale V2 | Ahamada Rachid RAYID | [Exploration, baseline et notebooks](src/esco/README.md) |
 | LLM, embeddings, rapprochement et évaluation commune | Ania Aït Cherif | [Méthode sémantique et évaluation](src/generatif/README.md) |
-| Annotation | Amina, Ania, Rayid et Reda | Sources ci-dessous ; Rayid non encore intégrée |
+| Annotation | Amina, Ania, Rayid et Reda | 25 offres par membre ; sources finales ci-dessous |
 
 Les scripts intégrés indiquent leur auteur. Les adaptations du chargeur d'évaluation pour la contribution d'Amina sont identifiées séparément et ne changent pas les métriques d'Ania.
 
@@ -57,13 +57,14 @@ data/
     gold_standard_amina_regles_harmonisees.xlsx  source finale d'Amina
     gold_annotes/
       gold_Ania.xlsx       annotations finales d'Ania ET Reda (50 offres)
+      gold_standard_Rayid.xlsx  annotations finales de Rayid (25 offres)
     resultats_gold*.csv    références de scores publiées par Ania
     erreurs_gold*.csv      références d'erreurs associées
 notebooks/                 analyse finale des 552 offres
 src/
   france_travail/          collecte, contrôles, nettoyage, textes, échantillonnage
   generatif/               LLM, embeddings, modèle de gold, évaluation
-  esco/                    contribution finale de Rayid en attente
+  esco/                    dictionnaire, baseline V1/V2 et trois notebooks ESCO
 reports/                   contributions et comptes rendus datés
 slides/                    emplacement prévu pour les présentations
 requirements.txt          dépendances Python de la chaîne intégrée
@@ -81,14 +82,14 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-Le manifeste contient les imports externes réellement utilisés : `requests`, `python-dotenv`, `pandas`, `numpy`, `openpyxl`, `matplotlib`, plus `notebook` et `ipykernel` pour ouvrir les notebooks. Aucune version n'est figée artificiellement ; un verrouillage pourra suivre la validation de l'environnement commun et du code final de Rayid.
+Le manifeste contient les imports externes réellement utilisés : `requests`, `python-dotenv`, `pandas`, `numpy`, `openpyxl`, `matplotlib`, plus `notebook` et `ipykernel` pour ouvrir les notebooks. Les versions de l'environnement de validation sont indiquées dans la section Validation finale ; le manifeste commun ne contient pas de dépendance supplémentaire non utilisée.
 
 Prérequis externes :
 
 - **Nouvelle collecte** : accès API Offres d'emploi v2, `CLIENT_ID` et `CLIENT_SECRET` dans l'environnement ou un `.env` local non suivi. Inutile de relancer l'API pour consulter les données historiques livrées.
 - **Recalcul du nettoyage géographique** : fichiers INSEE 2026 à installer suivant la [notice de nettoyage](src/france_travail/README.md).
 - **Méthode sémantique** : Ollama local, modèles `qwen2.5:7b` et `bge-m3`, dictionnaire ESCO français. Voir la [notice d'Ania](src/generatif/README.md).
-- **ESCO / baseline** : fichiers, code et consignes définitifs attendus de Rayid.
+- **ESCO / baseline** : le dictionnaire français, les alias et le code final sont livrés ; la baseline s'exécute avec ces fichiers et l'échantillon commun. Les CSV bruts officiels ESCO ne sont nécessaires que pour reconstruire le dictionnaire et réexécuter l'exploration complète ; voir [la notice de Rayid](src/esco/README.md).
 
 ## Ordre d'exécution
 
@@ -119,15 +120,21 @@ python src/france_travail/preparer_echantillon_100.py
 
 La description originale et les 25 offres historiques sont conservées. Les textes normalisés ne changent que la casse et les espaces ; la ponctuation technique reste présente. L'échantillonnage utilise la graine 42 et prévient les répétitions exactes de texte. Sur le fichier existant, le mode correction est limité aux six identifiants déjà autorisés.
 
-### 3. Méthodes et annotations — après intégration finale de Rayid
+### 3. Méthodes et annotations
 
-La baseline doit utiliser le code et les paramètres définitifs de Rayid, sans les reconstituer à partir des seuls CSV historiques. La méthode sémantique est décrite dans la notice d'Ania.
+La baseline utilise `src/esco/baseline_lexicale.py`, version V2, le dictionnaire et les alias livrés. Exemple de validation dans un dossier distinct des résultats historiques :
+
+```bash
+python -X utf8 src/esco/baseline_lexicale.py --esco data/processed/esco_dictionnaire_competences_fr.csv --alias data/processed/esco_alias_complementaires_fr.csv --offres data/processed/echantillon_100_offres.csv --version v2 --dossier-sortie reports/validation_v2
+```
+
+Les sorties de référence restent dans `data/processed/`. Conserver les trois notebooks de Rayid : `exploration_esco.ipynb`, `baseline_lexicale_reunion_02_decembre_detaillee.ipynb` et `baseline_lexicale_reunion_02_decembre_evaluation.ipynb`. La méthode sémantique est décrite dans la notice d'Ania.
 
 Les sorties sémantiques publiées sont deux lots complémentaires : sans suffixe pour les 25 premières offres ; `_75` pour les 75 autres. **Les deux lots sont nécessaires aux scores enregistrés.** Une relance en un seul lot de 100 doit être isolée de ces sorties pour éviter leur cumul ; ne pas supprimer automatiquement les fichiers scientifiques livrés.
 
 `preparer_gold_standard.py` crée le **modèle vide** d'annotation : ce n'est pas une étape à relancer pour évaluer les classeurs remplis. Il peut réécrire le modèle existant.
 
-### 4. Évaluer les 100 offres — actuellement en attente
+### 4. Évaluer les 100 offres
 
 ```bash
 python -X utf8 src/generatif/evaluation_gold.py --verifier-entrees
@@ -143,15 +150,15 @@ Le premier appel vérifie les entrées et la couverture du gold sans écrire de 
 | --- | ---: | ---: | --- |
 | `data/annotation/gold_standard_amina_regles_harmonisees.xlsx` | 25 | 562 | Final, relu et validé humainement par Amina ; lu à son emplacement original |
 | `data/annotation/gold_annotes/gold_Ania.xlsx` | 50 | 906 | Final, annotations d'Ania (501) et de Reda (405) |
-| Classeur final de Rayid dans `data/annotation/gold_annotes/` | 25 attendues | À confirmer lors de son intégration | Absent pour le moment |
+| `data/annotation/gold_annotes/gold_standard_Rayid.xlsx` | 25 | 517 | Final, intégré depuis `254adbf` |
 
 Le chargeur lit les classeurs remplis de `gold_annotes/` **et** le chemin explicite du classeur final d'Amina. Il ne modifie aucun classeur et ne crée pas de copie. Les anciens fichiers locaux d'Amina ne sont pas recherchés. `gold_standard.xlsx`, modèle vide, n'est pas chargé.
 
-**Couverture actuelle : 75 offres et 1 468 compétences annotées.** Ce n'est pas le gold collectif complet. Les propositions initiales de la partie Amina ont pu être préparées avec assistance IA, puis ont été relues, vérifiées et validées manuellement par Amina Boudaouine. La validation humaine conserve les rapprochements faibles comme discutables.
+**Couverture finale : 100 offres et 1 985 compétences annotées**, réparties entre quatre annotateurs dans trois classeurs remplis (Ania et Reda partagent le même classeur). Les 1 423 correspondances ESCO comprennent 497 fortes, 807 moyennes et 119 faibles. Les 562 compétences sans concept distinguent 335 absences dans ESCO et 227 cas sans concept assez pertinent. Les propositions initiales de la partie Amina ont pu être préparées avec assistance IA, puis ont été relues, vérifiées et validées manuellement par Amina Boudaouine. La validation humaine conserve les rapprochements faibles comme discutables.
 
 ## Résultats principaux déjà publiés par Ania
 
-Ces valeurs sont conservées dans `data/annotation/resultats_gold.csv`. Elles correspondent à l'évaluation collective publiée de **100 offres et 1 985 compétences**, pas à un recalcul sur les 75 offres annotées actuellement intégrées. Les entrées finales de Rayid restent nécessaires pour les reproduire depuis cette branche.
+Ces valeurs sont conservées dans `data/annotation/resultats_gold.csv` et sa variante `_sans_faible`. Elles correspondent à l'évaluation collective de **100 offres et 1 985 compétences**. Le contrôle final de leur reproduction est décrit dans [l'audit d'intégration](#validation-finale).
 
 | Méthode | F1 extraction | F1 alignement | F1 alignement sans faible |
 | --- | ---: | ---: | ---: |
@@ -168,4 +175,30 @@ Le corpus dépend du stock actif, des mots-clés et de codes ROME parfois incoh�
 
 Retirer contact/agence du JSON public n'anonymise pas les textes libres et n'efface pas l'ancien brut de l'historique Git. La décision collective sur la confidentialité de cet historique reste à traiter avant diffusion finale. Aucun `.env`, secret ou fichier local d'outillage ne doit être ajouté au dépôt.
 
-Avant remise : intégrer la version finale de Rayid, confirmer ses auteurs et dépendances, vérifier le gold complet et réexécuter les évaluations, puis faire relire cette branche avant toute fusion dans `master`.
+Les trois contributions et les annotations des quatre membres sont intégrées. Avant remise publique : traiter la réserve de confidentialité historique, puis faire relire cette branche avant toute fusion dans `master`. Aucun nettoyage d'historique ni merge dans `master` n'est effectué automatiquement.
+
+
+## Validation finale
+
+Validation réalisée le **8 décembre 2026** après intégration du commit final de Rayid `254adbf`. `master` n'a pas été modifiée.
+
+- Installation réussie de `requirements.txt` dans un environnement virtuel neuf ; `pip check` sans conflit.
+- Contrôle `--verifier-entrees`, évaluation standard et évaluation `--sans-faible` terminés avec un code de sortie nul, sans copie manuelle de gold.
+- Les deux CSV de scores sont **identiques octet pour octet** aux références publiées par Ania. Les valeurs du rapport sont leurs arrondis à deux décimales (arrondi décimal usuel, par exemple 0,425 → 0,43).
+- Les fichiers d'erreurs contiennent exactement les mêmes enregistrements, multiplicités comprises : **8 217** avec faible et **8 088** sans faible. Seul leur ordre de génération change avec l'ordre de chargement des trois classeurs ; l'ordre historique versionné a été conservé après comparaison exhaustive, sans changement de contenu scientifique.
+- Le script final de la baseline V2 a été relancé dans un dossier temporaire distinct : les deux CSV reproduisent les empreintes SHA-256 annoncées par Rayid, à l'octet près. Temps de détection observé : 486,64 s ; ce temps dépend de la machine et ne constitue pas un écart de résultat.
+- Les deux notebooks France Travail et les trois notebooks ESCO sont conservés sans modification. Les 14 scripts Python finaux portent une attribution explicite.
+
+| Contrôle | Résultat observé |
+| --- | --- |
+| Chaîne de données | 664 occurrences → 615 identifiants uniques → 552 offres finales |
+| Échantillon commun | 100 identifiants uniques, sans description ni texte normalisé exactement répété |
+| Gold, quatre annotateurs | 100 offres ; 1 985 compétences ; 25 offres par membre |
+| Concepts du gold | 1 423 correspondances : 497 fortes, 807 moyennes et 119 faibles |
+| Sans concept | 335 absences dans ESCO ; 227 cas sans concept assez pertinent |
+| Baseline lexicale V2 | 698 détections ; 666 paires offre–URI ; 134 concepts ; 96 offres couvertes |
+| Méthode sémantique | 1 518 compétences extraites ; 989 reliées ; 923 paires offre–URI ; 361 concepts ; 100 offres couvertes |
+
+Environnement de validation : Python 3.12.2, pandas 3.1.2, numpy 2.5.5, requests 2.34.2, openpyxl 3.1.5, matplotlib 3.11.2, python-dotenv 1.2.4, notebook 7.6.6 et ipykernel 7.4.0. Les imports de Rayid sont déjà couverts par le manifeste commun ; aucune dépendance supplémentaire n'a été ajoutée artificiellement.
+
+**Réserve avant diffusion :** l'arbre courant ne contient ni fichier de secret ni chemin local détecté, et aucune forme de courriel n'a été trouvée dans les descriptions du JSON public ou des 552 offres. L'ancien JSON brut demeure cependant accessible dans l'historique, avec des champs de contact renseignés (notamment 46 entrées de nom et 28 de courriel dans les 615 offres ; ce ne sont pas des nombres de personnes uniques). Aucun secret API n'a été détecté par les contrôles ciblés, mais ces contrôles ne prouvent pas l'absence de toute information sensible dans chaque ancien contenu Git. La décision sur le traitement de ces contacts historiques doit être validée collectivement avant une remise déclarée sans réserve. Aucun historique n'a été réécrit automatiquement.
