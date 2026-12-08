@@ -1,8 +1,12 @@
-# Exploration et préparation des données ESCO
+# Exploration ESCO et alignement lexical des compétences
+
+**Auteur de la partie ESCO et de la méthode lexicale :** Ahamada Rachid RAYID
 
 ## Objectif dans le TER
 
-Explorer le référentiel européen ESCO pour comprendre les métiers, les compétences et leurs relations, puis préparer une base locale avec leurs intitulés français. Cette base servira aux futures expérimentations d'alignement avec les compétences présentes dans les offres d'emploi, notamment pour les métiers Data/IA. Le notebook ne réalise pas encore cet alignement.
+Explorer le référentiel européen ESCO, étudier les métiers, les compétences et leurs relations, puis préparer les données nécessaires à l'alignement avec les compétences recherchées dans les offres d'emploi de France Travail.
+
+Cette partie comprend également le développement et l'évaluation de deux versions d'une méthode d'alignement lexical (V1 et V2), appliquées aux offres des métiers de la Data et de l'intelligence artificielle.
 
 ## Récupérer les données officielles
 
@@ -128,8 +132,7 @@ python src/esco/preparer_dictionnaire_esco.py
 ```
 
 La sortie est `data/processed/esco_dictionnaire_competences_fr.csv`, sans index,
-en UTF-8 avec BOM, triée par URI. Ce CSV généré est ignoré par une règle ciblée
-du `.gitignore` ; le script Python reste destiné au versionnement.
+en UTF-8 avec BOM, triée par URI. Le dictionnaire généré est versionné dans le dépôt afin de permettre l'exécution de la baseline lexicale sans avoir à régénérer les données ESCO.
 
 Le script refuse d'écraser une sortie existante. Pour la régénérer, déplacer
 d'abord le CSV existant vers une sauvegarde, puis relancer la commande depuis
@@ -190,3 +193,97 @@ de toutes les valeurs avec les données préparées, puis la validité des liste
 JSON. Les empreintes SHA-256 des deux entrées sont comparées avant et après.
 Une incohérence avec le consolidé bloque l'export. Les effectifs ci-dessus sont
 des résultats observés, pas des valeurs imposées au script pour une autre version.
+
+## Baseline lexicale France Travail – ESCO
+
+La méthode lexicale recherche les expressions issues du référentiel ESCO dans les titres et les descriptions des offres d'emploi. Chaque expression détectée est associée à un ou plusieurs concepts ESCO identifiés par leur URI.
+
+Deux versions ont été développées :
+
+- **V1** : recherche à partir des libellés préférentiels et alternatifs du dictionnaire ESCO, après normalisation des textes.
+- **V2** : amélioration du dictionnaire de recherche, ajout d'alias complémentaires, retrait d'un alias ambigu et introduction de règles spécifiques pour les expressions courtes.
+
+Les correspondances produites sont des candidats lexicaux. Leur détection ne garantit pas la validité sémantique du rapprochement.
+
+### Organisation des expérimentations
+
+| Échantillon | Cadre | Objectif |
+| --- | --- | --- |
+| 20 offres | Travail individuel | Développement et ajustement de la méthode lexicale |
+| 25 offres | Travail collectif | Comparaison des versions V1 et V2 |
+| 100 offres | Travail collectif | Évaluation de la V2 et comparaison avec les méthodes sémantiques et hybrides |
+
+Les 25 offres communes sont incluses dans l'échantillon de 100 offres. Trois offres du jeu de développement figurent également dans cet échantillon final. Les différents jeux ne sont donc pas entièrement indépendants.
+
+### Fichiers de référence
+
+| Fichier | Fonction |
+| --- | --- |
+| `src/esco/exploration_esco.ipynb` | Exploration et consolidation du référentiel ESCO |
+| `src/esco/preparer_dictionnaire_esco.py` | Construction du dictionnaire complet |
+| `src/esco/baseline_lexicale.py` | Implémentation autonome des versions V1 et V2 |
+| `src/esco/baseline_lexicale_reunion_02_decembre_detaillee.ipynb` | Expérimentations et analyse détaillée |
+| `src/esco/baseline_lexicale_reunion_02_decembre_evaluation.ipynb` | Évaluation de la méthode lexicale |
+| `data/processed/esco_dictionnaire_competences_fr.csv` | Dictionnaire ESCO français |
+| `data/processed/esco_alias_complementaires_fr.csv` | Alias complémentaires utilisés en V2 |
+| `data/processed/validation_manuelle_libelles_courts.csv` | Vérification manuelle des expressions courtes |
+
+Le script `baseline_lexicale.py` constitue la version finale de référence pour l'exécution de la méthode lexicale. Les notebooks conservent les étapes expérimentales et les résultats obtenus.
+
+### Reproduire les résultats sur les 100 offres
+
+L'exécution nécessite Python, pandas, le dictionnaire ESCO, le fichier des alias complémentaires et l'échantillon collectif des 100 offres.
+
+Depuis la racine du dépôt :
+
+```
+python -m pip install pandas
+```
+
+Pour afficher les paramètres disponibles :
+
+```
+python src/esco/baseline_lexicale.py --help
+```
+
+Pour exécuter la V2 :
+
+```
+python src/esco/baseline_lexicale.py --esco data/processed/esco_dictionnaire_competences_fr.csv --alias data/processed/esco_alias_complementaires_fr.csv --offres data/processed/echantillon_100_offres.csv --version v2 --dossier-sortie reports/validation_v2
+```
+
+Les résultats sont enregistrés dans un dossier distinct afin de préserver les fichiers historiques.
+
+Deux fichiers sont générés :
+
+- `alignements_lexicaux_v2_100.csv` : correspondances lexicales dédupliquées ;
+- `alignements_lexicaux_v2_100_preuves.csv` : détail des occurrences et des preuves textuelles.
+
+### Résultats de référence
+
+| Indicateur | V2 sur les 100 offres |
+| --- | ---: |
+| Offres analysées | 100 |
+| Offres couvertes | 96 |
+| Taux de couverture | 96 % |
+| Correspondances lexicales | 698 |
+| Occurrences détaillées | 853 |
+| Couples offre-URI distincts | 666 |
+| Concepts ESCO distincts | 134 |
+
+### Validation du script final
+
+Le 8 décembre 2026, le script autonome a été exécuté sur l'échantillon collectif des 100 offres.
+
+Les indicateurs obtenus sont identiques à ceux des expérimentations précédentes. Les empreintes SHA-256 des deux fichiers générés ont également été comparées à celles des fichiers historiques.
+
+| Fichier | Empreinte SHA-256 |
+| --- | --- |
+| `alignements_lexicaux_v2_100.csv` | `3B63EDC73CF89F034C66ED3E3C49E3CC99E312E1DC9A5916EBA7B3AEA867DBF0` |
+| `alignements_lexicaux_v2_100_preuves.csv` | `365C07D55158B39609386AC09FEA0AD4B3C8AD4AA4495658731F7DA616F51B9C` |
+
+Les empreintes identiques confirment que les deux fichiers historiques ont été reproduits à l'octet près.
+
+Le temps de détection mesuré lors de cette validation est de 247,60 secondes, contre 209,23 secondes lors de l'expérimentation initiale. Le temps d'exécution peut varier selon les conditions de calcul.
+
+Cette validation porte sur la V2 appliquée aux 100 offres. Elle ne constitue pas une nouvelle validation de la pertinence sémantique des correspondances.

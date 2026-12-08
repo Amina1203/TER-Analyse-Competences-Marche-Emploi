@@ -1,5 +1,8 @@
 """Préparer le dictionnaire ESCO français complet, sans dépendance externe.
 
+Auteur : Ahamada Rachid RAYID.
+Contribution au TER : préparation du référentiel ESCO et méthode lexicale.
+
 Depuis la racine : python src/esco/preparer_dictionnaire_esco.py
 Entrées : sources locales ESCO v1.2.1 et table consolidée existante.
 Les altLabels officiels, séparés par des sauts de ligne dans la source,
