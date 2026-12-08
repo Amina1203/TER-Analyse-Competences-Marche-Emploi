@@ -2,11 +2,11 @@
 
 Constituer un corpus d'offres Data/IA France Travail et comparer l'extraction et le rapprochement des compétences vers le référentiel européen ESCO.
 
-## État de cette branche
+## État final du dépôt
 
-`codex/integration-finale-ter` réunit **Amina** (`amina-france-travail`), **Ania** (`feature/generatif`, incluant son nettoyage et les annotations de Reda) et **Rayid** (`feature/esco`, version finale `254adbf`). Elle n'est pas fusionnée dans `master`.
+La branche `master` contient la version finale intégrée du TER. Elle réunit les contributions d'Amina, Ania et Rayid ainsi que les annotations des quatre membres. Les méthodes, données finales, Gold Standards et résultats d'évaluation sont présents et validés.
 
-Les trois contributions finales sont présentes : code lexical V2, dictionnaire, alias, résultats des méthodes et annotations des quatre membres. Les entrées collectives restent uniques : les scripts utilisent l'échantillon partagé des 100 offres et les golds finaux sans copie manuelle. Voir [l'audit d'intégration](#validation-finale) pour les vérifications, les résultats et la portée de l'assainissement de l'historique final.
+Les scripts utilisent l'échantillon commun des 100 offres et les Gold Standards finaux sans copie manuelle. La [validation finale](#validation-finale) présente les contrôles de reproductibilité et les résultats obtenus.
 
 ## Objectif, périmètre et pipeline
 
@@ -35,16 +35,16 @@ Le gold est une référence annotée manuellement, distincte des prédictions de
 | LLM, embeddings, rapprochement et évaluation commune | Ania Aït Cherif | [Méthode sémantique et évaluation](src/generatif/README.md) |
 | Annotation | Amina, Ania, Rayid et Reda | 25 offres par membre ; sources finales ci-dessous |
 
-Les scripts intégrés indiquent leur auteur. Les adaptations du chargeur d'évaluation pour la contribution d'Amina sont identifiées séparément et ne changent pas les métriques d'Ania.
+Les scripts précisent leurs auteurs. Les méthodes sont comparées selon un protocole d'évaluation commun.
 
-## Deux notebooks France Travail à conserver
+## Les deux notebooks France Travail
 
 | Notebook | Étape | Effectif et usage |
 | --- | --- | --- |
 | [Collecte initiale](src/france_travail/collecte_france_travail.ipynb) | Avant nettoyage métier | **615 offres uniques**, issues de **664 occurrences** ; analyse de la collecte historique et de sa complétude |
 | [Analyse finale](notebooks/analyse_france_travail_final.ipynb) | Après nettoyage d'Ania | **552 offres** ; contrats, ROME, mois, géographie, valeurs manquantes, descriptions et drapeaux suspects |
 
-**Les deux sont utilisés dans le rapport.** Ils répondent à deux questions différentes et ne sont pas des versions concurrentes. Le [notebook de nettoyage d'Ania](src/france_travail/preparation_offres.ipynb) explique les transformations entre ces étapes.
+**Les deux sont utilisés dans le rapport** : le premier documente l'acquisition des données, le second leur analyse après nettoyage. Le [notebook de nettoyage d'Ania](src/france_travail/preparation_offres.ipynb) explique les transformations entre ces étapes.
 
 ## Organisation
 
@@ -58,8 +58,8 @@ data/
     gold_annotes/
       gold_Ania.xlsx       annotations finales d'Ania ET Reda (50 offres)
       gold_standard_Rayid.xlsx  annotations finales de Rayid (25 offres)
-    resultats_gold*.csv    références de scores publiées par Ania
-    erreurs_gold*.csv      références d'erreurs associées
+    resultats_gold*.csv    scores de l'évaluation finale
+    erreurs_gold*.csv      erreurs détaillées associées
 notebooks/                 analyse finale des 552 offres
 src/
   france_travail/          collecte, contrôles, nettoyage, textes, échantillonnage
@@ -70,7 +70,7 @@ slides/                    emplacement prévu pour les présentations
 requirements.txt          dépendances Python de la chaîne intégrée
 ```
 
-Les anciens comptes rendus décrivent des états datés, pas l'état actuel d'intégration. Les éventuels fichiers locaux non suivis ne font pas partie des livrables Git.
+Le dossier `reports/` contient les contributions individuelles et les comptes rendus datés du projet.
 
 ## Dépendances et installation
 
@@ -82,7 +82,7 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-Le manifeste contient les imports externes réellement utilisés : `requests`, `python-dotenv`, `pandas`, `numpy`, `openpyxl`, `matplotlib`, plus `notebook` et `ipykernel` pour ouvrir les notebooks. Les versions de l'environnement de validation sont indiquées dans la section Validation finale ; le manifeste commun ne contient pas de dépendance supplémentaire non utilisée.
+Le manifeste contient les dépendances des scripts et notebooks : `requests`, `python-dotenv`, `pandas`, `numpy`, `openpyxl`, `matplotlib`, plus `notebook` et `ipykernel` pour ouvrir les notebooks. Les versions de l'environnement utilisé sont indiquées dans la section Validation finale.
 
 Prérequis externes :
 
@@ -118,7 +118,7 @@ python src/france_travail/preparer_offres_extraction.py
 python src/france_travail/preparer_echantillon_100.py
 ```
 
-La description originale et les 25 offres historiques sont conservées. Les textes normalisés ne changent que la casse et les espaces ; la ponctuation technique reste présente. L'échantillonnage utilise la graine 42 et prévient les répétitions exactes de texte. Sur le fichier existant, le mode correction est limité aux six identifiants déjà autorisés.
+La description originale et les 25 offres historiques sont conservées. Les textes normalisés ne changent que la casse et les espaces ; la ponctuation technique reste présente. L'échantillonnage utilise la graine 42 et prévient les répétitions exactes de texte. Lors de la correction d'un échantillon existant, seuls les six remplacements documentés sont appliqués.
 
 ### 3. Méthodes et annotations
 
@@ -128,9 +128,9 @@ La baseline utilise `src/esco/baseline_lexicale.py`, version V2, le dictionnaire
 python -X utf8 src/esco/baseline_lexicale.py --esco data/processed/esco_dictionnaire_competences_fr.csv --alias data/processed/esco_alias_complementaires_fr.csv --offres data/processed/echantillon_100_offres.csv --version v2 --dossier-sortie reports/validation_v2
 ```
 
-Les sorties de référence restent dans `data/processed/`. Conserver les trois notebooks de Rayid : `exploration_esco.ipynb`, `baseline_lexicale_reunion_02_decembre_detaillee.ipynb` et `baseline_lexicale_reunion_02_decembre_evaluation.ipynb`. La méthode sémantique est décrite dans la notice d'Ania.
+Les sorties de référence sont dans `data/processed/`. La partie ESCO comprend trois notebooks : `exploration_esco.ipynb`, `baseline_lexicale_reunion_02_decembre_detaillee.ipynb` et `baseline_lexicale_reunion_02_decembre_evaluation.ipynb`. La méthode sémantique est décrite dans la notice d'Ania.
 
-Les sorties sémantiques publiées sont deux lots complémentaires : sans suffixe pour les 25 premières offres ; `_75` pour les 75 autres. **Les deux lots sont nécessaires aux scores enregistrés.** Une relance en un seul lot de 100 doit être isolée de ces sorties pour éviter leur cumul ; ne pas supprimer automatiquement les fichiers scientifiques livrés.
+Les sorties sémantiques sont réparties en deux lots complémentaires : sans suffixe pour les 25 premières offres ; `_75` pour les 75 autres. **Les deux lots sont nécessaires aux scores enregistrés.** Une relance en un seul lot de 100 nécessite de séparer les sorties recalculées des deux lots de référence, afin de ne pas cumuler les mêmes offres lors de l'évaluation.
 
 `preparer_gold_standard.py` crée le **modèle vide** d'annotation : ce n'est pas une étape à relancer pour évaluer les classeurs remplis. Il peut réécrire le modèle existant.
 
@@ -150,15 +150,15 @@ Le premier appel vérifie les entrées et la couverture du gold sans écrire de 
 | --- | ---: | ---: | --- |
 | `data/annotation/gold_standard_amina_regles_harmonisees.xlsx` | 25 | 562 | Final, relu et validé humainement par Amina ; lu à son emplacement original |
 | `data/annotation/gold_annotes/gold_Ania.xlsx` | 50 | 906 | Final, annotations d'Ania (501) et de Reda (405) |
-| `data/annotation/gold_annotes/gold_standard_Rayid.xlsx` | 25 | 517 | Final, intégré depuis `254adbf` |
+| `data/annotation/gold_annotes/gold_standard_Rayid.xlsx` | 25 | 517 | Final ; lu automatiquement |
 
-Le chargeur lit les classeurs remplis de `gold_annotes/` **et** le chemin explicite du classeur final d'Amina. Il ne modifie aucun classeur et ne crée pas de copie. Les anciens fichiers locaux d'Amina ne sont pas recherchés. `gold_standard.xlsx`, modèle vide, n'est pas chargé.
+Le chargeur lit les classeurs remplis de `gold_annotes/` **et** le chemin explicite du classeur final d'Amina, sans modifier les sources ni créer de copie. `gold_standard.xlsx` est le modèle vide d'annotation et n'est pas chargé pour l'évaluation.
 
 **Couverture finale : 100 offres et 1 985 compétences annotées**, réparties entre quatre annotateurs dans trois classeurs remplis (Ania et Reda partagent le même classeur). Les 1 423 correspondances ESCO comprennent 497 fortes, 807 moyennes et 119 faibles. Les 562 compétences sans concept distinguent 335 absences dans ESCO et 227 cas sans concept assez pertinent. Les propositions initiales de la partie Amina ont pu être préparées avec assistance IA, puis ont été relues, vérifiées et validées manuellement par Amina Boudaouine. La validation humaine conserve les rapprochements faibles comme discutables.
 
-## Résultats principaux déjà publiés par Ania
+## Résultats principaux de l'évaluation finale
 
-Ces valeurs sont conservées dans `data/annotation/resultats_gold.csv` et sa variante `_sans_faible`. Elles correspondent à l'évaluation collective de **100 offres et 1 985 compétences**. Le contrôle final de leur reproduction est décrit dans [l'audit d'intégration](#validation-finale).
+Ces valeurs sont conservées dans `data/annotation/resultats_gold.csv` et sa variante `_sans_faible`. Elles correspondent à l'évaluation collective de **100 offres et 1 985 compétences**. Les contrôles de reproductibilité sont décrits dans la section [Validation finale](#validation-finale).
 
 | Méthode | F1 extraction | F1 alignement | F1 alignement sans faible |
 | --- | ---: | ---: | ---: |
@@ -169,25 +169,25 @@ Ces valeurs sont conservées dans `data/annotation/resultats_gold.csv` et sa var
 
 Le tableau complet et l'interprétation sont dans la notice d'Ania. `erreurs_gold.csv` et `erreurs_gold_sans_faible.csv` permettent l'analyse qualitative. Les quatre offres sans détection lexicale sont conservées dans l'évaluation collective, conformément au protocole documenté.
 
-## Limites et état avant remise
+## Limites et état final du projet
 
 Le corpus dépend du stock actif, des mots-clés et de codes ROME parfois incohérents. Les champs structurés sont incomplets. Le gold repose sur un annotateur par offre ; trois offres du jeu de réglage des seuils figurent également dans l'évaluation, comme indiqué dans la notice d'Ania.
 
-Retirer contact/agence du JSON public n'anonymise pas par principe tous les textes libres. L'ancien JSON brut a en outre été retiré de tous les commits de cette branche finale par une réécriture limitée à celle-ci. Le contrôle des contenus de son historique n'a détecté ni courriel d'annonce ni champ de contact renseigné. Aucun `.env`, secret ou fichier local d'outillage ne doit être ajouté au dépôt.
+Le corpus public exclut les champs structurés `contact` et `agence`. Cette suppression ne constitue pas, à elle seule, une anonymisation exhaustive des textes libres. Le contrôle des contenus de l'historique final de `master` n'a détecté ni courriel d'annonce ni champ de contact renseigné.
 
-Les trois contributions et les annotations des quatre membres sont intégrées. L'historique final assaini peut être fusionné dans une branche `master` dont l'histoire est également saine. Ne pas refusionner ensuite les anciennes branches de travail non assainies : cela pourrait réintroduire l'ancienne histoire. Les autres branches et les anciennes copies du dépôt n'ont pas été réécrites ; l'opération ne constitue donc pas une purge globale de GitHub. Aucun merge dans `master` n'a été effectué.
+Les trois contributions et les annotations des quatre membres sont intégrées dans `master`. Cette branche constitue la version finale du projet. Son historique a été assaini afin d'exclure l'ancien JSON brut contenant des champs de contact.
 
 
 ## Validation finale
 
-Validation réalisée le **8 décembre 2026** après intégration du commit final de Rayid `254adbf`. `master` n'a pas été modifiée.
+Validation réalisée le **8 décembre 2026** après intégration des contributions finales d'Amina, Ania et Rayid dans `master`.
 
-- Installation réussie de `requirements.txt` dans un environnement virtuel neuf ; `pip check` sans conflit.
-- Contrôle `--verifier-entrees`, évaluation standard et évaluation `--sans-faible` terminés avec un code de sortie nul, sans copie manuelle de gold.
-- Les deux CSV de scores sont **identiques octet pour octet** aux références publiées par Ania. Les valeurs du rapport sont leurs arrondis à deux décimales (arrondi décimal usuel, par exemple 0,425 → 0,43).
-- Les fichiers d'erreurs contiennent exactement les mêmes enregistrements, multiplicités comprises : **8 217** avec faible et **8 088** sans faible. Seul leur ordre de génération change avec l'ordre de chargement des trois classeurs ; l'ordre historique versionné a été conservé après comparaison exhaustive, sans changement de contenu scientifique.
-- Le script final de la baseline V2 a été relancé dans un dossier temporaire distinct : les deux CSV reproduisent les empreintes SHA-256 annoncées par Rayid, à l'octet près. Temps de détection observé : 486,64 s ; ce temps dépend de la machine et ne constitue pas un écart de résultat.
-- Les deux notebooks France Travail et les trois notebooks ESCO sont conservés sans modification. Les 14 scripts Python finaux portent une attribution explicite.
+- Les dépendances de `requirements.txt` ont été installées dans un environnement virtuel neuf et vérifiées avec `pip check`.
+- Le contrôle `--verifier-entrees` et les évaluations avec et sans confiance faible ont été exécutés avec succès, en utilisant directement les Gold Standards fournis.
+- Les deux CSV de scores sont **identiques octet pour octet** aux fichiers de référence de l'évaluation collective. Les valeurs du rapport sont leurs arrondis à deux décimales (arrondi décimal usuel, par exemple 0,425 → 0,43).
+- Les fichiers d'erreurs reproduisent les mêmes enregistrements, multiplicités comprises : **8 217** avec faible et **8 088** sans faible. Leur ordre peut varier selon le chargement des classeurs, sans effet sur les scores.
+- La baseline V2 reproduit les empreintes SHA-256 des deux CSV de référence, à l'octet près. Temps de détection observé : 486,64 s ; ce temps dépend de la machine.
+- Les deux notebooks France Travail et les trois notebooks ESCO sont disponibles dans le dépôt. Les 14 scripts Python finaux portent une attribution explicite.
 
 | Contrôle | Résultat observé |
 | --- | --- |
@@ -199,14 +199,12 @@ Validation réalisée le **8 décembre 2026** après intégration du commit fina
 | Baseline lexicale V2 | 698 détections ; 666 paires offre–URI ; 134 concepts ; 96 offres couvertes |
 | Méthode sémantique | 1 518 compétences extraites ; 989 reliées ; 923 paires offre–URI ; 361 concepts ; 100 offres couvertes |
 
-Environnement de validation : Python 3.12.2, pandas 3.1.2, numpy 2.5.5, requests 2.34.2, openpyxl 3.1.5, matplotlib 3.11.2, python-dotenv 1.2.4, notebook 7.6.6 et ipykernel 7.4.0. Les imports de Rayid sont déjà couverts par le manifeste commun ; aucune dépendance supplémentaire n'a été ajoutée artificiellement.
+Environnement de validation : Python 3.12.2, pandas 3.1.2, numpy 2.5.5, requests 2.34.2, openpyxl 3.1.5, matplotlib 3.11.2, python-dotenv 1.2.4, notebook 7.6.6 et ipykernel 7.4.0. Les dépendances nécessaires sont répertoriées dans `requirements.txt`.
 
-## Assainissement de l'historique final
+## Données et confidentialité
 
-L'ancien fichier `data/raw/offres_france_travail_2026-10-31_13-43.json` a été retiré de tous les commits atteignables depuis `codex/integration-finale-ter`, sans réécrire les autres branches. Son ancien blob n'est plus atteignable dans cette histoire. L'arbre du projet était strictement identique avant et après filtrage ; seules ces précisions de documentation ont ensuite été ajoutées.
+La version finale utilise le JSON public nettoyé. L'ancien fichier `data/raw/offres_france_travail_2026-10-31_13-43.json`, contenant des champs de contact, est exclu de l'historique de `master`. Les données nécessaires aux analyses et aux évaluations sont disponibles dans le dépôt.
 
-Les contrôles ont été relancés après réécriture : entrées du gold, évaluations avec et sans confiance faible, contrôles des CSV, préparation des textes, échantillon de 100 et exécution des deux notebooks France Travail. Les six notebooks sont syntaxiquement valides et tous les livrables scientifiques sont conservés sans changement. Les notebooks qui reconstruisent des données externes nécessitent les prérequis INSEE ou ESCO décrits dans leurs notices ; la réécriture Git ne change pas leurs fichiers ni leurs dépendances.
+Les contrôles de l'historique de `master` n'ont détecté ni fichier `.env`, ni courriel d'annonce, ni champ JSON contact/agence non vide, ni motif usuel de secret. Les identités d'auteur Git sont conservées pour l'attribution. Ces contrôles ciblés ne remplacent pas une revue exhaustive de confidentialité.
 
-Le scan des contenus historiques atteignables depuis la branche finale n'a détecté ni fichier `.env`, ni forme de courriel, ni champ JSON contact/agence non vide, ni motif usuel de secret. Les noms et adresses d'auteur Git sont conservés pour l'attribution ; ils ne sont pas des champs de contact issus des offres. Un contrôle automatisé ciblé ne constitue pas une garantie absolue de l'absence de toute information sensible possible.
-
-**Portée exacte :** le filtrage porte uniquement sur la branche finale. L'ancienne branche `amina-france-travail`, notamment, conserve son ancien historique ; le fichier reste donc récupérable à partir de ces autres références. Un clone de tout le dépôt peut les récupérer. Ne pas présenter cette opération comme une suppression globale ou définitive de toutes les copies hébergées par GitHub ; une telle purge nécessiterait de traiter séparément les autres références et les copies conservées. Pour vérifier ou transmettre seulement l'histoire assainie, utiliser un téléchargement ou un clone limité à la branche finale (ou à `master` après fusion et vérification).
+**Périmètre :** cette protection concerne `master`. Certaines anciennes branches de travail conservent un historique non assaini, accessible dans un clone de tout le dépôt ; il ne s'agit donc pas d'une purge globale de GitHub. Pour récupérer uniquement la version finale assainie, utiliser un téléchargement ou un clone limité à `master`.
