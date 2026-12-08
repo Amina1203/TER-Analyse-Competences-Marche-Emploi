@@ -1,0 +1,333 @@
+﻿job_id,titre,competence_detectee,skillUri,preferredLabel,evidence,methode,champ_source,expression_detectee,libelle_original,type_libelle,origine,statut_detection,position_debut,position_fin,nb_occurrences
+215KJZW,Ingénieur de données senior / Senior Data Engineer - #SEB26 (H/F),informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,Le système informatique centralisé et homogène au niveau mondial de DACHSER est l'un des facteurs essentiels de réussite de,baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,11,23,2
+215KJZW,Ingénieur de données senior / Senior Data Engineer - #SEB26 (H/F),informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,Le système informatique centralisé et homogène au niveau mondial de DACHSER est l'un des facteurs essentiels de réussite de,baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,11,23,2
+8207151,Alternance Data Analyst Client - Paris (F/H),informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"Rattaché au pôle informatique et data analyse, vos missions seront de :Collecter les données clients,Contacter les clients par té",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,17,29,1
+8207151,Alternance Data Analyst Client - Paris (F/H),informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"Rattaché au pôle informatique et data analyse, vos missions seront de :Collecter les données clients,Contacter les clients par té",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,17,29,1
+8419026,Spécialiste en Conception et Déploiement de Solutions IA (H/F) - Alternance,Déploiement de Solutions,http://data.europa.eu/esco/skill/1d86f05e-e9cc-40ce-99d8-2b21cc71b16b,déploiement de solutions,Spécialiste en Conception et Déploiement de Solutions IA (H/F) - Alternance,baseline_lexicale_v2,titre,deploiement de solutions,déploiement de solutions,preferredLabel,ESCO,candidat_lexical,29,53,1
+8207151,Alternance Data Analyst Client - Paris (F/H),Paris,http://data.europa.eu/esco/skill/2cc75284-f385-42d6-9b70-8262bc6c603a,paris,Alternance Data Analyst Client - Paris (F/H),baseline_lexicale_v2,titre,paris,paris,preferredLabel,ESCO,candidat_lexical,33,38,1
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),DevOps,http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4,DevOps,Alternance Développement Cloud / IA / DevOps (H/F),baseline_lexicale_v2,titre,devops,DevOps,preferredLabel,ESCO,candidat_lexical,38,44,1
+8419026,Spécialiste en Conception et Déploiement de Solutions IA (H/F) - Alternance,Déploiement de Solutions,http://data.europa.eu/esco/skill/1d86f05e-e9cc-40ce-99d8-2b21cc71b16b,déploiement de solutions,"Le poste de Spécialiste en Conception et Déploiement de Solutions IA (H/F) - Alternance
+Bienvenue chez REDSUPQui sommes-nous ?
+REDSUP est une école de formation en c",baseline_lexicale_v2,description,deploiement de solutions,déploiement de solutions,preferredLabel,ESCO,candidat_lexical,41,65,2
+8373073,Data Governance Manager en Secteur Bancaire (H/F),SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"Description du poste :
+
+Data Management Officer (DMO) SQL // H/F
+
+Votre rôle
+
+Vous rejoignez le Crédit Agricole d'Île-de-France dans un contexte clé : la cré",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,54,57,4
+8207151,Alternance Data Analyst Client - Paris (F/H),Collecter les données,http://data.europa.eu/esco/skill/79e29b8b-47d1-470d-b7b1-32506bfe7d9a,collecter les données,"Rattaché au pôle informatique et data analyse, vos missions seront de :Collecter les données clients,Contacter les clients par téléphone, e-mail et ponctuellement lors de visites pour compléte",baseline_lexicale_v2,description,collecter les donnees,collecter les données,preferredLabel,ESCO,candidat_lexical,71,92,1
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),électrique,http://data.europa.eu/esco/skill/c8ac1986-38fa-43b2-89dc-50a4beeb420e,électricité,"iété du groupe Schneider Electric, et venez contribuer au développement d'une solution d'ingénierie électrique pour le monde de demain.
+
+Etap est un acteur de référence du marché Français avec sa suite Caneco q",baseline_lexicale_v2,description,electrique,électrique,alternativeLabel,ESCO,candidat_lexical,123,133,1
+8419026,Spécialiste en Conception et Déploiement de Solutions IA (H/F) - Alternance,cybersécurité,http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44,cybersécurité,"s IA (H/F) - Alternance
+Bienvenue chez REDSUPQui sommes-nous ?
+REDSUP est une école de formation en cybersécurité et réseaux informatiques, située à Clichy (92). Créée par Redopus, une entreprise française reconnu",baseline_lexicale_v2,description,cybersecurite,cybersécurité,preferredLabel,ESCO,candidat_lexical,164,177,1
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),Français,http://data.europa.eu/esco/skill/e747e77e-0ea1-4001-8b07-1d11946b5f1b,Français,"olution d'ingénierie électrique pour le monde de demain.
+
+Etap est un acteur de référence du marché Français avec sa suite Caneco qui offre une forte valeur métier centrée sur le calcul des installations élec",baseline_lexicale_v2,description,francais,Français,preferredLabel,ESCO,candidat_lexical,202,210,1
+8368869,Project Manager DATA / IA  F/H h/f,chimie,http://data.europa.eu/esco/skill/cde9911c-f92e-4de1-811f-336e177ac4ce,chimie,"Au sein de nos équipes, vous intervenez auprès d'acteurs majeurs des secteurs pharmaceutique, de la chimie et de l'industrie. De l'expression du besoin jusqu'au déploiement des solutions, nous accompagnons ",baseline_lexicale_v2,description,chimie,chimie,preferredLabel,ESCO,candidat_lexical,262,268,1
+7871613,Data Engineer H/F,SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"opper ou piloter le développement d'outils de contrôle qualité des données
+- Concevoir des requêtes SQL, traitements Python et R
+- Produire des tableaux de bord et outils de suivi
+- Animer les démarches ",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,305,308,2
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),électriques,http://data.europa.eu/esco/skill/c8ac1986-38fa-43b2-89dc-50a4beeb420e,électricité,"çais avec sa suite Caneco qui offre une forte valeur métier centrée sur le calcul des installations électriques pour les bâtiments.
+
+Au coeur des problématiques du monde électrotechnique, vous participerez au dé",baseline_lexicale_v2,description,electriques,électriques,alternativeLabel,ESCO,candidat_lexical,306,317,1
+7165131,Alternance Data Analyst H/F - Plestan (F/H),structurer les données,http://data.europa.eu/esco/skill/cc9b4fbb-65f1-4c92-9229-1392d03b6e20,structurer l’information,"isé Savoye.Pipelines de données : Tu prends le relais sur Dataiku DSS pour nettoyer, transformer et structurer les données collectées (ETL).Business Intelligence & Reporting New GenOutil de reporting global : Tu participes",baseline_lexicale_v2,description,structurer les donnees,structurer les données,alternativeLabel,ESCO,candidat_lexical,315,337,1
+215NGRL,Data Analyst confirmé (H/F),modèles de données,http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5,modèles de données,"
+- Participation aux routines, animation d'ateliers,
+- Développement et maintenance de pipelines et modèles de données,
+- Tests et déploiements CI/CD,
+- Documentation technique et fonctionnelle,
+- Contribution au Run e",baseline_lexicale_v2,description,modeles de donnees,modèles de données,preferredLabel,ESCO,candidat_lexical,320,338,1
+7871613,Data Engineer H/F,Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"le développement d'outils de contrôle qualité des données
+- Concevoir des requêtes SQL, traitements Python et R
+- Produire des tableaux de bord et outils de suivi
+- Animer les démarches d'amélioration conti",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,322,328,2
+7871613,Data Engineer H/F,R,http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b,R,"pement d'outils de contrôle qualité des données
+- Concevoir des requêtes SQL, traitements Python et R
+- Produire des tableaux de bord et outils de suivi
+- Animer les démarches d'amélioration continue d",baseline_lexicale_v2,description,R,R,preferredLabel,ESCO,soutenu_par_regles,332,333,2
+8196549,Concepteur Développeur IA F/H/X,développement logiciel,http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde,environnement de développement intégré," à la conception, au développement, aux tests et à l'amélioration de nos solutions.
+À la croisée du développement logiciel, de l'IA générative et de l'architecture, vous aurez un rôle clé : transformer les possibilités off",baseline_lexicale_v2,description,developpement logiciel,développement logiciel,alternativeLabel,ESCO,candidat_lexical,339,361,1
+7165131,Alternance Data Analyst H/F - Plestan (F/H),ETL,http://data.europa.eu/esco/skill/9d0d89be-bffa-4393-b6f6-8d05bea49051,outils d’extraction de transformation et de chargement,"u prends le relais sur Dataiku DSS pour nettoyer, transformer et structurer les données collectées (ETL).Business Intelligence & Reporting New GenOutil de reporting global : Tu participes au déploiement ",baseline_lexicale_v2,description,etl,ETL,alternativeLabel,ESCO,candidat_lexical,350,353,1
+215NGRL,Data Analyst confirmé (H/F),CI,http://data.europa.eu/esco/skill/2b9f4584-da2e-44e2-a2fb-4dd4fc64c1a2,circuits intégrés,"teliers,
+- Développement et maintenance de pipelines et modèles de données,
+- Tests et déploiements CI/CD,
+- Documentation technique et fonctionnelle,
+- Contribution au Run et à l'amélioration continue.",baseline_lexicale_v2,description,CI,CI,alternativeLabel,ESCO,a_valider,364,366,2
+8231258,REGULATORY REPORTING IT ANALYST WKFS (H/F),Informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,rting IT Analyst ». Ces personnes seront affectées à l'équipe « Pilotage & Support » du département Informatique et intègreront : L'équipe projet de migration de l'application RegPro (WKFS) vers RRH (Regnology) L,baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,368,380,1
+8231258,REGULATORY REPORTING IT ANALYST WKFS (H/F),Informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,rting IT Analyst ». Ces personnes seront affectées à l'équipe « Pilotage & Support » du département Informatique et intègreront : L'équipe projet de migration de l'application RegPro (WKFS) vers RRH (Regnology) L,baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,368,380,1
+8419026,Spécialiste en Conception et Déploiement de Solutions IA (H/F) - Alternance,sécurité numérique,http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44,cybersécurité,"pertise technologique, REDSUP se consacre à former des talents capables de répondre aux défis de la sécurité numérique et des infrastructures réseau.
+Notre mission et nos valeurs
+Garantir l'excellence : Offrir des form",baseline_lexicale_v2,description,securite numerique,sécurité numérique,alternativeLabel,ESCO,candidat_lexical,390,408,1
+215KJZW,Ingénieur de données senior / Senior Data Engineer - #SEB26 (H/F),gestion de projets,http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388,gestion de projets,"e les besoins des clients pour y répondre le plus efficacement possible et les accompagnent dans la gestion de projets d'envergure.
+
+ Au cœur de notre IT Hub de Chanverrie, vous évoluerez au sein d'une équipe IT en ple",baseline_lexicale_v2,description,gestion de projets,gestion de projets,preferredLabel,ESCO,candidat_lexical,413,431,1
+8231258,REGULATORY REPORTING IT ANALYST WKFS (H/F),migration,http://data.europa.eu/esco/skill/b483124c-180c-4d3a-8b7c-72e4e7a5b49b,migration,s à l'équipe « Pilotage & Support » du département Informatique et intègreront : L'équipe projet de migration de l'application RegPro (WKFS) vers RRH (Regnology) L'équipe de maintenance et de support sur les a,baseline_lexicale_v2,description,migration,migration,preferredLabel,ESCO,candidat_lexical,417,426,1
+7871613,Data Engineer H/F,bases de données,http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576,base de données,"imer les démarches d'amélioration continue de la qualité des données
+- Participer à l'évolution des bases de données et des projets SI
+- Piloter des prestataires externes de développement
+- Contribuer aux publication",baseline_lexicale_v2,description,bases de donnees,bases de données,alternativeLabel,ESCO,candidat_lexical,489,505,1
+8319658,Data manager (H/F),ETL,http://data.europa.eu/esco/skill/9d0d89be-bffa-4393-b6f6-8d05bea49051,outils d’extraction de transformation et de chargement,"la donnée, de son extraction à son exposition.
+
+
+Vos Missions Conception et Développement des flux (ETL & ESB) : Concevoir et développer des jobs d'intégration de données complexes avec Talend.
+
+
+Mettre ",baseline_lexicale_v2,description,etl,ETL,alternativeLabel,ESCO,candidat_lexical,506,509,2
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),énergies renouvelables,http://data.europa.eu/esco/skill/1e38f5be-bb7d-42c5-8301-c16cf400f8ee,énergies renouvelables,"veloppement et au déploiement d'outils « cloud » et « IA » en lien avec les thématiques actuelles : énergies renouvelables, décarbonation et efficacité énergétique.
+
+Nous recherchons un(e) alternant(e) qui intégrera une éq",baseline_lexicale_v2,description,energies renouvelables,énergies renouvelables,preferredLabel,ESCO,candidat_lexical,517,539,1
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),efficacité énergétique,http://data.europa.eu/esco/skill/83fc0b2b-6cd2-46af-b1ff-d3fc83604c26,efficacité énergétique,"cloud » et « IA » en lien avec les thématiques actuelles : énergies renouvelables, décarbonation et efficacité énergétique.
+
+Nous recherchons un(e) alternant(e) qui intégrera une équipe agile de notre organisation R&D. Sel",baseline_lexicale_v2,description,efficacite energetique,efficacité énergétique,preferredLabel,ESCO,candidat_lexical,558,580,1
+215KJZW,Ingénieur de données senior / Senior Data Engineer - #SEB26 (H/F),logistique,http://data.europa.eu/esco/skill/e843973c-23dd-416a-8a9c-9e89512542fb,logistique,"équipe IT en pleine expansion, impliquée dans des projets internationaux au service de l'innovation logistique chez DACHSER. 
+
+Au sein de l'équipe IT Data Management, vous participez au développement et à l'évo",baseline_lexicale_v2,description,logistique,logistique,preferredLabel,ESCO,candidat_lexical,615,625,1
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),R&D,http://data.europa.eu/esco/skill/ec6df9cb-be92-4027-80fa-83b70aabce58,recherche et développement industriels,"rgétique.
+
+Nous recherchons un(e) alternant(e) qui intégrera une équipe agile de notre organisation R&D. Selon les besoins et les missions, vous pourrez intervenir successivement dans plusieurs équipes a",baseline_lexicale_v2,description,r&d,R&D,alternativeLabel,ESCO,candidat_lexical,672,675,1
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),R,http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b,R,"rgétique.
+
+Nous recherchons un(e) alternant(e) qui intégrera une équipe agile de notre organisation R&D. Selon les besoins et les missions, vous pourrez intervenir successivement dans plusieurs équipes",baseline_lexicale_v2,description,R,R,preferredLabel,ESCO,a_valider,672,673,1
+7734810,Data Analyst H/F,optimiser les processus,http://data.europa.eu/esco/skill/10026df1-670d-4c75-b3d5-ee0037f9d59b,Optimiser les processus,"la prise de décision ; Définir et suivre les indicateurs clés de performance (KPI) ; Automatiser et optimiser les processus de traitement et de reporting ; Collaborer avec les équipes métiers, marketing, commerciales et inf",baseline_lexicale_v2,description,optimiser les processus,Optimiser les processus,preferredLabel,ESCO,candidat_lexical,673,696,1
+215NGRL,Data Analyst confirmé (H/F),Git,http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f,outils de gestion de configuration logicielle,": Snowflake, DBT, Airflow, Azure Data Factory (ADF), Azure Data Lake / Blob Storage, Data Modeling, Git, CI/CD,
+- Compléments appréciés : Data Governance, OpenMetadata, Astronomer et compréhension des en",baseline_lexicale_v2,description,git,GIT,alternativeLabel,ESCO,candidat_lexical,676,679,1
+7871613,Data Engineer H/F,politique,http://data.europa.eu/esco/skill/3cbe8b8d-69ba-4faa-9a7c-4cb95769df88,politique,"er aux publications institutionnelles, réglementaires et sectorielles
+
+
+
+L'entreprise développe une politique active en matière d'inclusion et veille à offrir à chaque collaborateur un environnement de travail",baseline_lexicale_v2,description,politique,politique,preferredLabel,ESCO,candidat_lexical,687,696,1
+8319658,Data manager (H/F),Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),e Camel déployées sur Karaf. Développer des scripts de traitement de données et d'automatisation en Python Orchestration et Stockage : Orchestrer et planifier les pipelines de données via Apache Airflow. Gé,baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,769,775,2
+7833442,Directeur de Projets - Data centers (H/F),anglais,http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0,anglais,"ojets d'envergure, coordonnez les études TCE et encadrez l'équipe projet. Des échanges réguliers en anglais sont à prévoir.
+Vos missions :
+
+- Pilotage stratégique : définir et ajuster la stratégie du projet,",baseline_lexicale_v2,description,anglais,anglais,preferredLabel,ESCO,candidat_lexical,771,778,2
+8319658,Data manager (H/F),planifier,http://data.europa.eu/esco/skill/e49f4158-9d4c-425d-bf32-dfe89b19840a,planifier,ts de traitement de données et d'automatisation en Python Orchestration et Stockage : Orchestrer et planifier les pipelines de données via Apache Airflow. Gérer l'indexation des données et optimiser les recher,baseline_lexicale_v2,description,planifier,planifier,preferredLabel,ESCO,candidat_lexical,818,827,1
+8410370,Data engineer (H/F),Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"ance de pipelines de données (ingestion, transformation, mise à disposition) Solides compétences en Python pour le traitement et l'automatisation des flux data Bonne maîtrise des concepts de modélisation de",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,870,876,1
+8368869,Project Manager DATA / IA  F/H h/f,gestion financière,http://data.europa.eu/esco/skill/52e53619-fa77-4f72-b237-5e4aae784dc2,gestion financière,"tage de plusieurs projets Build, de la signature du contrat jusqu'à la fin des travaux, incluant la gestion financière et organisationnelle, le respect des délais et de la qualité, ainsi que le pilotage des ressources.",baseline_lexicale_v2,description,gestion financiere,gestion financière,preferredLabel,ESCO,candidat_lexical,950,968,1
+7871613,Data Engineer H/F,Git,http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f,outils de gestion de configuration logicielle,"Maîtrise de SQL, Python et R
+- Bonne connaissance de RShiny
+- Utilisation des outils de versionning Git
+- Expérience en Data Visualisation
+- Connaissances des architectures de données, Data Lake ou plate",baseline_lexicale_v2,description,git,GIT,alternativeLabel,ESCO,candidat_lexical,993,996,1
+8319658,Data manager (H/F),SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,les recherches dans Elasticsearch. Assurer la modélisation et le requêtage performant sur nos bases SQL Monitoring et Maintenance (Run): Assurer le maintien en condition opérationnelle (MCO) des flux. Co,baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,1017,1020,2
+215NGRL,Data Analyst confirmé (H/F),Politique,http://data.europa.eu/esco/skill/3cbe8b8d-69ba-4faa-9a7c-4cb95769df88,politique,"ence rapide,
+- Mobilité géographique possible,
+- Evènements afterwork / teambuilding /caritatifs,
+- Politique de cooptation,
+- Offres CSE,
+- Process d'intégration,
+ -Formation continue.",baseline_lexicale_v2,description,politique,politique,preferredLabel,ESCO,candidat_lexical,1096,1105,1
+7734810,Data Analyst H/F,statistiques,http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833,statistiques,"s données complexes en informations simples et exploitables. Vous disposez d'une formation en Data, statistiques, informatique, mathématiques, économie, marketing ou domaine similaire. Vous maîtrisez idéalement :",baseline_lexicale_v2,description,statistiques,statistiques,preferredLabel,ESCO,candidat_lexical,1134,1146,1
+7734810,Data Analyst H/F,informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"lexes en informations simples et exploitables. Vous disposez d'une formation en Data, statistiques, informatique, mathématiques, économie, marketing ou domaine similaire. Vous maîtrisez idéalement : Excel et les ",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,1148,1160,1
+7734810,Data Analyst H/F,informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"lexes en informations simples et exploitables. Vous disposez d'une formation en Data, statistiques, informatique, mathématiques, économie, marketing ou domaine similaire. Vous maîtrisez idéalement : Excel et les ",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,1148,1160,1
+7871613,Data Engineer H/F,Anglais,http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0,anglais,"ectures de données, Data Lake ou plateformes data
+- Maîtrise des outils de reporting et d'analyse
+- Anglais écrit professionnel
+
+Contrat :
+CDI
+Salaire :
+43000 à 53000 EUR",baseline_lexicale_v2,description,anglais,anglais,preferredLabel,ESCO,candidat_lexical,1158,1165,1
+7734810,Data Analyst H/F,mathématiques,http://data.europa.eu/esco/skill/4339176e-3acd-4f7f-a5d9-445bee3d23f2,mathématiques,"mations simples et exploitables. Vous disposez d'une formation en Data, statistiques, informatique, mathématiques, économie, marketing ou domaine similaire. Vous maîtrisez idéalement : Excel et les outils de trait",baseline_lexicale_v2,description,mathematiques,mathématiques,preferredLabel,ESCO,candidat_lexical,1162,1175,1
+7734810,Data Analyst H/F,économie,http://data.europa.eu/esco/skill/88af9294-b697-4687-ae19-aefbb6234dfa,économie," et exploitables. Vous disposez d'une formation en Data, statistiques, informatique, mathématiques, économie, marketing ou domaine similaire. Vous maîtrisez idéalement : Excel et les outils de traitement de d",baseline_lexicale_v2,description,economie,économie,preferredLabel,ESCO,candidat_lexical,1177,1185,1
+8419026,Spécialiste en Conception et Déploiement de Solutions IA (H/F) - Alternance,informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"ternance.
+Vous avez un intérêt marqué pour l'Intelligence Artificielle, la Data et le développement informatique.
+Des connaissances en Python, SQL ou dans un framework d'IA (TensorFlow, PyTorch, Scikit-learn...) ",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,1195,1207,1
+8419026,Spécialiste en Conception et Déploiement de Solutions IA (H/F) - Alternance,informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"ternance.
+Vous avez un intérêt marqué pour l'Intelligence Artificielle, la Data et le développement informatique.
+Des connaissances en Python, SQL ou dans un framework d'IA (TensorFlow, PyTorch, Scikit-learn...) ",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,1195,1207,1
+8410370,Data engineer (H/F),Anglais,http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0,anglais, complexes Compréhension des enjeux métier et capacité à collaborer avec des profils non techniques Anglais professionnel requis pour évoluer dans un contexte international      Votre profil        Diplôme B,baseline_lexicale_v2,description,anglais,anglais,preferredLabel,ESCO,candidat_lexical,1206,1213,1
+8419026,Spécialiste en Conception et Déploiement de Solutions IA (H/F) - Alternance,Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"ué pour l'Intelligence Artificielle, la Data et le développement informatique.
+Des connaissances en Python, SQL ou dans un framework d'IA (TensorFlow, PyTorch, Scikit-learn...) sont appréciées.
+Vous êtes cu",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,1230,1236,1
+8419026,Spécialiste en Conception et Déploiement de Solutions IA (H/F) - Alternance,SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"l'Intelligence Artificielle, la Data et le développement informatique.
+Des connaissances en Python, SQL ou dans un framework d'IA (TensorFlow, PyTorch, Scikit-learn...) sont appréciées.
+Vous êtes curieux",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,1238,1241,1
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),DevOps,http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4,DevOps,"'intelligence artificielle au service du métier ;
+
+ la mise en place et l'amélioration de pipelines DevOps (CI/CD, automatisation des tests, industrialisation des déploiements).
+
+Vous serez accompagné(e) to",baseline_lexicale_v2,description,devops,DevOps,preferredLabel,ESCO,candidat_lexical,1260,1266,1
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),CI,http://data.europa.eu/esco/skill/2b9f4584-da2e-44e2-a2fb-4dd4fc64c1a2,circuits intégrés,"gence artificielle au service du métier ;
+
+ la mise en place et l'amélioration de pipelines DevOps (CI/CD, automatisation des tests, industrialisation des déploiements).
+
+Vous serez accompagné(e) tout a",baseline_lexicale_v2,description,CI,CI,alternativeLabel,ESCO,a_valider,1268,1270,1
+8231258,REGULATORY REPORTING IT ANALYST WKFS (H/F),Analyse de données,http://data.europa.eu/esco/skill/97bd1c21-66b2-4b7e-ad0f-e3cda590e378,analyse de données,"n des développeurs Tests, scenarii de tests Alimentation des rapports en amont de leur construction Analyse de données systèmes tiers, recherche de données Lecture / Compréhension de dossiers d'architecture IT Collabor",baseline_lexicale_v2,description,analyse de donnees,analyse de données,preferredLabel,ESCO,candidat_lexical,1274,1292,1
+8319658,Data manager (H/F),informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"nostiquer et corriger les incidents de production.
+
+Description du profil :
+
+De formation ingénieur informatique, vous justifiez d'une expérience de 5 années minimum en tant que data ingénieur. Vous disposez des ",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,1282,1294,1
+8319658,Data manager (H/F),informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"nostiquer et corriger les incidents de production.
+
+Description du profil :
+
+De formation ingénieur informatique, vous justifiez d'une expérience de 5 années minimum en tant que data ingénieur. Vous disposez des ",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,1282,1294,1
+7734810,Data Analyst H/F,SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"ng ou domaine similaire. Vous maîtrisez idéalement : Excel et les outils de traitement de données ; SQL ; Un outil de visualisation tel que Power BI, Tableau ou Looker Studio ; La manipulation et l'analy",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,1294,1297,1
+7833442,Directeur de Projets - Data centers (H/F),planifier,http://data.europa.eu/esco/skill/e49f4158-9d4c-425d-bf32-dfe89b19840a,planifier,"ants, risques), suivre budgets, marges et engagements fournisseurs.
+ - Management et coordination : planifier la production des études, mobiliser les spécialistes internes, assurer un reporting clair.
+ - Dével",baseline_lexicale_v2,description,planifier,planifier,preferredLabel,ESCO,candidat_lexical,1317,1326,1
+8410370,Data engineer (H/F),informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"ionnel requis pour évoluer dans un contexte international      Votre profil        Diplôme Bac+5 en informatique, data engineering ou équivalent Expérience confirmée en environnement cloud et data Autonomie, rigu",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,1321,1333,1
+8410370,Data engineer (H/F),informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"ionnel requis pour évoluer dans un contexte international      Votre profil        Diplôme Bac+5 en informatique, data engineering ou équivalent Expérience confirmée en environnement cloud et data Autonomie, rigu",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,1321,1333,1
+8373073,Data Governance Manager en Secteur Bancaire (H/F),logique,http://data.europa.eu/esco/skill/294cf13e-4fdf-4cb8-bb6b-31b9da7f4819,logique,"ace des règles de contrôle. Vous pilotez des indicateurs de qualité et inscrivez la donnée dans une logique d'amélioration continue.
+
+Structuration & modélisation
+À partir de données brutes, vous êtes capabl",baseline_lexicale_v2,description,logique,logique,preferredLabel,ESCO,candidat_lexical,1365,1372,3
+8196549,Concepteur Développeur IA F/H/X,bases de données,http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576,base de données,"t l'environnement des agents
+Connecter les agents aux ressources nécessaires : API, dépôts de code, bases de données, documentation et connaissances métier
+Intégrer les standards de développement, frameworks et conve",baseline_lexicale_v2,description,bases de donnees,bases de données,alternativeLabel,ESCO,candidat_lexical,1369,1385,1
+7734810,Data Analyst H/F,analyse de données,http://data.europa.eu/esco/skill/97bd1c21-66b2-4b7e-ad0f-e3cda590e378,analyse de données,"; SQL ; Un outil de visualisation tel que Power BI, Tableau ou Looker Studio ; La manipulation et l'analyse de données. La connaissance de Python ou R constitue un plus. Vous possédez également de bonnes capacités de c",baseline_lexicale_v2,description,analyse de donnees,analyse de données,preferredLabel,ESCO,candidat_lexical,1392,1410,1
+7734810,Data Analyst H/F,Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"ue Power BI, Tableau ou Looker Studio ; La manipulation et l'analyse de données. La connaissance de Python ou R constitue un plus. Vous possédez également de bonnes capacités de communication et savez prése",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,1431,1437,1
+7734810,Data Analyst H/F,R,http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b,R,"I, Tableau ou Looker Studio ; La manipulation et l'analyse de données. La connaissance de Python ou R constitue un plus. Vous possédez également de bonnes capacités de communication et savez présenter ",baseline_lexicale_v2,description,R,R,preferredLabel,ESCO,soutenu_par_regles,1441,1442,1
+8231258,REGULATORY REPORTING IT ANALYST WKFS (H/F),Communication,http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7,communication,réhension de dossiers d'architecture IT Collaboration avec les équipes techniques et fonctionnelles Communication avec les fournisseurs Votre profil : Bonnes connaissances des interfaces de l'outil de reporting Re,baseline_lexicale_v2,description,communication,communication,preferredLabel,ESCO,candidat_lexical,1444,1457,2
+8410370,Data engineer (H/F),travailler en équipe,http://data.europa.eu/esco/skill/60c78287-22eb-4103-9c8c-28deaa460da0,travailler en équipe," ou équivalent Expérience confirmée en environnement cloud et data Autonomie, rigueur et capacité à travailler en équipe Curiosité technique et sens de l'innovation            3 raisons de nous rejoindre   Qualité de vie",baseline_lexicale_v2,description,travailler en equipe,travailler en équipe,preferredLabel,ESCO,candidat_lexical,1451,1471,1
+7734810,Data Analyst H/F,communication,http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7,communication,s. La connaissance de Python ou R constitue un plus. Vous possédez également de bonnes capacités de communication et savez présenter vos analyses de manière claire auprès d'interlocuteurs techniques et non techniq,baseline_lexicale_v2,description,communication,communication,preferredLabel,ESCO,candidat_lexical,1509,1522,1
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique," l'équipe technique et des experts métiers.
+
+ Profil / Formation :
+
+ École d'ingénieur ou master en informatique ou électrotechnique.
+
+ Recherche d'une alternance d'un ou deux ans.
+
+ Compétences requises :
+
+ Une ",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,1531,1543,2
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique," l'équipe technique et des experts métiers.
+
+ Profil / Formation :
+
+ École d'ingénieur ou master en informatique ou électrotechnique.
+
+ Recherche d'une alternance d'un ou deux ans.
+
+ Compétences requises :
+
+ Une ",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,1531,1543,2
+8231258,REGULATORY REPORTING IT ANALYST WKFS (H/F),SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,des interfaces de l'outil de reporting RegPro (WKFS) ou RRH (Regnology) Bonne maîtrise des requêtes SQL obligatoire La connaissance de T est un avantage important Expérience de minimum 3 ans dans un post,baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,1616,1619,1
+8319658,Data manager (H/F),anglais,http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0,anglais,"ces (ESB, API). La connaissance de l'écosystème Java/OSGi (Karaf) est un atout majeur.
+
+
+Bon niveau anglais requis.",baseline_lexicale_v2,description,anglais,anglais,preferredLabel,ESCO,candidat_lexical,1687,1694,1
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"able appétence pour le développement informatique et l'envie de monter en compétence.
+
+ Pratique de Python ou d'un autre langage de développement.
+
+ Un bon niveau d'anglais est nécessaire (écrit et parlé - ",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,1748,1754,1
+215KJZW,Ingénieur de données senior / Senior Data Engineer - #SEB26 (H/F),SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"ion et de l'exploitation des données.
+
+ Les connaissances supplémentaires demandées:
+
+- Maîtrise de SQL et solide expérience en développement Python appliqué aux données.
+- Bonne connaissance des environ",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,1762,1765,1
+215KJZW,Ingénieur de données senior / Senior Data Engineer - #SEB26 (H/F),Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"s connaissances supplémentaires demandées:
+
+- Maîtrise de SQL et solide expérience en développement Python appliqué aux données.
+- Bonne connaissance des environnements Cloud Azure ainsi que des plateformes",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,1804,1810,1
+7833442,Directeur de Projets - Data centers (H/F),électricité,http://data.europa.eu/esco/skill/c8ac1986-38fa-43b2-89dc-50a4beeb420e,électricité,"d'expérience en direction de projets Data Center, complétée par une expérience en ingénierie CVC ou électricité en bureau d'études techniques.
+
+- Bonne maîtrise de l'environnement Data Center, y compris des méth",baseline_lexicale_v2,description,electricite,électricité,preferredLabel,ESCO,candidat_lexical,1811,1822,1
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),anglais,http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0,anglais,"onter en compétence.
+
+ Pratique de Python ou d'un autre langage de développement.
+
+ Un bon niveau d'anglais est nécessaire (écrit et parlé - B1+ ou supérieur).
+
+ Une première expérience en développement logi",baseline_lexicale_v2,description,anglais,anglais,preferredLabel,ESCO,candidat_lexical,1813,1820,1
+214XXXM,Alternance Développement Cloud / IA / DevOps (H/F),développement logiciel,http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde,environnement de développement intégré,"n niveau d'anglais est nécessaire (écrit et parlé - B1+ ou supérieur).
+
+ Une première expérience en développement logiciel est un plus.
+
+ Qualités requises :
+
+ Autonomie, adaptabilité, aisance relationnelle, capacité à app",baseline_lexicale_v2,description,developpement logiciel,développement logiciel,alternativeLabel,ESCO,candidat_lexical,1902,1924,1
+215KJZW,Ingénieur de données senior / Senior Data Engineer - #SEB26 (H/F),bases de données,http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576,base de données,"si que des plateformes de données telles que Teradata, Cloudera ou Databricks.
+- Bonne maîtrise des bases de données modernes.
+- Expérience des outils de gestion et d'automatisation tels que Jira, Git et Terraform.
+-",baseline_lexicale_v2,description,bases de donnees,bases de données,alternativeLabel,ESCO,candidat_lexical,1988,2004,1
+8231258,REGULATORY REPORTING IT ANALYST WKFS (H/F),français,http://data.europa.eu/esco/skill/e747e77e-0ea1-4001-8b07-1d11946b5f1b,Français,"t analytique, esprit d'équipe et force de proposition Maîtrise des langues : excellente maîtrise du français et maîtrise de l'anglais Envoyez votre candidature comprenant une lettre de motivation et un C.V. d",baseline_lexicale_v2,description,francais,Français,preferredLabel,ESCO,candidat_lexical,2045,2053,1
+8231258,REGULATORY REPORTING IT ANALYST WKFS (H/F),anglais,http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0,anglais,ipe et force de proposition Maîtrise des langues : excellente maîtrise du français et maîtrise de l'anglais Envoyez votre candidature comprenant une lettre de motivation et un C.V. détaillé à  ou contactez-n,baseline_lexicale_v2,description,anglais,anglais,preferredLabel,ESCO,candidat_lexical,2071,2078,1
+215KJZW,Ingénieur de données senior / Senior Data Engineer - #SEB26 (H/F),Git,http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f,outils de gestion de configuration logicielle,"es bases de données modernes.
+- Expérience des outils de gestion et d'automatisation tels que Jira, Git et Terraform.
+- Excellentes capacités d'analyse et de résolution de problèmes.
+- Curiosité techniqu",baseline_lexicale_v2,description,git,GIT,alternativeLabel,ESCO,candidat_lexical,2085,2088,1
+8368869,Project Manager DATA / IA  F/H h/f,développement personnel,http://data.europa.eu/esco/skill/519e801b-3cc4-44d4-bcf1-32fdb9a77e51,développement personnel,"énéficiez notamment des avantages suivants :
+
+- Offre complète de formations : techniques, métiers, développement personnel
+
+- Qualité de vie au travail : 27 jours de congés payés, RTT, congés ancienneté et enfant malade, a",baseline_lexicale_v2,description,developpement personnel,développement personnel,preferredLabel,ESCO,candidat_lexical,2229,2252,1
+215KJZW,Ingénieur de données senior / Senior Data Engineer - #SEB26 (H/F),anglais,http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0,anglais,"culturel.
+
+Notre organisation IT évoluant dans un contexte international, vous avez un bon niveau d'anglais (minimum B2) ainsi que de bonnes capacités de communication à l'écrit et à l'oral.
+
+ Plus qu'un dip",baseline_lexicale_v2,description,anglais,anglais,preferredLabel,ESCO,candidat_lexical,2548,2555,1
+8368869,Project Manager DATA / IA  F/H h/f,informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"
+Qualités requises pour réussir dans ce rôle
+
+De formation supérieure (Bac+5) en école d'ingénieur, informatique, data science, intelligence artificielle, mathématiques appliquées ou équivalent, vous justifiez d'",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,2593,2605,1
+8368869,Project Manager DATA / IA  F/H h/f,informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"
+Qualités requises pour réussir dans ce rôle
+
+De formation supérieure (Bac+5) en école d'ingénieur, informatique, data science, intelligence artificielle, mathématiques appliquées ou équivalent, vous justifiez d'",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,2593,2605,1
+215KJZW,Ingénieur de données senior / Senior Data Engineer - #SEB26 (H/F),communication,http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7,communication,"exte international, vous avez un bon niveau d'anglais (minimum B2) ainsi que de bonnes capacités de communication à l'écrit et à l'oral.
+
+ Plus qu'un diplôme, nous recherchons une personnalité, une réelle motivati",baseline_lexicale_v2,description,communication,communication,preferredLabel,ESCO,candidat_lexical,2602,2615,1
+8373073,Data Governance Manager en Secteur Bancaire (H/F),informatique,http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5,technologie informatique,"s données
+
+Description du profil :
+
+Votre profil
+
+Vous disposez d'une formation supérieure en data, informatique ou équivalent, et d'une expérience significative dans des environnements data structurants.
+
+Vous m",baseline_lexicale_v2,description,informatique,informatique,alternativeLabel,ESCO,candidat_lexical,2608,2620,1
+8373073,Data Governance Manager en Secteur Bancaire (H/F),informatique,http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,"s données
+
+Description du profil :
+
+Votre profil
+
+Vous disposez d'une formation supérieure en data, informatique ou équivalent, et d'une expérience significative dans des environnements data structurants.
+
+Vous m",baseline_lexicale_v2,description,informatique,informatique,preferredLabel,ESCO,candidat_lexical,2608,2620,1
+8368869,Project Manager DATA / IA  F/H h/f,mathématiques,http://data.europa.eu/esco/skill/4339176e-3acd-4f7f-a5d9-445bee3d23f2,mathématiques,"ion supérieure (Bac+5) en école d'ingénieur, informatique, data science, intelligence artificielle, mathématiques appliquées ou équivalent, vous justifiez d'une expérience significative dans le pilotage de projets",baseline_lexicale_v2,description,mathematiques,mathématiques,preferredLabel,ESCO,candidat_lexical,2648,2661,1
+8017050,Data Engineer Snowflake - Services Financiers - Lille H/F,CI,http://data.europa.eu/esco/skill/2b9f4584-da2e-44e2-a2fb-4dd4fc64c1a2,circuits intégrés,"uration de bonnes pratiques en lien avec l'utilisation de Snowflake ;
+La mise en place de la chaine CI/CD et de sa supervision ;
+Environnement technique : Snowflake, Python, PySpark, HDFS, HIVE, SQL, Gi",baseline_lexicale_v2,description,CI,CI,alternativeLabel,ESCO,a_valider,2721,2723,2
+8017050,Data Engineer Snowflake - Services Financiers - Lille H/F,Python,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),"e ;
+La mise en place de la chaine CI/CD et de sa supervision ;
+Environnement technique : Snowflake, Python, PySpark, HDFS, HIVE, SQL, Gitlab CI, XLDeploy, .
+Qualifications
+Votre profil :
+Vous accordez une i",baseline_lexicale_v2,description,python,Python,alias_complementaire,enrichissement_TER,candidat_lexical,2787,2793,1
+8017050,Data Engineer Snowflake - Services Financiers - Lille H/F,SQL,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,"aine CI/CD et de sa supervision ;
+Environnement technique : Snowflake, Python, PySpark, HDFS, HIVE, SQL, Gitlab CI, XLDeploy, .
+Qualifications
+Votre profil :
+Vous accordez une importance particulière au ",baseline_lexicale_v2,description,sql,SQL,preferredLabel,ESCO,candidat_lexical,2816,2819,1
+6967084,CDI - Performance and pricing analyst H/F,identifier les opportunités d'amélioration,http://data.europa.eu/esco/skill/958b8802-ec3e-4813-97f7-6c8f48610dbd,identifier les améliorations des processus," prix du réseau :
+Suivre
+ la performance économique des produits et menus.
+ Analyser
+ les marges et identifier les opportunités d'amélioration de la
+ rentabilité.
+ Accompagner
+ le déploiement des recommandations prix auprès du réseau.
+ Produi",baseline_lexicale_v2,description,identifier les opportunites d'amelioration,identifier les opportunités d'amélioration,alternativeLabel,ESCO,candidat_lexical,2912,2954,1
+8017050,Data Engineer Snowflake - Services Financiers - Lille H/F,pédagogie,http://data.europa.eu/esco/skill/a117f32c-662b-4dd9-b739-1230dd04cb60,pédagogie,"es et celui de vos pairs. Vous êtes reconnus pour votre aisance à transmettre votre savoir et votre pédagogie.
+Diplômé(e) d'une école d'Ingénieurs ou formation équivalente, vous avez une expérience de minimum ",baseline_lexicale_v2,description,pedagogie,pédagogie,preferredLabel,ESCO,candidat_lexical,3049,3058,1
+8368869,Project Manager DATA / IA  F/H h/f,anglais,http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0,anglais,"rigoureux(se) et organisé(e), vous êtes attaché(e) à la qualité de vos réalisations.
+
+- Un niveau d'anglais C1/C2.
+
+Une mobilité ponctuelle pourra être requise en fonction des besoins des projets et des clie",baseline_lexicale_v2,description,anglais,anglais,preferredLabel,ESCO,candidat_lexical,3702,3709,1
+8017050,Data Engineer Snowflake - Services Financiers - Lille H/F,passerelles,http://data.europa.eu/esco/skill/f9e788df-d68a-4f92-92c7-80e135fc35ff,équipement d’interconnexion réseau," et cooptation.
+Des opportunités de carrières multiples : plus de 30 familles de métiers, autant de passerelles à imaginer ensemble.
+Plusieurs centaines de formations accessibles en toute autonomie avec Sopra St",baseline_lexicale_v2,description,passerelles,passerelles,alternativeLabel,ESCO,candidat_lexical,3714,3725,1
+8434169,Data Engineer / Tech Lead Dataviz F/H,administration,http://data.europa.eu/esco/skill/6a609f8f-1451-4102-ad2d-62c5270e1237,service administratif,"r plusieurs solutions de Dataviz et avez ainsi acquis une expertise sur le sujet tant sur la partie administration que sur la partie développement de rapports et d'applications.
+Vous avez l'habitude d'interagir ave",baseline_lexicale_v2,description,administration,administration,alternativeLabel,ESCO,candidat_lexical,4518,4532,2

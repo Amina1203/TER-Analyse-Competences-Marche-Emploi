@@ -42,3 +42,9 @@ visualizations/
 
 # Partie générative : vecteurs ESCO (lourds, recalculés par alignement_esco.py)
 /data/processed/esco_vecteurs_*.npz
+
+# CSV locaux de l'exploration ESCO uniquement
+/data/raw/skills_fr.csv
+/data/raw/occupations_fr.csv
+/data/raw/occupationSkillRelations_fr.csv
+/data/processed/esco_metiers_competences_fr.csv
