@@ -1,0 +1,12 @@
+# Dépendances réellement importées par les scripts et notebooks intégrés.
+# Python 3.10+ recommandé. Pas de versions figées non vérifiées.
+requests
+python-dotenv
+pandas
+numpy
+openpyxl
+matplotlib
+
+# Ouvrir les notebooks et leur fournir un noyau Python.
+notebook
+ipykernel

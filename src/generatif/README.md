@@ -2,6 +2,8 @@
 
 Auteur : Ania Aït Cherif
 
+> **Branche d'intégration Amina + Ania :** les résultats ci-dessous sont conservés comme références publiées. La version finale de Rayid (baseline, dictionnaire et annotations) n'est pas encore intégrée. L'évaluation collective attend ses entrées ; aucun score ne doit être présenté comme recalculé sur cette branche pour le moment. Voir le [README principal](../../README.md).
+
 ## Objectif dans le TER
 
 Composante sémantique de l'approche hybride : rapprocher les compétences des offres France Travail des concepts ESCO, là où la baseline lexicale (`src/esco/`) échoue (formulations différentes, ambiguïtés, compétences implicites). Les méthodes sont comparées sur les **100 offres du gold standard**.
@@ -59,14 +61,15 @@ python src/generatif/alignement_esco.py
 # 2. Fichier d'annotation du gold standard (vide, 25 lignes prévues par offre)
 python src/generatif/preparer_gold_standard.py data/processed/echantillon_100_offres.csv
 
-# 3. Évaluation des méthodes (golds remplis dans data/annotation/gold_annotes/)
-python src/generatif/evaluation_gold.py
-python src/generatif/evaluation_gold.py --sans-faible   # test sans les concepts de confiance « faible »
+# 3. Évaluation, seulement après intégration des entrées finales de Rayid
+python -X utf8 src/generatif/evaluation_gold.py --verifier-entrees
+python -X utf8 src/generatif/evaluation_gold.py
+python -X utf8 src/generatif/evaluation_gold.py --sans-faible   # test sans les concepts de confiance « faible »
 ```
 
 Au premier lancement de l'étape 1, les vecteurs ESCO sont calculés (environ 9 min) puis gardés dans `esco_vecteurs_bge-m3.npz` (exclu de Git).
 
-Les scripts écrivent toujours dans les mêmes fichiers de sortie. Pendant le projet, la méthode a d'abord été lancée sur les 25 offres communes (`competences_llm.json`, `alignement_llm_esco.csv`, `resultats_methode_semantique.csv`), puis sur les 75 offres ajoutées ; ces sorties ont été renommées avec le suffixe `_75`. `evaluation_gold.py` lit les deux fichiers d'alignement. Pour tout relancer en une fois sur les 100 offres comme ci-dessus, supprimer d'abord les fichiers `_75`, sinon les offres seraient comptées deux fois.
+Les scripts écrivent toujours dans les mêmes fichiers de sortie. Pendant le projet, la méthode a d'abord été lancée sur les 25 offres communes (`competences_llm.json`, `alignement_llm_esco.csv`, `resultats_methode_semantique.csv`), puis sur les 75 offres ajoutées ; ces sorties ont été renommées avec le suffixe `_75`. `evaluation_gold.py` lit les deux fichiers d'alignement. Pour tout relancer en une fois sur les 100 offres, conserver une archive des sorties scientifiques historiques hors des chemins lus par l'évaluation, notamment les fichiers `_75`. Le contrôle d'entrée accepte soit les deux lots complémentaires 25 + 75, soit un lot unique de 100 ; il bloque leur chevauchement, sans supprimer de fichier.
 
 ## Fichiers produits
 
@@ -104,7 +107,7 @@ Contenu final : **1 985 compétences**, dont 1 423 avec un concept ESCO (497 for
 
 ## Évaluation
 
-`evaluation_gold.py` lit tous les golds remplis de `data/annotation/gold_annotes/` et compare chaque méthode au gold standard, avec les métriques du plan de projet :
+`evaluation_gold.py` lit tous les golds remplis de `data/annotation/gold_annotes/` ainsi que le fichier final `data/annotation/gold_standard_amina_regles_harmonisees.xlsx`, à son emplacement original et sans le modifier. Il refuse une couverture différente des 100 offres finales avant d'écrire des scores. Il compare chaque méthode au gold standard, avec les métriques du plan de projet :
 
 | Niveau | Métriques | Ce qui est comparé |
 | --- | --- | --- |

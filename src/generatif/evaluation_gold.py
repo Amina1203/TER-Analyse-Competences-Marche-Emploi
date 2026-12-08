@@ -21,7 +21,8 @@ concepts (erreurs de rapprochement) et les concepts en trop, pour l'analyse
 qualitative.
 
 Prérequis : les fichiers gold remplis (.xlsx, onglet « gold ») dans
-data/annotation/gold_annotes/, et les résultats des méthodes.
+data/annotation/gold_annotes/, le classeur final d'Amina dans data/annotation/,
+et les résultats des méthodes sur les 100 offres. Aucun classeur n'est réécrit.
 
 Option --sans-faible : les concepts annotés en confiance « faible » (rapprochements
 discutables) sont retirés de l'évaluation des concepts ; une méthode qui les propose
@@ -32,8 +33,12 @@ dépendent pas des annotations incertaines.
 Utilisation (depuis la racine du dépôt) :
     python src/generatif/evaluation_gold.py
     python src/generatif/evaluation_gold.py --sans-faible
+    python src/generatif/evaluation_gold.py --verifier-entrees
 
 Auteur : Ania Aït Cherif
+Adaptation d'intégration de la contribution Amina (assistance Codex) :
+lecture du classeur final, contrôles d'entrée et affichage portable.
+Les méthodes de calcul d'Ania restent inchangées.
 """
 
 import re
@@ -46,6 +51,8 @@ from alignement_esco import FICHIER_ALIGNEMENT, FICHIER_ESCO
 from extraction_llm import DOSSIER
 
 DOSSIER_GOLD = DOSSIER / "data" / "annotation" / "gold_annotes"
+FICHIER_GOLD_AMINA = DOSSIER / "data" / "annotation" / "gold_standard_amina_regles_harmonisees.xlsx"
+FICHIER_ECHANTILLON = DOSSIER / "data" / "processed" / "echantillon_100_offres.csv"
 # Résultats sur les 100 offres du gold standard ; à défaut, sur les 25 offres communes.
 FICHIER_LEXICAL = DOSSIER / "data" / "processed" / "alignements_lexicaux_v2_100.csv"
 FICHIER_LEXICAL_25 = DOSSIER / "data" / "processed" / "alignements_lexicaux_v2_25.csv"
@@ -58,6 +65,65 @@ MOTS_VIDES = {"de", "du", "des", "la", "le", "les", "l", "d", "et", "en", "a", "
               "pour", "sur", "avec", "dans", "au", "aux", "ou"}
 NOMS = {"lexicale": "lexicale (baseline)", "embeddings": "embeddings seuls",
         "embeddings_llm": "embeddings + LLM"}
+
+
+# Adaptation d'intégration Amina, avec assistance Codex.
+def fichiers_gold():
+    """Sources remplies, sans copie ni modification du classeur final d'Amina."""
+    fichiers = [f for f in sorted(DOSSIER_GOLD.glob("*.xlsx"))
+                if not f.name.startswith("~$")]
+    if FICHIER_GOLD_AMINA.exists():
+        fichiers.append(FICHIER_GOLD_AMINA)
+    return fichiers
+
+
+# Adaptation d'intégration Amina, avec assistance Codex.
+def verifier_entrees():
+    """Bloque une évaluation finale privée de ses entrées, avant toute écriture."""
+    requis = (FICHIER_ECHANTILLON, FICHIER_ESCO, FICHIER_LEXICAL,
+              FICHIER_ALIGNEMENT)
+    absents = [str(f.relative_to(DOSSIER)) for f in requis if not f.is_file()]
+    if absents:
+        raise SystemExit("Évaluation finale en attente ; fichiers manquants :\n- "
+                         + "\n- ".join(absents)
+                         + "\nIntégrer la version finale de Rayid si ces fichiers relèvent de sa partie. "
+                         "Aucun résultat n'a été réécrit.")
+    if not fichiers_gold():
+        raise SystemExit("Aucun gold rempli disponible ; aucun résultat n'a été réécrit.")
+    # Deux lots historiques 25 + 75, ou un nouveau lot unique de 100.
+    # Refuser leur mélange plutôt que compter les mêmes offres deux fois.
+    attendus = set(pd.read_csv(FICHIER_ECHANTILLON, dtype=str, encoding="utf-8-sig")["job_id"])
+    vus = set()
+    for fichier in (FICHIER_ALIGNEMENT, FICHIER_ALIGNEMENT_75):
+        if not fichier.exists():
+            continue
+        ids = set(pd.read_csv(fichier, dtype=str, usecols=["job_id"])["job_id"])
+        if vus & ids:
+            raise SystemExit("Les lots sémantiques contiennent des offres communes. "
+                             "Isoler les anciennes sorties avant d'évaluer un nouveau lot de 100. "
+                             "Aucun résultat n'a été réécrit.")
+        vus |= ids
+    if vus != attendus:
+        raise SystemExit("Les sorties sémantiques ne couvrent pas exactement l'échantillon final. "
+                         "Aucun résultat n'a été réécrit.")
+
+
+# Adaptation d'intégration Amina, avec assistance Codex.
+def verifier_couverture_gold(gold):
+    """Interdit de présenter une annotation partielle comme le gold des 100 offres."""
+    echantillon = pd.read_csv(FICHIER_ECHANTILLON, dtype=str, encoding="utf-8-sig")
+    ids = echantillon["job_id"]
+    if (len(ids) != 100 or ids.isna().any() or ids.str.strip().eq("").any()
+            or ids.nunique() != 100):
+        raise SystemExit("L'échantillon final doit contenir 100 job_id non vides et uniques.")
+    attendus, presents = set(ids), set(gold["offre"])
+    if presents != attendus:
+        raise SystemExit(
+            f"Gold incomplet ou incompatible : {len(presents & attendus)}/100 offres couvertes. "
+            f"Absentes : {', '.join(sorted(attendus - presents)) or 'aucune'}. "
+            f"Hors échantillon : {', '.join(sorted(presents - attendus)) or 'aucune'}. "
+            "Intégrer les annotations finales manquantes avant l'évaluation. "
+            "Aucun résultat n'a été réécrit.")
 
 
 def mots(texte):
@@ -78,7 +144,7 @@ def correspond(extrait, ligne):
 
 def lire_gold(esco):
     """Lignes remplies des fichiers gold ; URI retrouvée par le libellé si besoin."""
-    fichiers = sorted(DOSSIER_GOLD.glob("*.xlsx"))
+    fichiers = fichiers_gold()
     if not fichiers:
         raise SystemExit(f"Aucun fichier gold dans {DOSSIER_GOLD.relative_to(DOSSIER)}")
     gold = pd.concat(pd.read_excel(f, sheet_name="gold", dtype=str) for f in fichiers)
@@ -206,6 +272,7 @@ def evaluer(nom, sortie, gold, uri_par_libelle, erreurs, sans_faible=False):
 
 
 def main():
+    verifier_entrees()
     sans_faible = "--sans-faible" in sys.argv
     fichier_resultats, fichier_erreurs = FICHIER_RESULTATS, FICHIER_ERREURS
     if sans_faible:
@@ -215,6 +282,10 @@ def main():
     uri_par_libelle = dict(zip(esco["competence"], esco["skillUri"]))
     libelle_par_uri = dict(zip(esco["skillUri"], esco["competence"]))
     gold = lire_gold(esco)
+    verifier_couverture_gold(gold)
+    if "--verifier-entrees" in sys.argv:
+        print("Entrées présentes et gold couvrant les 100 offres ; aucun résultat réécrit.")
+        return
     methodes = resultats_methodes(set(gold["offre"]))
     # Comparaison juste : seulement les offres pour lesquelles toutes les méthodes ont tourné.
     # Une offre où une méthode a tourné sans rien trouver compte comme un échec, pas
@@ -246,7 +317,7 @@ def main():
     print()
     print(resultats.set_index("methode").T.to_string())
     print(f"\nErreurs par type :\n{erreurs.groupby(['methode', 'type']).size().unstack(fill_value=0).to_string()}")
-    print(f"\n→ {fichier_resultats.relative_to(DOSSIER)} et {fichier_erreurs.relative_to(DOSSIER)}")
+    print(f"\nResultats : {fichier_resultats.relative_to(DOSSIER)} et {fichier_erreurs.relative_to(DOSSIER)}")
 
 
 if __name__ == "__main__":

@@ -32,6 +32,11 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
+# Fichiers locaux d'outillage : jamais des livrables du TER
+.codex/
+visualizations/
+~$*.xlsx
+
 # Nettoyage France Travail : tables INSEE (à télécharger)
 /data/raw/insee/
 

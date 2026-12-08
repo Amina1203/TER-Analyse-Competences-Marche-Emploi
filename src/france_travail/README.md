@@ -28,12 +28,7 @@ src/
     README.md
 ```
 
-Tant que la branche `amina-france-travail` n'est pas intégrée, le JSON n'est pas présent sur cette branche. Pour le récupérer sans le modifier :
-
-```bash
-git fetch origin
-git show "origin/amina-france-travail:data/raw/offres_france_travail_public_2026-10-31_13-43.json" > data/raw/offres_france_travail_public_2026-10-31_13-43.json
-```
+Le JSON public d'Amina est présent dans la branche d'intégration, au chemin indiqué ci-dessus. Il n'est plus nécessaire de le récupérer depuis une autre branche. Conserver ce fichier historique pour reproduire le nettoyage ; une nouvelle collecte ne décrit pas nécessairement les mêmes offres.
 
 ## Récupérer les tables INSEE
 
