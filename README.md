@@ -148,13 +148,13 @@ Le premier appel vérifie les entrées et la couverture du gold sans écrire de 
 
 | Source | Offres | Lignes annotées | Statut |
 | --- | ---: | ---: | --- |
-| `data/annotation/gold_standard_amina_regles_harmonisees.xlsx` | 25 | 562 | Final, relu et validé humainement par Amina ; lu à son emplacement original |
+| `data/annotation/gold_standard_amina_regles_harmonisees.xlsx` | 25 | 562 | Final, lu et validé par Amina ; lu à son emplacement original |
 | `data/annotation/gold_annotes/gold_Ania.xlsx` | 50 | 906 | Final, annotations d'Ania (906) |
-| `data/annotation/gold_annotes/gold_standard_Rayid.xlsx` | 25 | 517 | Final ; relu et validé par Rayid |
+| `data/annotation/gold_annotes/gold_standard_Rayid.xlsx` | 25 | 517 | Final ; lu et validé par Rayid |
 
 Le chargeur lit les classeurs remplis de `gold_annotes/` **et** le chemin explicite du classeur final d'Amina, sans modifier les sources ni créer de copie. `gold_standard.xlsx` est le modèle vide d'annotation et n'est pas chargé pour l'évaluation.
 
-**Couverture finale : 100 offres et 1 985 compétences annotées**, réparties entre quatre annotateurs dans trois classeurs remplis (Ania et Reda partagent le même classeur). Les 1 423 correspondances ESCO comprennent 497 fortes, 807 moyennes et 119 faibles. Les 562 compétences sans concept distinguent 335 absences dans ESCO et 227 cas sans concept assez pertinent. Les propositions initiales de la partie Amina ont pu être préparées avec assistance IA, puis ont été relues, vérifiées et validées manuellement par Amina Boudaouine. La validation humaine conserve les rapprochements faibles comme discutables.
+**Couverture finale : 100 offres et 1 985 compétences annotées**, réparties entre trois annotateurs dans trois classeurs remplis. Les 1 423 correspondances ESCO comprennent 497 fortes, 807 moyennes et 119 faibles. Les 562 compétences sans concept distinguent 335 absences dans ESCO et 227 cas sans concept assez pertinent.
 
 ## Résultats principaux de l'évaluation finale
 
