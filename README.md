@@ -149,8 +149,8 @@ Le premier appel vérifie les entrées et la couverture du gold sans écrire de 
 | Source | Offres | Lignes annotées | Statut |
 | --- | ---: | ---: | --- |
 | `data/annotation/gold_standard_amina_regles_harmonisees.xlsx` | 25 | 562 | Final, relu et validé humainement par Amina ; lu à son emplacement original |
-| `data/annotation/gold_annotes/gold_Ania.xlsx` | 50 | 906 | Final, annotations d'Ania (501) et de Reda (405) |
-| `data/annotation/gold_annotes/gold_standard_Rayid.xlsx` | 25 | 517 | Final ; lu automatiquement |
+| `data/annotation/gold_annotes/gold_Ania.xlsx` | 50 | 906 | Final, annotations d'Ania (906) |
+| `data/annotation/gold_annotes/gold_standard_Rayid.xlsx` | 25 | 517 | Final ; relu et validé par Rayid |
 
 Le chargeur lit les classeurs remplis de `gold_annotes/` **et** le chemin explicite du classeur final d'Amina, sans modifier les sources ni créer de copie. `gold_standard.xlsx` est le modèle vide d'annotation et n'est pas chargé pour l'évaluation.
 
