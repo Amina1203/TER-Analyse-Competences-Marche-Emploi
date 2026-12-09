@@ -33,7 +33,7 @@ Le gold est une référence annotée manuellement, distincte des prédictions de
 | Nettoyage, exclusions et modèle de données | Ania Aït Cherif | [Nettoyage](src/france_travail/README.md), [MCD/MOD](data/processed/mcd_mod.md), [dictionnaire](data/processed/dictionnaire_donnees.md) |
 | ESCO et baseline lexicale V2 | Ahamada Rachid RAYID | [Exploration, baseline et notebooks](src/esco/README.md) |
 | LLM, embeddings, rapprochement et évaluation commune | Ania Aït Cherif | [Méthode sémantique et évaluation](src/generatif/README.md) |
-| Annotation | Amina, Ania, Rayid et Reda | 25 offres par membre ; sources finales ci-dessous |
+| Annotation | Amina, Ania, Rayid | 50 offres pour Ania et 25 offres pour les deux autres ; sources finales ci-dessous |
 
 Les scripts précisent leurs auteurs. Les méthodes sont comparées selon un protocole d'évaluation commun.
 
@@ -56,7 +56,7 @@ data/
     gold_standard.xlsx     modèle vide, pas le gold rempli
     gold_standard_amina_regles_harmonisees.xlsx  source finale d'Amina
     gold_annotes/
-      gold_Ania.xlsx       annotations finales d'Ania ET Reda (50 offres)
+      gold_Ania.xlsx       annotations finales d'Ania (50 offres)
       gold_standard_Rayid.xlsx  annotations finales de Rayid (25 offres)
     resultats_gold*.csv    scores de l'évaluation finale
     erreurs_gold*.csv      erreurs détaillées associées
