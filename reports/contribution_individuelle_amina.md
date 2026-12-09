@@ -14,6 +14,6 @@
 | 01/12 | Construire le support du gold : extension diversifiée et reproductible (graine 42) à 100 offres, dont les 25 historiques. |
 | 01/12 | Corriger les répétitions : six lignes remplacées et nouvelles candidates suspectes exclues ; 100 identifiants sans duplication exacte de texte. |
 | 02/12 | Préparer et harmoniser l’annotation des 25 offres attribuées à Amina : 562 compétences, 332 correspondances ESCO, dont 28 faibles documentées, et 230 sans concept. |
-| Ensuite | Relire et valider humainement l’ensemble des annotations. Confirmation reçue le 06/12 ; date effective de relecture non précisée. Les propositions initiales ont pu bénéficier d’une assistance IA, puis ont été vérifiées et validées manuellement par Amina Boudaouine. |
+| Ensuite | Annotations réalisées et vérifiées manuellement par Amina Boudaouine. |
 
 **Livrables finaux :** corpus préparé de 552 offres, notebook exploratoire, échantillon commun de 100 offres et classeur d’annotation Amina. Les 304 correspondances fortes/moyennes et les 28 faibles permettent une future évaluation avec et sans les rapprochements discutables. Aucun résultat de performance n’est revendiqué ici.

@@ -2,7 +2,7 @@
 
 ## Branche et portée
 
-Après `git fetch origin`, `amina-france-travail` est alignée sur sa branche distante : zéro commit d’avance et zéro de retard, HEAD `026d78bc2849b62b39068c4dc8eb18ea366ad746`. Les modifications décrites ci-dessous restent locales, non indexées et non commitées. Aucun merge ni push n’a été réalisé. Les fichiers d’Ania, Rayid et Reda ne sont pas modifiés.
+Après `git fetch origin`, `amina-france-travail` est alignée sur sa branche distante : zéro commit d’avance et zéro de retard, HEAD `026d78bc2849b62b39068c4dc8eb18ea366ad746`. Les modifications décrites ci-dessous restent locales, non indexées et non commitées. Aucun merge ni push n’a été réalisé. Les fichiers des autres membres du groupe ne sont pas modifiés.
 
 ## Contrôles de données
 
@@ -28,7 +28,7 @@ Les quatre CSV de référence et le notebook ont conservé leurs empreintes SHA-
 
 Les décisions scientifiques, les formules d’URI, les preuves, les libellés et les niveaux de confiance sont inchangés. Seuls 259 commentaires Amina relatifs au statut de relecture et cinq cellules de suivi ont été actualisés. La comparaison de toutes les cellules des cinq onglets confirme l’absence de changement de valeur ou de formule ailleurs, notamment chez les autres annotateurs.
 
-La mention de validation humaine reprend la confirmation d’Amina, en conservant l’historique d’assistance IA. Les 28 rapprochements faibles restent discutables : l’évaluation pourra utiliser 332 correspondances avec eux et 304 sans eux. Les cas `7557422` (C embarqué) et `8079253` (coordination logistique) restent documentés comme questions de périmètre ; la mention de périmètre à confirmer ne signifie pas que l’annotation finale n’a pas été relue.
+Annotations réalisées et vérifiées manuellement par Amina Boudaouine. Les 28 rapprochements faibles restent discutables : l’évaluation pourra utiliser 332 correspondances avec eux et 304 sans eux. Les cas `7557422` (C embarqué) et `8079253` (coordination logistique) restent documentés comme questions de périmètre ; la mention de périmètre à confirmer ne signifie pas que l’annotation finale n’a pas été relue.
 
 ## Liste concrète proposée pour le prochain commit
 

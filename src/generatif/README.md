@@ -2,7 +2,7 @@
 
 Auteur : Ania Aït Cherif
 
-> **Branche d'intégration finale :** Amina, Ania et la version finale de Rayid (`254adbf`) sont réunies. Le dictionnaire, les sorties lexicales et les annotations nécessaires sont présents. Le chargeur utilise les sources finales des quatre annotateurs sans copie manuelle. Voir le [README principal](../../README.md) et [l'audit d'intégration](../../README.md#validation-finale).
+> **Branche d'intégration finale :** Amina, Ania et la version finale de Rayid (`254adbf`) sont réunies. Le dictionnaire, les sorties lexicales et les annotations nécessaires sont présents. Le chargeur utilise les sources finales d'Amina, Ania et Rayid sans copie manuelle. Voir le [README principal](../../README.md) et [l'audit d'intégration](../../README.md#validation-finale).
 
 ## Objectif dans le TER
 
@@ -87,7 +87,7 @@ Les scripts écrivent toujours dans les mêmes fichiers de sortie. Pendant le pr
 
 ## Gold standard
 
-Le plan de projet (phase 5) prévoit un **gold standard** : pour chaque offre, l'annotateur lit le texte et relève **toutes** les compétences demandées, sans regarder les résultats des méthodes. Les 100 offres sont réparties entre les quatre membres du groupe (25 chacun).
+Le plan de projet (phase 5) prévoit un **gold standard** : pour chaque offre, l'annotateur lit le texte et relève **toutes** les compétences demandées, sans regarder les résultats des méthodes. La répartition finale des 100 offres est : Amina, 25 offres et 562 annotations ; Ania, 50 offres et 906 annotations ; Rayid, 25 offres et 517 annotations.
 
 Le fichier `data/annotation/gold_standard.xlsx` suit le schéma d'annotation du plan de projet : une ligne par compétence relevée.
 

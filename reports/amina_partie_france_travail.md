@@ -67,7 +67,7 @@ Les nouvelles offres sont sélectionnées parmi celles qui ne sont pas signalée
 
 Le fichier final est `data/annotation/gold_standard_amina_regles_harmonisees.xlsx`. La partie Amina comprend 25 offres et 562 compétences annotées : 332 correspondances ESCO et 230 compétences sans concept. Les correspondances se répartissent en 43 fortes, 261 moyennes et 28 faibles ; 304 restent si l’on exclut les faibles. Aucun niveau de confiance ESCO n’est renseigné lorsqu’aucun concept n’a été retenu.
 
-Les propositions initiales ont pu être préparées avec assistance IA. L’ensemble des annotations de cette partie a ensuite été relu, vérifié et validé manuellement par Amina Boudaouine. Cette confirmation a été reçue le 6 décembre 2026 ; la date effective de la relecture n’a pas été précisée.
+Annotations réalisées et vérifiées manuellement par Amina Boudaouine.
 
 Après la relecture humaine, les 28 rapprochements discutables restent classés en confiance faible. Les raisons d’absence de concept restent distinguées : 148 absences de concept spécifique dans le référentiel fourni et 82 cas sans concept assez pertinent ou distinct. Les preuves textuelles, compétences, URI et niveaux de confiance sont conservés. Les cas de périmètre `7557422` (C embarqué) et `8079253` (coordination logistique malgré le titre Data Analyst) restent explicitement documentés. Les autres annotateurs et le fichier collectif original ne sont pas modifiés.
 

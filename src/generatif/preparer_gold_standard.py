@@ -29,13 +29,13 @@ from alignement_esco import FICHIER_ESCO
 from extraction_llm import DOSSIER
 
 DOSSIER_ANNOTATION = DOSSIER / "data" / "annotation"
-ANNOTATEURS = ["Amina", "Ania", "Rayid", "Reda"]
+ANNOTATEURS = ["Amina", "Ania", "Rayid"]
 FICHIER_ECHANTILLON = DOSSIER / "data" / "processed" / "echantillon_offres_extraction.csv"
 FICHIER_GOLD = DOSSIER_ANNOTATION / "gold_standard.xlsx"
 # Lignes vides prévues par offre (une par compétence relevée).
 LIGNES_PAR_OFFRE = 25
-# Part des nouvelles offres pour chacun (1 = part normale, 0 = aucune).
-PARTS = {nom: 1 for nom in ANNOTATEURS}
+# Répartition des offres : Amina 25 %, Ania 50 %, Rayid 25 %.
+PARTS = {"Amina": 1, "Ania": 2, "Rayid": 1}
 
 COLONNES = ["annotateur", "offre", "titre", "span", "competence", "libelle_esco",
             "uri_esco", "confiance", "commentaire"]

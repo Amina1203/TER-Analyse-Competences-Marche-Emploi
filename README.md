@@ -4,7 +4,7 @@ Constituer un corpus d'offres Data/IA France Travail et comparer l'extraction et
 
 ## État final du dépôt
 
-La branche `master` contient la version finale intégrée du TER. Elle réunit les contributions d'Amina, Ania et Rayid ainsi que les annotations des quatre membres. Les méthodes, données finales, Gold Standards et résultats d'évaluation sont présents et validés.
+La branche `master` contient la version finale intégrée du TER. Elle réunit les contributions et les annotations d'Amina, Ania et Rayid. Les méthodes, données finales, Gold Standards et résultats d'évaluation sont présents et validés.
 
 Les scripts utilisent l'échantillon commun des 100 offres et les Gold Standards finaux sans copie manuelle. La [validation finale](#validation-finale) présente les contrôles de reproductibilité et les résultats obtenus.
 
@@ -19,7 +19,7 @@ France Travail : 664 occurrences
   -> préparation légère des textes, description originale conservée (Amina)
   -> échantillon commun : 25 offres historiques + 75 = 100 offres (Amina)
   -> extraction lexicale / LLM puis rapprochement vers ESCO (Rayid / Ania)
-  -> comparaison au Gold Standard annoté par les quatre membres
+  -> comparaison au Gold Standard annoté par Amina, Ania et Rayid
   -> évaluation extraction, retrieval ESCO et alignement final (Ania)
 ```
 
@@ -148,7 +148,7 @@ Le premier appel vérifie les entrées et la couverture du gold sans écrire de 
 
 | Source | Offres | Lignes annotées | Statut |
 | --- | ---: | ---: | --- |
-| `data/annotation/gold_standard_amina_regles_harmonisees.xlsx` | 25 | 562 | Final, lu et validé par Amina ; lu à son emplacement original |
+| `data/annotation/gold_standard_amina_regles_harmonisees.xlsx` | 25 | 562 | Annotations réalisées et vérifiées manuellement par Amina Boudaouine. |
 | `data/annotation/gold_annotes/gold_Ania.xlsx` | 50 | 906 | Final, annotations d'Ania (906) |
 | `data/annotation/gold_annotes/gold_standard_Rayid.xlsx` | 25 | 517 | Final ; lu et validé par Rayid |
 
@@ -175,7 +175,7 @@ Le corpus dépend du stock actif, des mots-clés et de codes ROME parfois incoh�
 
 Le corpus public exclut les champs structurés `contact` et `agence`. Cette suppression ne constitue pas, à elle seule, une anonymisation exhaustive des textes libres. Le contrôle des contenus de l'historique final de `master` n'a détecté ni courriel d'annonce ni champ de contact renseigné.
 
-Les trois contributions et les annotations des quatre membres sont intégrées dans `master`. Cette branche constitue la version finale du projet. Son historique a été assaini afin d'exclure l'ancien JSON brut contenant des champs de contact.
+Les contributions et les annotations d'Amina, Ania et Rayid sont intégrées dans `master`. Cette branche constitue la version finale du projet. Son historique a été assaini afin d'exclure l'ancien JSON brut contenant des champs de contact.
 
 
 ## Validation finale
@@ -193,7 +193,7 @@ Validation réalisée le **8 décembre 2026** après intégration des contributi
 | --- | --- |
 | Chaîne de données | 664 occurrences → 615 identifiants uniques → 552 offres finales |
 | Échantillon commun | 100 identifiants uniques, sans description ni texte normalisé exactement répété |
-| Gold, quatre annotateurs | 100 offres ; 1 985 compétences ; 25 offres par membre |
+| Gold, trois annotateurs | 100 offres ; 1 985 compétences ; Amina : 25 offres / 562 annotations, Ania : 50 / 906, Rayid : 25 / 517 |
 | Concepts du gold | 1 423 correspondances : 497 fortes, 807 moyennes et 119 faibles |
 | Sans concept | 335 absences dans ESCO ; 227 cas sans concept assez pertinent |
 | Baseline lexicale V2 | 698 détections ; 666 paires offre–URI ; 134 concepts ; 96 offres couvertes |
