@@ -33,7 +33,7 @@ Le gold est une référence annotée manuellement, distincte des prédictions de
 | Nettoyage, exclusions et modèle de données | Ania Aït Cherif | [Nettoyage](src/france_travail/README.md), [MCD/MOD](data/processed/mcd_mod.md), [dictionnaire](data/processed/dictionnaire_donnees.md) |
 | ESCO et baseline lexicale V2 | Ahamada Rachid RAYID | [Exploration, baseline et notebooks](src/esco/README.md) |
 | LLM, embeddings, rapprochement et évaluation commune | Ania Aït Cherif | [Méthode sémantique et évaluation](src/generatif/README.md) |
-| Annotation | Amina, Ania, Rayid | 50 offres pour Ania et 25 offres pour les deux autres ; sources finales ci-dessous |
+| Annotation | Amina, Ania, Rayid | 50 offres pour Ania et 25 offres pour chacun des deux autres membres ; sources finales ci-dessous |
 
 Les scripts précisent leurs auteurs. Les méthodes sont comparées selon un protocole d'évaluation commun.
 
